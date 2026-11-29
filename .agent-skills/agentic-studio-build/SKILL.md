@@ -15,6 +15,8 @@ Before editing, run a coordination preflight. Fetch the remote and record the br
 
 Record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE` before changing a tracked file. Treat inherited summaries as orientation only, never as a substitute for the current repository, handoff, issue, or live checks.
 
+Before and during the task, inspect the repository skill hierarchy. Reuse an applicable skill rather than creating a duplicate. When a related skill is missing or a reusable workflow is developed, add or update the correctly filed Markdown `SKILL.md`, run the official validator, and record its path and purpose in the handoff log and relevant GitHub Issue. Never leave a useful skill only in a local runtime or as an unfiled prompt.
+
 Read the project handover, issue board, current source, and any approved brand or content references. Separate confirmed decisions, recommendations, placeholders, and open questions.
 
 ## Preserve the current layer

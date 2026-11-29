@@ -8,6 +8,8 @@
 
 **Repository skill index:** `AGENT_SKILLS_INDEX.md`. Read the smallest applicable skill from `.agent-skills/` directly in the repository. These Markdown files are the agent-readable source of truth; do not assume a local `.skill` package is available.
 
+**Skill filing rule:** Every agent must inspect the existing `.agent-skills/` hierarchy before and during the task. Reuse an applicable skill instead of duplicating it. If a related skill is missing or a reusable workflow is developed, add or update the correctly filed Markdown `SKILL.md`, run the official validator, and record its path and purpose in `AGENT_HANDOFF_LOG.md` and the relevant GitHub Issue. Do not leave skills only in a local runtime, loose prompts, unnamed files, or unlogged copies.
+
 ## Where important work lives
 
 Repository Markdown files are the durable handovers for future agents. Use clear dated names for substantial decisions, checklists, simulations, payment instructions, and next-agent tasks. Keep the working source in the repository and record each meaningful batch in Issue #1.

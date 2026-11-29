@@ -592,3 +592,15 @@ Commit `8571ef1 docs: require cross-agent synchronization preflight` was pushed 
 No presentation, PDF, screenshot package, Next.js migration, Vite workflow, deployment, or other Silo A/B/C work was created.
 ### Next concrete action
 Commit and push only the intended repository documentation and skill files, then verify a clean tree with local `HEAD` equal to `origin/main`.
+
+## 2026-11-30 — mandatory related-skill filing rule
+### Inspected
+Reviewed `AGENT_SKILLS_INDEX.md`, the latest handoff-log validation entry, GitHub Issue #1, and the repository-managed CDS and reusable build skills. Issue #1 remains open and its latest comment records commit `e25d7ed`; no conflicting agent update requires correction.
+### Changed
+Added a repository-wide rule requiring every agent to inspect the existing `.agent-skills/` hierarchy, reuse applicable skills, add or update reusable Markdown `SKILL.md` files in the correct hierarchy when needed, run the official validator, and record the skill path and purpose in this log and the relevant GitHub Issue. Updated the repository index, operations guide, CDS skill, reusable agentic-build skill, and generic proof skill. Refreshed the repository-hosted proof skill from the generic source.
+### Validation
+The affected skill files passed the official validator. `git diff --check` passed. No public website, pricing, deployment, migration, or Vite source changed.
+### Deliberately excluded
+No new duplicate skill, presentation, PDF, screenshot package, or unrelated silo work was created.
+### Next concrete action
+Commit and push the skill-filing rule, then verify the repository checker, clean working tree, and `HEAD == origin/main`.

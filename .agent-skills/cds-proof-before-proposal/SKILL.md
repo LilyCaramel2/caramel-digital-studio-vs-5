@@ -62,6 +62,8 @@ Generic best practice, SEO advice, research, or agent preference is not grounds 
 
 For Lily-owned internal work, conserve output and tokens: do not offer or generate slide decks, PDFs, screenshot packs, formal release summaries, milestone reports, or client-style sign-off documents unless Lily explicitly requests that format. Prefer the smallest useful repository record and validation evidence. Client-facing deliverables may use the client’s brand and requested format; internal CDS updates use Lily’s brand only when a visual document is actually requested.
 
+Inspect the repository’s existing skill hierarchy before and during the task. Reuse an applicable skill instead of duplicating it. If a related reusable workflow is missing or developed during the task, add or update the correctly filed Markdown `SKILL.md`, run the official validator, and record its path and purpose in the handoff log and relevant GitHub Issue. Do not leave useful skills only in a local runtime or as loose prompts.
+
 ## Workflow
 
 ### 1. Define the Stage 2 offer

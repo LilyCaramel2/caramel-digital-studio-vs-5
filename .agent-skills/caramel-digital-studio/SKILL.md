@@ -39,6 +39,8 @@ Run this exact coordination preflight before opening an editor or changing a tra
 6. Identify locked copy, prices, layout, styling, provider choices, open decisions, and work another agent may have completed.
 7. Create a review checkpoint before source edits. If any record conflicts, reconcile it before implementation and do not force-push.
 
+Inspect `.agent-skills/` before and during the task. Reuse an applicable skill instead of creating a duplicate. If a reusable CDS workflow or related skill is missing, add or update its correctly filed Markdown `SKILL.md`, validate it with the official validator, and record the path and purpose in the handoff log and relevant GitHub Issue. Do not leave skills only in a local runtime or as loose prompts.
+
 ## Locked visual system
 
 Preserve the approved deep-black and midnight visual direction, white type, pink emphasis, pale spring yellow, soft grassy green, fine borders, restrained glass surfaces, editorial spacing, and existing CTA treatment. Preserve source typography, layout rhythm, responsive behaviour, and interaction patterns.
