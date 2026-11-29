@@ -11,7 +11,9 @@ When a project contains `AGENT_LANGUAGE_PROTOCOL.md`, load it as the shared base
 
 ## Discovery gate
 
-Before editing, identify the client, audience, repository, branch, current stack, live route, approved visual system, locked content, providers, credentials boundary, deployment path, and owner approval state.
+Before editing, run a coordination preflight. Fetch the remote and record the branch, local `HEAD`, `origin/<branch>`, working-tree state, and latest commits. Read the complete current handoff log, latest detailed handoff, issue board and latest comments, current source, live route, and approved brand or content references. Compare remote and local history before deciding the checkout is current. If another agent has advanced the remote or the records disagree, reconcile first, rebase or reclone, and do not force-push.
+
+Record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE` before changing a tracked file. Treat inherited summaries as orientation only, never as a substitute for the current repository, handoff, issue, or live checks.
 
 Read the project handover, issue board, current source, and any approved brand or content references. Separate confirmed decisions, recommendations, placeholders, and open questions.
 
@@ -82,6 +84,8 @@ Use a Markdown handover containing:
 - commit and issue references.
 
 Create the handover at task start with the baseline state and intended scope. Keep adding findings, decisions, changed files, checks, and open items during the task. Finish with one clear continuation action so a later agent can resume after a context limit, token interruption, or handoff.
+
+The first handover entry must state the remote commit comparison, latest Issue comments read, live routes checked, conflicts found, and the exact authorized scope. This prevents one agent from building on another agent’s unreviewed work.
 
 Use GitHub Issues as the coordination board. Write one concise issue update per meaningful batch. Use Markdown handovers and checklists for agent coordination. Use presentation slides only when the owner explicitly requests a client pitch or presentation.
 

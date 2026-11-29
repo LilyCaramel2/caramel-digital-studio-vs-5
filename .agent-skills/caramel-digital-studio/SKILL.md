@@ -29,13 +29,15 @@ Read `CARAMEL_OPERATING_SYSTEM_MODEL_ROUTING_SUMMARY_2026-11-25.md` for the curr
 
 ## Before editing
 
-1. Read `AGENT_HANDOFF_LOG.md`.
-2. Read `AGENT_HANDOFF_TEMPLATE.md`.
-3. Read `AGENT_HANDOFF_2026-11-18_CARAMEL_VOICE.md`.
-4. Inspect the live page and current source.
-5. Check GitHub Issue #1 and the latest pricing decision Issue.
-6. Identify locked copy, prices, layout, styling, provider choices, and open decisions.
-7. Create a review checkpoint before source edits.
+Run this exact coordination preflight before opening an editor or changing a tracked file:
+
+1. Fetch `origin` and record the branch, local `HEAD`, `origin/<branch>`, working-tree state, and latest commits. Rebase or reclone if the remote advanced.
+2. Read the complete `AGENT_HANDOFF_LOG.md`, the latest detailed handoff, `AGENT_HANDOFF_TEMPLATE.md`, and `AGENT_HANDOFF_2026-11-18_CARAMEL_VOICE.md`.
+3. Read the full current state and latest comments of GitHub Issue #1 and the latest pricing decision Issue. Do not rely on inherited summaries, issue titles, or filenames.
+4. Inspect the live public routes and current source before deciding what is broken or still pending.
+5. Record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE` in the handoff before editing.
+6. Identify locked copy, prices, layout, styling, provider choices, open decisions, and work another agent may have completed.
+7. Create a review checkpoint before source edits. If any record conflicts, reconcile it before implementation and do not force-push.
 
 ## Locked visual system
 

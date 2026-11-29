@@ -544,3 +544,32 @@ The older detailed audit text also contains historical statements about the repo
 ### Deliberately still excluded
 
 No Next.js migration, Vite migration, booking or payment integration, Google Calendar configuration, Cloudflare or Vercel configuration change, public deployment command, Gaia/Lily-code/Lotus OS work, client-site work, or other Silo A/B/C work was performed in this synchronization batch. The current next action is owner-directed review of the pushed CDS state, not another unapproved repair or migration batch.
+
+
+## 2026-11-30 — fresh public health check and cross-agent synchronization guardrail
+
+### Preflight completed before this review
+
+Fetched `origin/main` and compared it with the local checkout before editing. The repository is on `main`, local `HEAD` equals `origin/main` at `41ae256` (`docs: synchronize current CDS handoff state`), and the working tree was clean. Read the complete current handoff log, the detailed audit handoff, GitHub Issues #1 and #2 with their latest comments, and the current reusable and repository-managed build skills. No competing remote commit or unrecorded source change was found.
+
+### Fresh public health check
+
+The latest browser-user-agent check returned HTTP 200 for the public root, `index.html`, `capabilities.html`, `work.html`, `pricing.html`, `start.html`, `robots.txt`, `sitemap.xml`, `styles.css`, and `script.js`. Live content sanity checks passed for the approved R499/R699/R999 pricing, canonical and Open Graph metadata, 50% and 40%/40%/20% payment language, sitemap coverage, and draft disallow rules.
+
+Fiverr currently returns HTTP 403 from its protection or verification layer. LinkedIn currently returns HTTP 999. These external responses have changed from the earlier Fiverr 404 observation and remain platform responses, not evidence of broken local hrefs. The local links remain correctly formed and the public first-party routes are healthy.
+
+### Issue and handoff state
+
+GitHub Issue #1, `Agent coordination: locked pricing page and staged service additions`, remains open. Its latest comment is the maintenance coordination record posted on 2026-11-29/30, with no newer agent response. GitHub Issue #2, `Approved pricing correction: guided monthly website plans`, remains open. Its latest comment is the maintenance pricing and SEO record posted on 2026-11-29/30, with no newer agent response.
+
+The newly appended synchronization entry is consistent with the current repository and live state. The older maintenance entry’s Fiverr 403 and LinkedIn 999 values are consistent with this fresh check. The previous Fiverr 404 result is retained as a historical observation. No current handoff entry claims that the site is waiting on an unrecorded source repair.
+
+### Cross-agent safety update
+
+The previous process exposed a coordination risk: an inherited context summary was used for orientation, but the complete latest Issues, remote history, handoff, and live state were not independently read before the first maintenance edits. This review closes that gap. Before any future tracked-file edit, agents must fetch and compare `origin/<branch>`, read the complete handoff and latest detailed handoff, read the relevant Issue states and latest comments, inspect the live routes and current source, record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE`, and reconcile disagreements before implementation. No force-push is permitted to resolve agent divergence.
+
+Updated in place, without creating duplicate skills: `/home/ubuntu/skills/cds-proof-before-proposal/SKILL.md`, `.agent-skills/caramel-digital-studio/SKILL.md`, and `.agent-skills/agentic-studio-build/SKILL.md`. The generic skill now includes an issue-first, remote-sync preflight and red flags for stale inherited context. The repository skills require the same preflight for Caramel and reusable multi-agent builds. No public website source, pricing, navigation, or deployment configuration changed in this health-check batch.
+
+### Next concrete action
+
+Any future agent must begin with the new preflight and add its baseline to this log and the relevant GitHub Issue before editing. The owner can now review the healthy pushed site and decide whether a separate approved booking, migration, or connected-systems phase should begin.
