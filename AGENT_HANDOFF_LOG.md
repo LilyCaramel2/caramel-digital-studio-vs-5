@@ -578,3 +578,17 @@ Any future agent must begin with the new preflight and add its baseline to this 
 ### Final record for this health-check batch
 
 Commit `8571ef1 docs: require cross-agent synchronization preflight` was pushed to `origin/main` after the additions-only diff and all three skill validators passed. The coordination comments are recorded in Issue #1 at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7264229738 and Issue #2 at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/2#issuecomment-7264230074. The working tree is clean after push.
+
+## 2026-11-30 — repository skill and responsive validation batch
+### Produced
+- Added `AGENT_SKILLS_INDEX.md` as the repository-readable skill discovery layer.
+- Added the repository-hosted `.agent-skills/cds-proof-before-proposal/SKILL.md` copy and refreshed it from the generic reusable skill.
+- Added token-conservation guidance to the generic CDS proof skill, repository skill index, operations guide, and reusable agentic-build skill. Internal Lily-owned work must not receive unsolicited slide decks, PDFs, screenshot packs, formal release summaries, milestone reports, or client-style sign-off documents.
+### Validation
+- Official skill validation passed for the generic proof skill and all three repository-managed skills.
+- Chromium rendered all five public pages at 375px, 768px, and 1440px: 15/15 screenshots completed with the requested dimensions.
+- No public HTML, pricing, navigation, deployment, or Vite-related source was changed.
+### Deliberately excluded
+No presentation, PDF, screenshot package, Next.js migration, Vite workflow, deployment, or other Silo A/B/C work was created.
+### Next concrete action
+Commit and push only the intended repository documentation and skill files, then verify a clean tree with local `HEAD` equal to `origin/main`.

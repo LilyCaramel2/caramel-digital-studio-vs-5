@@ -6,6 +6,8 @@
 
 **Coordination board:** [GitHub Issue #1](https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1).
 
+**Repository skill index:** `AGENT_SKILLS_INDEX.md`. Read the smallest applicable skill from `.agent-skills/` directly in the repository. These Markdown files are the agent-readable source of truth; do not assume a local `.skill` package is available.
+
 ## Where important work lives
 
 Repository Markdown files are the durable handovers for future agents. Use clear dated names for substantial decisions, checklists, simulations, payment instructions, and next-agent tasks. Keep the working source in the repository and record each meaningful batch in Issue #1.
@@ -16,17 +18,19 @@ Payment documentation is split by purpose. Read `PAYMENT_METHODS_LAUNCH_GUIDELIN
 
 ## Start of every agent batch
 
-Read `AGENT_HANDOFF_LOG.md`, the relevant task handoff, and the latest Issue #1 comments. Run:
+Before opening an editor or changing a tracked file, complete the coordination preflight: fetch `origin/main`, compare local `HEAD` with `origin/main`, read the complete `AGENT_HANDOFF_LOG.md`, read the latest detailed handoff, inspect the relevant GitHub Issue comments, inspect the live public routes, and record the current scope. Inherited summaries are orientation only and never replace these checks.
+
+Then read `AGENT_SKILLS_INDEX.md` and the smallest applicable `.agent-skills/*/SKILL.md`. Run:
 
 ```bash
 python3 scripts/check_caramel_repo.py --json
 ```
 
-Record the current branch, commit, working-tree state, intended scope, and expected files before editing.
+Record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE`, plus the current branch, commit, working-tree state, intended scope, and expected files before editing.
 
 ## End of every agent batch
 
-Run the checker again. Review `git diff --check`. Record the changed files, checks, open decisions, and exact next action in `AGENT_HANDOFF_LOG.md`. Add a concise progress comment to Issue #1. Commit only the intended files, push when authorised, then verify:
+Run the checker again. Review `git diff --check`. Record the changed files, checks, open decisions, and exact next action in `AGENT_HANDOFF_LOG.md`. Add a concise progress comment to the relevant Issue. For Lily’s internal studio work, use a concise repository handoff and issue comment, not a formal agency release summary or milestone report unless Lily explicitly asks for one. Commit only the intended files, push when authorised, then verify:
 
 ```bash
 git status --short --branch
@@ -35,6 +39,10 @@ python3 scripts/check_caramel_repo.py --json
 ```
 
 The expected release state is a clean working tree with local `HEAD` equal to `origin/main`.
+
+## Token conservation and output format
+
+This is Lily’s solo studio, not a generic agency. For internal CDS, Gaia, Lotus OS, and other Lily-owned work, do not generate or offer slide decks, PDFs, screenshots packs, formal release summaries, milestone reports, or client-style sign-off documents unless Lily explicitly asks for that format. Use the smallest useful repository record: source changes, a concise handoff-log entry, a relevant Issue comment, validation evidence, and the next action. Begin the next approved phase instead of drafting ceremonial reporting.
 
 ## Offline checker scope
 

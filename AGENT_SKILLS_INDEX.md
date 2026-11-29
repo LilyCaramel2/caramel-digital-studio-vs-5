@@ -1,0 +1,37 @@
+# Agent skills index
+
+This repository contains the readable Markdown skill files agents should use for CDS V5 work. These are repository instructions, not `.skill` archives. Read the relevant `SKILL.md` directly from this tree before editing.
+
+## Load order for every new batch
+
+1. Read `AGENT_HANDOFF_LOG.md` and the latest detailed handoff.
+2. Read the latest comments on the relevant GitHub Issue, normally Issue #1 for coordination and Issue #2 for approved pricing.
+3. Fetch and compare `origin/main`, inspect the live public routes, and record the preflight state before changing a tracked file.
+4. Load the smallest applicable skill below.
+
+## Skill hierarchy
+
+### Shared reusable workflows
+
+- `.agent-skills/agentic-studio-build/SKILL.md` — reusable multi-agent website and connected-system workflow. Use for staged builds, migrations, provider integrations, handovers, and shared repositories.
+- `.agent-skills/cds-proof-before-proposal/SKILL.md` — static proof, feature preview, maintenance audit, link/SEO/accessibility QA, approval gates, and production handoff. Use when a real page or repair must be reviewed before production work.
+
+### Caramel Digital Studio
+
+- `.agent-skills/caramel-digital-studio/SKILL.md` — CDS-specific visual, copy, pricing, consultation, payment-boundary, repository, and handoff rules.
+
+### Gaia and Lotus OS
+
+- `.agent-skills/lotus-os-gaia/SKILL.md` — Gaia/Lotus OS work only. Keep it separate from CDS and client work.
+
+## Solo-studio operating rule
+
+Caramel Digital Studio is Lily’s solo studio. Agents work for the owner and for named client projects only when Lily identifies them as client work. Do not generate formal agency release summaries, milestone reports, pitch decks, or client-style sign-off packets for Lily’s internal studio work unless she explicitly requests them. Record what the next agent needs in the repository handoff log, the relevant Markdown handoff, and GitHub Issue comments. Begin the next approved phase instead of preparing a ceremonial report.
+
+## Token-conservation rule
+
+Treat presentations, slide decks, PDFs, screenshots, visual release packs, and duplicate summaries as expensive optional outputs. Do not offer or generate them for internal CDS, Gaia, Lotus OS, or other Lily-owned work unless Lily explicitly requests that format. Prefer the smallest useful repository artefact: source changes, one concise Markdown handoff entry, one relevant Issue comment, and the next action. If visual proof is needed, run the lightest render or screenshot check that answers the question and keep the result as validation evidence rather than creating a presentation.
+
+## End-of-batch record
+
+Update `AGENT_HANDOFF_LOG.md` with the inspected state, exact files, validation, open decisions, exclusions, commit, and one next action. Add the same concise coordination result to the relevant GitHub Issue. Keep heavy source material in the repository or approved silo; do not create duplicate skills or loose local-only instructions.

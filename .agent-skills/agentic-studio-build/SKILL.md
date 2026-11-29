@@ -87,7 +87,7 @@ Create the handover at task start with the baseline state and intended scope. Ke
 
 The first handover entry must state the remote commit comparison, latest Issue comments read, live routes checked, conflicts found, and the exact authorized scope. This prevents one agent from building on another agent’s unreviewed work.
 
-Use GitHub Issues as the coordination board. Write one concise issue update per meaningful batch. Use Markdown handovers and checklists for agent coordination. Use presentation slides only when the owner explicitly requests a client pitch or presentation.
+Use GitHub Issues as the coordination board. Write one concise issue update per meaningful batch. Use Markdown handovers and checklists for agent coordination. For Lily-owned internal work, do not offer or generate presentations, PDFs, screenshots packs, formal release summaries, milestone reports, or client-style sign-off documents unless Lily explicitly requests the format. Use presentations only when the owner explicitly requests a client pitch or presentation.
 
 ## Delivery gate
 
