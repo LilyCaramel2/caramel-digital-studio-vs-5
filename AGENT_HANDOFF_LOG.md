@@ -99,13 +99,13 @@ Reviewed the current `main` checkout, `index.html`, `pricing.html`, `start.html`
 
 No Gaia, Lily-code, Lotus OS, High Tide Tours, Learn AI to Earn, Cape Plaster & Pools, client site, Vite workflow, booking provider, payment integration, GitHub Actions workflow, Cloudflare configuration, Vercel configuration, deployment, commit, or push was performed.
 
-### Review state
+### Review state — historical checkpoint, superseded
 
-The repair is uncommitted and requires owner review. Run source, accessibility, link, and desktop/mobile visual checks before any commit or deployment.
+At the time this entry was written, the repair was uncommitted and awaiting source, accessibility, link, and desktop/mobile visual checks. It was subsequently reviewed, committed, pushed, and live-verified below. Do not use this historical checkpoint as the current repository state.
 
-### Next concrete action
+### Next concrete action — historical checkpoint, superseded
 
-Render and review the four changed public pages, then ask Lily to approve the named repository, branch, and phase before committing, pushing, or deploying.
+The historical next action was to render the changed pages and obtain approval before commit/push. That action was completed by the later repair and live-verification entries.
 
 
 ## 2026-11-23 — repair committed and pushed
@@ -123,7 +123,6 @@ No Vercel deployment, Cloudflare change, booking integration, GitHub Actions wor
 After the push, the first raw public requests returned a 403 edge response. A retry with a standard browser user-agent returned HTTP 200 for `pricing.html`, `start.html`, and `work.html`.
 
 The live HTML confirmed the corrected `#030508` near-black token, `R499` Care Plan pricing, `50% to begin` payment wording, and the direct Fiverr profile link. The live verification completed successfully through the existing Cloudflare/Vercel path. No further repair batch is pending from this audit.
-
 
 ## 2026-11-23 — 05A static integration and skill workflow prepared
 
@@ -505,3 +504,14 @@ The Caramel and generic build skills now require agents to distinguish verified,
 ### Next action
 
 Shortlist and test one small Gemma model and one small Qwen model in a separate approved local batch. Keep the static site unchanged. Design a secured Render endpoint separately before deployment.
+## 2026-11-23 — maintenance audit completed
+
+The follow-up maintenance pass inspected the five public pages, `script.js`, both unintegrated HTML drafts, the agent handoffs, Git history, and the public routes. The approved pricing remains consistent: Essential Care R499/month + R1,500 setup, Growth Care R699/month + R2,500 setup, Pro Care R999/month + R4,500 setup; six-month initial term, then month-to-month with 30 days’ notice; small sites 50/50; larger builds 40/40/20. No stale R190, R370, R399, R610, or old 12-month Care/Empowerment ladder remains in the public pricing copy.
+
+The mobile navigation script now assigns an accessible navigation ID, links the toggle with `aria-controls`, closes after a navigation link is selected, and closes on Escape. The unintegrated consultation and calendar drafts are explicitly `noindex,nofollow,noarchive`; their broken fragment and booking-placeholder links now return to the functional `start.html` enquiry page without inventing a booking destination.
+
+The five public pages now include canonical URLs, Open Graph metadata, and Twitter summary metadata. Added `robots.txt` disallowing the unintegrated drafts and referencing `sitemap.xml`, plus a sitemap containing only the five public pages. This is source-level SEO maintenance; live hosting must serve these files after the repository’s normal deployment path runs.
+
+The corrected cross-page audit found no remaining local-link targets missing from the public pages or drafts after the repair. Fiverr still returned HTTP 403 human verification and LinkedIn HTTP 999 in live checks; these are external platform responses, not broken repository links. The live site previously returned HTTP 200 for the main public pages and assets; `/sitemap.xml` was HTTP 404 before this source repair.
+
+This maintenance work is recorded in GitHub Issues #1 and #2. The reusable `cds-proof-before-proposal` skill was generalized to apply to static proofs, template builds, feature previews, maintenance audits, and production handoffs across projects, while retaining the static-proof-before-production principle. No Vite workflow, Next.js migration, booking integration, deployment configuration, or other silo was changed.

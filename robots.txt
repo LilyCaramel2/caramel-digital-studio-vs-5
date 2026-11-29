@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /PRICING_05A_DIGITAL_MARKETING_GUIDANCE.html
+Disallow: /GOOGLE_CALENDAR_05A_BOOKING_WIDGET.html
+Sitemap: https://www.carameldigitalstudio.com/sitemap.xml

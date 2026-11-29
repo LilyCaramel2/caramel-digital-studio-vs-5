@@ -1,12 +1,22 @@
 const initializeSite = () => {
-  document.querySelectorAll('header nav').forEach((nav) => {
+  document.querySelectorAll('header nav').forEach((nav, index) => {
     const button = document.createElement('button');
+    const navId = nav.id || `primary-navigation-${index + 1}`;
+    nav.id = navId;
     button.className = 'mobile-nav-toggle lg:hidden';
     button.type = 'button';
     button.setAttribute('aria-label', 'Open navigation');
     button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', navId);
     button.textContent = '☰';
     nav.before(button);
+
+    const closeNavigation = () => {
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-label', 'Open navigation');
+      button.textContent = '☰';
+      nav.classList.remove('mobile-nav-open');
+    };
 
     button.addEventListener('click', () => {
       const isOpen = button.getAttribute('aria-expanded') === 'true';
@@ -14,6 +24,11 @@ const initializeSite = () => {
       button.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
       button.textContent = isOpen ? '☰' : '×';
       nav.classList.toggle('mobile-nav-open', !isOpen);
+    });
+
+    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeNavigation));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeNavigation();
     });
   });
 

@@ -233,3 +233,27 @@ Commit and push completed in this repair batch after the recorded validation che
 - Existing coordination log: `AGENT_HANDOFF_LOG.md`
 - Existing voice guidance: `AGENT_HANDOFF_2026-11-18_CARAMEL_VOICE.md`
 - Consultation integration review: `CONSULTATION_PRICING_PAGE_INTEGRATION_REVIEW_2026-11-18.md`
+
+## Follow-up maintenance audit — 2026-11-23
+
+The review-only follow-up was executed rather than left as a proposal. It inspected all five public pages, `script.js`, the two unintegrated draft HTML files, agent Markdown files, Git history, and the current public route set.
+
+### Completed in this follow-up
+
+- Reconciled the stale pending-review language in `AGENT_HANDOFF_LOG.md` as historical and preserved the full prior record.
+- Confirmed the approved public pricing remains exact: R499/R699/R999 Care Plans; R1,500/R2,500/R4,500 setup fees; six-month initial term followed by month-to-month with 30 days’ notice; 50/50 for small sites; 40/40/20 for larger builds.
+- Improved `script.js` mobile navigation with `aria-controls`, generated navigation IDs, close-on-link selection, and Escape-key close behavior.
+- Repaired the two draft-only broken link patterns without inventing a booking URL: the nonexistent `#consultation-booking` fragment and the `GOOGLE_CALENDAR_BOOKING_PAGE_URL` placeholder now return to `start.html`.
+- Added `noindex,nofollow,noarchive` to both unintegrated drafts so they are not treated as public SEO pages.
+- Added canonical, Open Graph, and Twitter summary metadata to `index.html`, `capabilities.html`, `work.html`, `pricing.html`, and `start.html`.
+- Added repository `robots.txt` and `sitemap.xml`; the sitemap includes only the five public pages and robots disallows the unintegrated drafts.
+- Added the maintenance record to `AGENT_HANDOFF_LOG.md` and the corresponding GitHub Issue comments.
+- Generalized `/home/ubuntu/skills/cds-proof-before-proposal/SKILL.md` without creating a duplicate skill; validation result is recorded in the final handoff.
+
+### Link and live-status findings
+
+The corrected local cross-page audit passes for public pages and drafts. Before this source repair, the live `/sitemap.xml` route returned HTTP 404. The existing public pages and assets returned HTTP 200 with a browser user-agent. Fiverr returned HTTP 403 because of human verification and LinkedIn returned HTTP 999; both external destinations remain correctly linked and those responses are platform protection behavior, not local navigation failures.
+
+### Deliberately excluded
+
+No Next.js migration, Vite workflow, booking integration, payment integration, GitHub Actions workflow, Vercel or Cloudflare configuration, deployment command, or Silo A/B/C work was performed. The new crawl files will require the repository’s normal hosting deployment path before their live status can be rechecked.
