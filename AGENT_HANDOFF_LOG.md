@@ -604,3 +604,15 @@ The affected skill files passed the official validator. `git diff --check` passe
 No new duplicate skill, presentation, PDF, screenshot package, or unrelated silo work was created.
 ### Next concrete action
 Commit and push the skill-filing rule, then verify the repository checker, clean working tree, and `HEAD == origin/main`.
+
+## 2026-11-30 — Supabase prerequisite script and provider-evidence guardrail
+### Inspected
+Searched all tracked repository content and filenames for Supabase implementation markers, environment/configuration files, migrations, schemas, clients, and routes. No implementation or secret configuration was found. Existing matches are planning references, especially `NEXT_JS_CONNECTED_SYSTEMS_HANDOFF_2026-11-18.md` and related future-phase handovers. Reviewed all open GitHub Issues: Issue #1 remains open for coordination; Issue #2 remains open for approved pricing and bounded client scope, with no new pricing decision.
+### Produced
+Added `SUPABASE_INTEGRATION_PREREQUISITES_SCRIPT.md`, an explicitly requested concise presentation script. Updated the reusable agentic-build, CDS, and generic proof skills to distinguish `PLANNED`, `IMPLEMENTED`, `PENDING`, and `UNKNOWN` provider evidence and to reconcile existing Supabase work before creating duplicates.
+### Validation
+The repository search found no Supabase schema, migration, client, route, environment file, or provider configuration. Skill validation and repository checks are required before commit. No public website, pricing, deployment, or Vite source changed.
+### Deliberately excluded
+No slide deck, Supabase project, database, schema, migration, API route, authentication, storage, environment variable, or Next.js integration was created.
+### Next concrete action
+Validate the four repository skills, review the script, run the repository checker, then commit and push this documentation-only update.

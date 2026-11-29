@@ -19,6 +19,8 @@ Before and during the task, inspect the repository skill hierarchy. Reuse an app
 
 Read the project handover, issue board, current source, and any approved brand or content references. Separate confirmed decisions, recommendations, placeholders, and open questions.
 
+When checking a provider such as Supabase, distinguish planning references from implementation evidence. Search content and filenames for schemas, migrations, clients, routes, environment references, and configuration, then label each result as `PLANNED`, `IMPLEMENTED`, `PENDING`, or `UNKNOWN`. Do not infer a working integration from an architecture handover. Reuse or reconcile existing provider work before creating a duplicate.
+
 ## Preserve the current layer
 
 Keep the existing stack until the owner approves a migration. Extend the current implementation with native patterns. Treat a future framework as a separate phase with a written architecture handoff and a review checkpoint.

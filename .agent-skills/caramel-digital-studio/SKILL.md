@@ -23,6 +23,8 @@ When the owner places the migration phase on hold, prioritise the static website
 
 Keep Next.js, HubSpot, Supabase, Render, Linear, and advanced application architecture in future-phase handovers. Prepare migration notes and component plans separately. Keep the current static build clean and coherent.
 
+When reviewing Supabase or another future provider, distinguish planning references from implementation evidence. Search for schemas, migrations, clients, routes, environment references, and configuration; label findings `PLANNED`, `IMPLEMENTED`, `PENDING`, or `UNKNOWN`. Do not infer a working integration from an architecture handover. Reconcile Lily-supplied provider work before creating anything new.
+
 Read `MODEL_ROUTING_AND_RENDER_INTEGRATION_HANDOVER.md` before planning local models, Google Workspace automation, Render endpoints, webhook receivers, workers, or future decision layers. Keep model routing and hosted services outside the static source until the connected-systems phase is approved.
 
 Read `CARAMEL_OPERATING_SYSTEM_MODEL_ROUTING_SUMMARY_2026-11-25.md` for the current verification state. Never describe a local model route or Render endpoint as configured until a runtime, endpoint, authentication, privacy controls, and test evidence exist.
