@@ -19,7 +19,7 @@ Before and during the task, inspect the repository skill hierarchy. Reuse an app
 
 Read the project handover, issue board, current source, and any approved brand or content references. Separate confirmed decisions, recommendations, placeholders, and open questions.
 
-When checking a provider such as Supabase, distinguish planning references from implementation evidence. Search content and filenames for schemas, migrations, clients, routes, environment references, and configuration, then label each result as `PLANNED`, `IMPLEMENTED`, `PENDING`, or `UNKNOWN`. Do not infer a working integration from an architecture handover. Reuse or reconcile existing provider work before creating a duplicate.
+Treat a merely suggested future provider such as Supabase as `IDEA` only. Do not search for hidden setup, dispatch provider agents, create schemas, or prepare integration tasks until the owner explicitly confirms that the account exists and the provider phase is authorised. Once activated, distinguish `PLANNED`, `IMPLEMENTED`, `PENDING`, and `UNKNOWN` evidence and reconcile existing work before creating anything new.
 
 ## Preserve the current layer
 

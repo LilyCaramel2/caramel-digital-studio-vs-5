@@ -28,6 +28,8 @@ This repository contains the readable Markdown skill files agents should use for
 
 Every agent must inspect the existing `.agent-skills/` hierarchy before and during a task. If a relevant skill already exists, read and reuse it rather than creating a duplicate. If the task requires a related skill that is missing, or the agent develops a reusable workflow, add or update its readable Markdown `SKILL.md` in the correct hierarchy, validate it with the official skill validator, and record the skill path and reason in `AGENT_HANDOFF_LOG.md` and the relevant GitHub Issue. Do not leave skills only in a local runtime, unnamed files, loose prompts, or unlogged copies. Keep Gaia/Lotus, CDS, client/demo, and shared skills in their correct silo or repository location.
 
+Treat merely suggested future services as `IDEA` only. Do not search for hidden configuration, create architecture, dispatch agents, or prepare implementation tasks for Supabase or another future provider until Lily explicitly confirms that the account exists and setup work is approved.
+
 ## Solo-studio operating rule
 
 Caramel Digital Studio is Lily’s solo studio. Agents work for the owner and for named client projects only when Lily identifies them as client work. Do not generate formal agency release summaries, milestone reports, pitch decks, or client-style sign-off packets for Lily’s internal studio work unless she explicitly requests them. Record what the next agent needs in the repository handoff log, the relevant Markdown handoff, and GitHub Issue comments. Begin the next approved phase instead of preparing a ceremonial report.

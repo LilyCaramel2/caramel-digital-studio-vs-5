@@ -616,3 +616,13 @@ The repository search found no Supabase schema, migration, client, route, enviro
 No slide deck, Supabase project, database, schema, migration, API route, authentication, storage, environment variable, or Next.js integration was created.
 ### Next concrete action
 Validate the four repository skills, review the script, run the repository checker, then commit and push this documentation-only update.
+
+## 2026-11-30 — correction: Supabase is an unstarted idea
+### Owner correction
+Lily clarified that Supabase has not been opened or started. All prior Supabase references are suggestions or future architecture ideas only. Agents must not search for hidden Supabase setup, dispatch Supabase agents, create schemas, or prepare integration tasks.
+### Rule updated
+Supabase and other merely suggested future providers are now labelled `IDEA` only. Work begins only after Lily explicitly confirms that the account exists and authorises the provider phase. Updated the repository index, operations guide, agentic-build skill, CDS skill, generic proof skill, and prerequisite script.
+### Deliberately excluded
+No Supabase search task, account setup, schema, migration, integration, architecture task, or agent dispatch is authorised.
+### Next action
+Continue only with the currently authorised static CDS work. Wait for Lily’s explicit activation before mentioning Supabase as an active workstream.

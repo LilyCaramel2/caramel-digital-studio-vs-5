@@ -316,7 +316,7 @@ Use static HTML, CSS, JavaScript and local assets when the client needs to evalu
 
 Scope a CMS, database, account system or integration after the client approves the static HTML proof and the feature requires managed content, user accounts, stored records, workflows or external services.
 
-When a future provider such as Supabase is mentioned, distinguish planning references from implementation evidence. Search for schemas, migrations, clients, routes, environment references, and configuration, label findings `PLANNED`, `IMPLEMENTED`, `PENDING`, or `UNKNOWN`, and reconcile existing provider work before creating a duplicate.
+When a future provider such as Supabase is merely mentioned, treat it as `IDEA` only. Do not search for hidden setup or prepare provider work until the owner explicitly confirms that the account exists and the provider phase is authorised. Only after activation should agents distinguish `PLANNED`, `IMPLEMENTED`, `PENDING`, and `UNKNOWN` evidence.
 
 ### Stop for approval
 

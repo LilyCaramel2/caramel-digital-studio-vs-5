@@ -10,6 +10,8 @@
 
 **Skill filing rule:** Every agent must inspect the existing `.agent-skills/` hierarchy before and during the task. Reuse an applicable skill instead of duplicating it. If a related skill is missing or a reusable workflow is developed, add or update the correctly filed Markdown `SKILL.md`, run the official validator, and record its path and purpose in `AGENT_HANDOFF_LOG.md` and the relevant GitHub Issue. Do not leave skills only in a local runtime, loose prompts, unnamed files, or unlogged copies.
 
+**Future-provider boundary:** A suggested Supabase or other provider is an `IDEA`, not an active task. Do not search the repository for hidden setup, dispatch provider agents, create schemas, or write integration plans until Lily explicitly confirms the account exists and authorises that work.
+
 ## Where important work lives
 
 Repository Markdown files are the durable handovers for future agents. Use clear dated names for substantial decisions, checklists, simulations, payment instructions, and next-agent tasks. Keep the working source in the repository and record each meaningful batch in Issue #1.

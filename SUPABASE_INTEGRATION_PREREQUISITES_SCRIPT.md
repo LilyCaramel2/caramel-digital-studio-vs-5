@@ -20,7 +20,7 @@ Those references are architectural notes, not working configuration. No implemen
 
 The approved workflow remains static proof first, review second, and connected systems later. Supabase work begins only after Lily identifies the existing source material, confirms the target repository and silo, approves the application phase, and reviews a bounded implementation proposal.
 
-The next agent must search the repository and Lily’s supplied work for any existing Supabase schema, project, route, environment reference, or database decision before designing anything new. Existing work must be reused or reconciled rather than duplicated.
+Supabase is currently only an idea. No agent should search for hidden Supabase work, dispatch Supabase tasks, or prepare integration architecture. That work begins only after Lily explicitly confirms that she has opened the account and authorises the setup phase.
 
 ## 4. Minimum prerequisites
 
@@ -52,4 +52,4 @@ Supabase is therefore a later application-data phase, not a reason to alter the 
 
 GitHub Issue #1 remains open for agent coordination. GitHub Issue #2 remains open for the approved pricing and bounded client scope: Essential Care R499, Growth Care R699, Pro Care R999, with the approved setup fees and payment terms recorded there. Neither issue authorises Supabase implementation.
 
-The next concrete action is to locate Lily’s existing Supabase work, attach or reference it in the correct repository or Silo, and return with a source-of-truth comparison before any schema or integration code is created.
+There is no Supabase next action at this stage. The next concrete action is whatever Lily explicitly authorises for the current static CDS work. Supabase becomes an active task only after Lily confirms that the account exists and asks agents to begin setup.
