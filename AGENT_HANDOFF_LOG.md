@@ -515,3 +515,32 @@ The five public pages now include canonical URLs, Open Graph metadata, and Twitt
 The corrected cross-page audit found no remaining local-link targets missing from the public pages or drafts after the repair. Fiverr still returned HTTP 403 human verification and LinkedIn HTTP 999 in live checks; these are external platform responses, not broken repository links. The live site previously returned HTTP 200 for the main public pages and assets; `/sitemap.xml` was HTTP 404 before this source repair.
 
 This maintenance work is recorded in GitHub Issues #1 and #2. The reusable `cds-proof-before-proposal` skill was generalized to apply to static proofs, template builds, feature previews, maintenance audits, and production handoffs across projects, while retaining the static-proof-before-production principle. No Vite workflow, Next.js migration, booking integration, deployment configuration, or other silo was changed.
+
+
+## 2026-11-30 — handoff state synchronized after remote-history review
+
+### Current repository state
+
+The current checkout is `main` in `LilyCaramel2/caramel-digital-studio-vs-5`. Local `HEAD` and `origin/main` are both `2bcca3f4a928e5ddeaa7f473e46fda0ecfecb575`, commit `2bcca3f maintain CDS navigation and SEO surfaces`. The working tree is clean before this documentation update. The maintenance commit was rebased onto the newer remote history before push, preserving the intervening model-routing, Render, Google-first coordination, writing-standard, and payment-handoff commits. No force-push was used.
+
+### Current website and maintenance state
+
+The active public site remains the static HTML, Tailwind CDN, CSS, and JavaScript build. No Vite workflow was introduced. The final maintenance batch changed only the previously identified CDS surfaces: the five public HTML pages, `script.js`, the two partial draft snippets, `robots.txt`, `sitemap.xml`, and the two maintenance handoff records. The approved pricing and payment terms remain R499/R699/R999 Care Plans, R1,500/R2,500/R4,500 setup fees, a six-month initial term followed by month-to-month with 30 days’ notice, 50/50 for small sites, and 40/40/20 for larger builds.
+
+Mobile navigation now has generated navigation IDs, `aria-controls`, close-on-link behavior, and Escape-key handling. Draft-only links resolve to `start.html` without inventing a booking URL. The drafts are marked as private, non-indexable partial previews and are disallowed in `robots.txt`. The five public pages have canonical, Open Graph, and Twitter summary metadata. The sitemap contains only the five public pages.
+
+### Validation and live state
+
+The corrected local cross-page audit found no missing local targets or target-page fragments. Pricing, payment, metadata, private-draft markers, `robots.txt`, and `sitemap.xml` checks passed. The official validator for `/home/ubuntu/skills/cds-proof-before-proposal/SKILL.md` passed. `git diff --check` passed before the maintenance commit.
+
+The latest live browser-user-agent check returned HTTP 200 for `/`, `/index.html`, `/capabilities.html`, `/work.html`, `/pricing.html`, `/start.html`, `/robots.txt`, `/sitemap.xml`, `/styles.css`, and `/script.js`. Fiverr currently returns HTTP 404 in the latest check, while an earlier check returned HTTP 403 human verification; the profile contents and review count remain unverified in this environment. LinkedIn currently returns HTTP 999. These external responses are recorded limitations, not proof that the local hrefs are malformed.
+
+### Coordination state
+
+GitHub Issue #1 and Issue #2 contain the maintenance comments, including the exact pricing, link, SEO, live-status, handoff, and reusable-skill evidence. The detailed audit handoff preserves its original repair history and contains the follow-up maintenance section. Earlier entries that say the repair was pending, uncommitted, or awaiting the next review are historical checkpoints and are superseded by the later committed, pushed, and synchronized entries.
+
+The older detailed audit text also contains historical statements about the repository’s workflow and file inventory at the time it was written. Use this current log entry, the current repository tree, and the latest Git history for present state. Do not treat historical “no workflow” or “next action” statements as current instructions when later repository commits supersede them.
+
+### Deliberately still excluded
+
+No Next.js migration, Vite migration, booking or payment integration, Google Calendar configuration, Cloudflare or Vercel configuration change, public deployment command, Gaia/Lily-code/Lotus OS work, client-site work, or other Silo A/B/C work was performed in this synchronization batch. The current next action is owner-directed review of the pushed CDS state, not another unapproved repair or migration batch.
