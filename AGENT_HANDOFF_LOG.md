@@ -925,3 +925,9 @@ Issue #1 received the owner page-range update at `https://github.com/LilyCaramel
 ### Next concrete action
 
 Commit and push `pricing.html` and the handoff record, verify `HEAD == origin/main` and a clean tree, then record the final Issue #1 completion comment. Lily reviews the pricing page before any publication or deployment decision.
+
+### Universal brand-demo correction completed
+
+Updated `pricing.html` so the standard website offer explicitly includes a branded visual demo for every client. The copy now states that Lily develops the brand when needed, creates a logo when needed, supplies typography and imagery, and shows a modern glassmorphic UI direction before production. The same standard is reflected in the core package description, visual-demo section, brand section, and terms. The existing prices, page ranges, payment structure and visual system remain unchanged.
+
+The owner update was logged on Issue #1 at `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476712240`. Brand-standard assertions, HTML parsing, `git diff --check`, exact diff review and `scripts/check_agent_governance.py` passed. No deployment, public release, provider change, merge or branch action occurred before this entry.
