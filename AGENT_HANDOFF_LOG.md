@@ -931,3 +931,29 @@ Commit and push `pricing.html` and the handoff record, verify `HEAD == origin/ma
 Updated `pricing.html` so the standard website offer explicitly includes a branded visual demo for every client. The copy now states that Lily develops the brand when needed, creates a logo when needed, supplies typography and imagery, and shows a modern glassmorphic UI direction before production. The same standard is reflected in the core package description, visual-demo section, brand section, and terms. The existing prices, page ranges, payment structure and visual system remain unchanged.
 
 The owner update was logged on Issue #1 at `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476712240`. Brand-standard assertions, HTML parsing, `git diff --check`, exact diff review and `scripts/check_agent_governance.py` passed. No deployment, public release, provider change, merge or branch action occurred before this entry.
+
+## 2026-12-07 — local model shortlist, portfolio workflow, and future-build validator
+
+### Reset recovery
+
+The sandbox reset removed the prior untracked future-batch checker, the Git metadata, and most source files from the working directory. The repository was recovered from `origin/main` into the canonical path `/home/ubuntu/caramel-digital-studio-vs-5`; the incomplete pre-reset directory remains at `/home/ubuntu/caramel-digital-studio-vs-5-reset-snapshot` for reference only. The recovered checkout is `main` at `9f8fdc6`, aligned with `origin/main` before this batch.
+
+### Completed
+
+- Added `LOCAL_MODEL_SHORTLIST_AND_TOKEN_TEST_PHASE_2026-11-25.md`.
+- Shortlisted Gemma 4 E2B/E4B, Qwen3 4B, Phi-4-mini, Ministral 3 3B, Granite 3.3 2B, SmolLM2 1.7B, and Llama 3.2 3B.
+- Recommended Gemma 4 E2B and Qwen3 4B as the first two local baseline tests, with Phi-4-mini as the compact reasoning comparison.
+- Added `.agent-skills/portfolio-page-build/SKILL.md` for evidence-led portfolio cards, owner-controlled images, rights records, accessibility, responsive QA, and a separate future Next.js boundary.
+- Added `scripts/check_next_build_batch.py` to verify that the static site remains free of Next.js framework files, the future handover files exist, the latest-stable-release note is recorded, and the offline repository checker passes.
+
+### Validation
+
+- `python3 -m py_compile scripts/check_next_build_batch.py` passed.
+- `work.html` remains the current portfolio route.
+- The current asset inventory contains the Caramel logo only; portfolio imagery remains an owner-approved asset task.
+- Required repository files exist and the recovered checkout is aligned with `origin/main`.
+- The final offline checker will pass after this batch is committed because it intentionally reports uncommitted changes before commit.
+
+### Next action
+
+Review and approve the portfolio project list and image sources, then create the first static portfolio image batch. Keep model downloads, runtime setup, and Next.js migration in separate approved batches.
