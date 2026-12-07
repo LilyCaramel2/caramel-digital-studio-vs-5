@@ -36,6 +36,8 @@ Payment documentation is split by purpose. Use `payment.html` for the public, qu
 
 Before opening an editor or changing a tracked file, complete the coordination preflight: fetch `origin/main`, compare local `HEAD` with `origin/main`, read the complete `AGENT_HANDOFF_LOG.md`, read the latest detailed handoff, inspect the relevant GitHub Issue comments, inspect the live public routes, and record the current scope. Inherited summaries are orientation only and never replace these checks.
 
+Post the `agent_start` record and complete the task TODO list in Issue #1 before editing. Use the durable fields and checkpoint template in `docs/caramel/AGENT-CHECKPOINT-AND-RESUME-PROTOCOL.md`. Record planned files, excluded work, owner decisions, and provider dependencies before implementation.
+
 Then read `AGENT_SKILLS_INDEX.md` and the smallest applicable `.agent-skills/*/SKILL.md`. Run:
 
 ```bash
@@ -78,7 +80,7 @@ For each of the ten public V5 routes, verify locale, unique title, meta descript
 
 If an agent stalls, stop the current process rather than waiting indefinitely. Inspect the terminal and repository state. Keep any completed file changes if they are valid. Run the checker and `git status` before resuming. Continue from the latest handoff-log entry and Issue #1 comment. Never assume that a stalled process completed a commit or push.
 
-If a task ends early, record the partial result, current commit, changed files, checks completed, open decisions, and one next action. A later agent should be able to resume from the repository alone.
+If a task ends early or the available token or session budget becomes limited, stop starting new work and record the partial result before the session ends. Add a `CHECKPOINT_UPDATE` to `AGENT_HANDOFF_LOG.md`, update Issue #1, record the current commit, changed files, checks completed, blockers, open decisions, and one next action. A later agent should be able to resume from the repository and Issue #1 alone.
 
 ## Payment safety boundary
 
