@@ -10,6 +10,12 @@ This repository is Caramel Digital Studio V5. Read this file first, then read `A
 4. Record `REMOTE_STATE`, `HANDOFF_STATE`, `ISSUE_STATE`, `LIVE_STATE`, `CONFLICTS`, and `AUTHORIZED_SCOPE`.
 5. Inspect `.agent-skills/` and reuse the smallest applicable skill.
 
+## Log-first and interruption-safe work
+
+Before editing a tracked file, add one `agent_start` record to Issue #1 containing the purpose, authorised scope, excluded scope, inspected evidence, current commit, planned files, and a TODO list. Use explicit `TODO`, `IN_PROGRESS`, `BLOCKED`, `OWNER_DECISION_REQUIRED`, and `DONE` states.
+
+When tokens, time, context, a browser session, a provider key, or an external service becomes a constraint, stop starting new work. Write a checkpoint to `docs/caramel/AGENT-CHECKPOINT-AND-RESUME-PROTOCOL.md`, update `AGENT_HANDOFF_LOG.md`, and add the partial state to Issue #1. Record changed files, current commit, working-tree state, checks, blockers, remaining work, and one next safe action. A returning agent must be able to resume from the repository and Issue #1 without a private conversation summary.
+
 ## Verified-action rule
 
 Never claim that a commit, push, Issue comment, deployment, validator, audit, or external action completed until the result is independently checked. For GitHub comments, capture the returned URL or re-read the Issue and confirm the comment body. For commits and pushes, confirm `HEAD == origin/main`. For validators and audits, preserve the command result. If a command fails or its result is unclear, report it as unverified and do not write completion language.
@@ -24,7 +30,7 @@ A suggested Supabase or other provider is an `IDEA`, not an active task. Do not 
 
 ## End-of-batch record
 
-Update `AGENT_HANDOFF_LOG.md`, add one concise comment to the relevant GitHub Issue, run the applicable checks, and verify all external actions. File any reusable skill under `.agent-skills/<skill-name>/SKILL.md`, validate it, and record its path in the handoff and Issue.
+Update `AGENT_HANDOFF_LOG.md`, add one concise comment to the relevant GitHub Issue, run the applicable checks, and verify all external actions. File any reusable skill under `.agent-skills/<skill-name>/SKILL.md`, validate it, and record its path in the handoff and Issue. Use `docs/caramel/AGENT-CHECKPOINT-AND-RESUME-PROTOCOL.md` for the start, interruption and resume fields.
 
 ## Branch and security hygiene
 

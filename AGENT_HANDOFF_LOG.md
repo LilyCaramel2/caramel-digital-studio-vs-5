@@ -957,3 +957,38 @@ The sandbox reset removed the prior untracked future-batch checker, the Git meta
 ### Next action
 
 Review and approve the portfolio project list and image sources, then create the first static portfolio image batch. Keep model downloads, runtime setup, and Next.js migration in separate approved batches.
+
+
+## 2026-12-07 — log-first checkpoint and resume protocol
+
+### Purpose
+
+Strengthen the existing multi-agent operating process so a task remains recoverable when an agent reaches a token, context, browser, provider, or session limit.
+
+### Inspected
+
+- Current remote `main`: `91e5057aecc4a4c7457e5ede6ce5b1a11f0a6687`.
+- `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, this handoff log, the latest detailed handoff, Issue #1, Issue #2, current workflows, and the open SEO schedule PR.
+- Existing Supabase boundary and current Web3Forms form work.
+
+### Changed
+
+- Added `docs/caramel/AGENT-CHECKPOINT-AND-RESUME-PROTOCOL.md`.
+- Added the log-first requirement to `AGENTS.md`.
+- Added explicit start, interruption, checkpoint and resume requirements to `AGENT_OPERATIONS_AND_TESTING.md`.
+
+### Operating decision
+
+Every meaningful batch starts with an Issue #1 task list and `agent_start` record. When execution becomes constrained, the agent records a checkpoint before the session ends. The checkpoint includes completed work, active work, changed files, current commit, working-tree state, checks, blockers, remaining items and one next safe action.
+
+### Provider state
+
+Supabase remains an IDEA and activation-gated workstream. Provider keys remain owner-supplied and private. The current batch records the dependency without handling or storing key values.
+
+### Validation and repository state
+
+Validation, commit, push and Issue #1 `agent_end` records follow after the documentation diff is checked. Public pages, payment wording, Web3Forms configuration, Cloudflare configuration, deployment configuration and Version 3 remain outside this batch.
+
+### Next action
+
+Run the repository and governance checks, commit and push the documentation-only checkpoint branch, independently verify the remote branch, then add the final `agent_end` record to Issue #1.
