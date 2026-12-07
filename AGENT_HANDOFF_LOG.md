@@ -732,3 +732,8 @@ Validate the intended main changes and repository skill, commit and push the mai
 The exact rerun after the verified Issue #1 `agent_end` record passed all four jobs at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/actions/runs/47775330075: structural agent-file validation, current-main Issue #1 evidence, stale/preview branch hygiene, and CodeQL JavaScript/TypeScript analysis using CodeQL Action v4. The earlier run `47775128185` failed only because it ran before the final `agent_end` comment existed; it is not treated as a code or security failure.
 
 The run emitted the existing GitHub Actions Node.js 20 deprecation warning for actions currently forced onto Node.js 24. No CodeQL v4 failure or new security finding was reported. The review-only PR remains open at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/pull/3 with the Vercel preview status verified at `https://caramel-digital-studio-vs-5-5nutoYYa1tx3uc241vp9m7eet6dw.vercel.app`. Lily retains the decision to merge, retain, close, or delete the preview branch.
+
+
+## 2026-12-07 — Vercel preview access correction
+
+The GitHub Vercel deployment status is `success` for deployment `8341716229`, with canonical deployment URL `https://caramel-digital-studio-vs-5-7ebid82bc-lily-caramels-projects.vercel.app`. A direct unauthenticated request redirects to Vercel login, so this session verifies deployment completion but does not verify an anonymously accessible public preview page. The earlier guessed `vercel.app` alias returned HTTP 404 and is not a valid preview claim. Record the preview as `deployment completed; public preview access unverified/auth-gated` until Lily or an authenticated browser verifies it.
