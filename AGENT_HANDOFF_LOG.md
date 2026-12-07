@@ -642,3 +642,53 @@ The fresh repository audit found no prior `AGENTS.md`; this batch adds it. The g
 No Supabase account, schema, migration, integration, agent dispatch, or automatic provider work was created.
 ### Next concrete action
 Push this governance repair, then verify the new commit appears in Issue #1 and confirm the clean remote state.
+
+## 2026-12-07 — manual governance verification, branch hygiene, and future cryptography note
+
+### Verified
+
+The manually dispatched workflow run `47769652645` passed both existing jobs, including structural governance and current-main-commit evidence for Issue #1: https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/actions/runs/47769652645
+
+The remote branch `caramel/seo-migration-schedule-2026-12-04` points to commit `be9a6a9d75207dd5dfba52eb457f6b654c9e56df`, dated 2026-12-04, with message `docs: add dual-market SEO migration schedule`. It has no open pull request and is only three days old in this review, so it is an active preview/migration candidate, not a stale branch. No branch was closed or deleted.
+
+### Produced
+
+Added `scripts/check_branch_hygiene.py`. Scheduled and manual governance checks identify non-main branches, report their latest commit URL, date, message, divergence from `main`, changed files, and open-PR state, and fail only when an unmerged branch exceeds 14 days without an open pull request. They never delete branches automatically.
+
+Added a CodeQL JavaScript/TypeScript analysis job using `github/codeql-action` with `build-mode: none`. This is a lightweight static scan, not a claim of complete security coverage. Added branch, security, and owner-decision rules to `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, and the deterministic governance checker.
+
+Added a source-backed future cryptography note to `SUPABASE_INTEGRATION_HANDOVER.md`. It distinguishes Cloudflare TLS 1.3 hybrid key agreement from full application, database, and secret protection, records `X25519MLKEM768`, NIST ML-KEM, origin compatibility, visibility checks, and future envelope-key rotation principles.
+
+### Deliberately excluded
+
+No Supabase account, schema, migration, secret, key, Cloudflare setting, Vercel setting, branch deletion, pull request closure, public page, pricing, deployment, or Vite workflow was changed.
+
+### Next concrete action
+
+Commit and push this documentation and governance update only after local checks pass. Then verify the pushed commit, workflow result, Issue #1 comment URL/body, and `HEAD == origin/main` independently.
+
+### Owner-decision correction
+
+Branch reports are evidence, never permission. Only Lily decides whether a branch is retained, merged, closed, deleted, or deployed. Age thresholds and repository notes cannot substitute for that decision.
+
+## 2026-12-07 — repository-wide agent board and SEO preview clarification
+
+### Inspected
+
+Read the latest Issue #1 comments, including the current `agent_start` record and verified branch evidence. Inspected the non-main branch `caramel/seo-migration-schedule-2026-12-04` at commit `be9a6a9d75207dd5dfba52eb457f6b654c9e56df`. It contains one Markdown file, `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md`, covering Version 3 and Version 5 SEO migration, content scheduling, metadata, visual/accessibility QA, release gates, and monitoring. It is project documentation, not application code or a deployment preview. No open pull request or preview URL exists.
+
+### Changed
+
+Expanded the Issue #1 protocol from branch-only coordination to every agent batch. Added structured `agent_start` and `agent_end` evidence requirements, owner-decision boundaries, branch identification fields, and the rule that substantive documents remain in the repository and are linked from Issues rather than pasted into them. Updated the reusable `.agent-skills/agentic-studio-build/SKILL.md` and the repository skill index with the same protocol and the SEO schedule review reference.
+
+### Validation
+
+The reusable skill validator passed. The branch evidence checker passed and reported the preview branch as three days old, one commit ahead and one behind `main`, with the required Issue #1 evidence present. The repository governance checker passed and `git diff --check` passed. Commit and push verification remain pending for this batch.
+
+### Deliberately excluded
+
+No branch merge, closure, deletion, deployment, public-site change, Vite workflow, or Supabase activation was performed.
+
+### Next concrete action
+
+Commit and push the reviewed governance and skill updates, then post and reread the structured `agent_end` record in Issue #1 and run the expanded manual governance workflow.

@@ -24,6 +24,10 @@ This repository contains the readable Markdown skill files agents should use for
 
 - `.agent-skills/lotus-os-gaia/SKILL.md` — Gaia/Lotus OS work only. Keep it separate from CDS and client work.
 
+### Current review references
+
+- `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md` — SEO migration and content schedule currently on preview branch `caramel/seo-migration-schedule-2026-12-04`; review the branch before merge or adoption. Issue #1 should link to this document and record agent activity, not contain the document body.
+
 ## Related-skill filing rule
 
 Every agent must inspect the existing `.agent-skills/` hierarchy before and during a task. If a relevant skill already exists, read and reuse it rather than creating a duplicate. If the task requires a related skill that is missing, or the agent develops a reusable workflow, add or update its readable Markdown `SKILL.md` in the correct hierarchy, validate it with the official skill validator, and record the skill path and reason in `AGENT_HANDOFF_LOG.md` and the relevant GitHub Issue. Do not leave skills only in a local runtime, unnamed files, loose prompts, or unlogged copies. Keep Gaia/Lotus, CDS, client/demo, and shared skills in their correct silo or repository location.

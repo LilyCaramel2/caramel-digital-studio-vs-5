@@ -7,6 +7,14 @@ description: Plan and deliver staged client websites and digital systems across 
 
 Use this skill for reusable client-build workflows where several agents or project phases share one repository and delivery record.
 
+## Coordination board contract
+
+Use the repository’s designated coordination Issue, normally Issue #1, for agent evidence only. Before editing, post one concise `agent_start` record containing `agent`, `repository`, `branch`, `purpose`, `authorised_scope`, `inspected`, `current_commit`, `planned_files`, and `excluded`. After validation, post one `agent_end` record containing `changed_files`, `checks`, `external_actions`, `verification`, `remaining`, `next_action`, and the final commit or unverified state. For branch work also record the latest commit URL, divergence, changed files, and pull-request state.
+
+Treat Issue comments and repository notes as coordination evidence, never as owner permission. Never infer approval to merge, close, delete, deploy, or activate a provider from an age threshold, an issue entry, or a handoff. Verify every external action independently and report unclear results as unverified.
+
+Keep substantive checklists, schedules, architecture notes, and handovers as Markdown files in the repository’s documentation tree. Link to those files from the Issue; do not paste the document body into the coordination Issue. Use `docs/<area>/` when the material is reusable project documentation and add its path to the repository skill index when agents need it during preflight.
+
 When a project contains `AGENT_LANGUAGE_PROTOCOL.md`, load it as the shared baseline for agent communication, public copy, client replies, invoices, forms, chatbots, translations, and handovers. When `CARAMEL_WRITING_AUDIT_AGENTIC.md` exists, apply its purpose, meaning, voice, language, and delivery passes. Apply client-specific voice rules after the shared baseline and keep each domain’s identity separate.
 
 ## Discovery gate
@@ -91,7 +99,7 @@ Create the handover at task start with the baseline state and intended scope. Ke
 
 The first handover entry must state the remote commit comparison, latest Issue comments read, live routes checked, conflicts found, and the exact authorized scope. This prevents one agent from building on another agent’s unreviewed work.
 
-Use GitHub Issues as the coordination board. Write one concise issue update per meaningful batch. Use Markdown handovers and checklists for agent coordination. For Lily-owned internal work, do not offer or generate presentations, PDFs, screenshots packs, formal release summaries, milestone reports, or client-style sign-off documents unless Lily explicitly requests the format. Use presentations only when the owner explicitly requests a client pitch or presentation.
+Use GitHub Issues as the coordination board. Write one concise start and end record per meaningful batch. Use Markdown handovers and checklists for substantive documentation, then link them from the Issue. For Lily-owned internal work, do not offer or generate presentations, PDFs, screenshots packs, formal release summaries, milestone reports, or client-style sign-off documents unless Lily explicitly requests the format. Use presentations only when the owner explicitly requests a client pitch or presentation.
 
 ## Delivery gate
 

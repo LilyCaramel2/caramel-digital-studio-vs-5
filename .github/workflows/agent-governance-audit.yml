@@ -12,6 +12,7 @@ on:
 permissions:
   contents: read
   issues: read
+  pull-requests: read
 
 jobs:
   structure:
@@ -46,3 +47,43 @@ jobs:
             echo "Issue #1 has no verified comment containing current main commit $sha"
             exit 1
           }
+          grep -F 'agent_end=' /tmp/issue-1-comments.txt || {
+            echo "Issue #1 has no structured agent_end record for the current batch"
+            exit 1
+          }
+          for marker in changed_files= checks= verification= remaining= next_action=; do
+            grep -F "$marker" /tmp/issue-1-comments.txt || {
+              echo "Issue #1 agent_end evidence is missing required field: $marker"
+              exit 1
+            }
+          done
+
+  branch-hygiene:
+    name: Check stale preview branches
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check remote branch age and pull-request state
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          MAIN_BRANCH: main
+          STALE_BRANCH_DAYS: 14
+        run: python3 scripts/check_branch_hygiene.py
+
+  codeql:
+    name: Run CodeQL security analysis
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork == false }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          build-mode: none
+      - uses: github/codeql-action/analyze@v3

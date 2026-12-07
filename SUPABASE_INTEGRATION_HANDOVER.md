@@ -6,6 +6,16 @@ Lily has not opened a Supabase account. No Supabase integration has started. Do 
 
 Older repository documents mention Supabase as a possible future application-data layer. Those references are suggestions only and are not implementation evidence.
 
+## Future cryptography note — not an active task
+
+Cloudflare documents support for post-quantum **hybrid key agreement** on TLS 1.3 connections using `X25519MLKEM768`, while noting that a connection is only post-quantum protected when the client also supports the hybrid agreement. Cloudflare also documents support for hybrid key agreement between its edge and compatible origins, plus more limited post-quantum signature support on origin-facing features. This does **not** mean that every request, origin, certificate signature, application secret, database record, or Supabase connection is automatically post-quantum secure. The actual negotiated algorithm and the Cloudflare-to-origin path must be checked. [Cloudflare PQC overview](https://developers.cloudflare.com/ssl/post-quantum-cryptography/) [Cloudflare PQC to origin](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/)
+
+NIST FIPS 203 standardises ML-KEM as a key-encapsulation mechanism with parameter sets ML-KEM-512, ML-KEM-768, and ML-KEM-1024. This repository does not select an algorithm or claim compliance. Any future choice must be made against the actual providers, libraries, protocols, client compatibility, and data-retention period. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
+
+When the provider phase is explicitly activated, evaluate envelope encryption rather than putting long-lived plaintext keys in the application or database: generate a per-record or per-write data-encryption key where appropriate, encrypt the data locally, wrap that key with a centrally protected key-encryption key, and store only the ciphertext, wrapped key, key identifier, and required metadata. The key-encryption key must remain in the selected KMS or secret-management system. Define cryptoperiods, rotation, incident rotation, access separation, audit logging, backup/recovery, and re-wrapping before implementation. These are planning principles, not a present Supabase schema or migration. [NIST SP 800-57 Part 1](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) [Google Cloud envelope encryption guidance](https://docs.cloud.google.com/kms/docs/envelope-encryption) [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+
+Cloudflare's current visibility tooling can expose negotiated visitor and origin key-exchange groups in analytics and logs. If this is revisited, verify actual negotiated connections and document the limits instead of inferring protection from DNS or proxying alone. [Cloudflare PQ visibility](https://blog.cloudflare.com/post-quantum-visibility/)
+
 ## Activation gate
 
 Supabase becomes an active workstream only when Lily explicitly confirms both:

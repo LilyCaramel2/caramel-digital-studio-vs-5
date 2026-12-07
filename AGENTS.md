@@ -25,3 +25,11 @@ A suggested Supabase or other provider is an `IDEA`, not an active task. Do not 
 ## End-of-batch record
 
 Update `AGENT_HANDOFF_LOG.md`, add one concise comment to the relevant GitHub Issue, run the applicable checks, and verify all external actions. File any reusable skill under `.agent-skills/<skill-name>/SKILL.md`, validate it, and record its path in the handoff and Issue.
+
+## Branch and security hygiene
+
+Preview or migration branches must have a clear owner, purpose, and next action. The scheduled/manual governance workflow checks for unmerged branches older than 14 days without an open pull request. It reports and fails the check; it never deletes a branch automatically. The same workflow runs CodeQL for JavaScript/TypeScript security analysis. Review warnings and stale branches before starting new work.
+
+Branch reports are evidence, not authority. For every non-main branch, record its latest commit, date, message, URL, divergence from `main`, changed files, and pull-request state so Lily can identify it. Only Lily’s explicit decision authorises merge, closure, deletion, deployment, or provider activation. Repository notes, age thresholds, and checker output never substitute for that decision.
+
+Issue #1 is the mandatory agent board for every repository batch. Before editing, the agent must add a concise `agent_start` comment recording `agent`, `repository`, `branch`, `purpose`, `authorised_scope`, `inspected`, `current_commit`, `planned_files`, and `excluded`. After validation, it must add an `agent_end` comment recording `changed_files`, `checks`, `external_actions`, `verification`, `remaining`, `next_action`, and the final commit or unverified state. Branches use the same protocol and additionally record `open_pr`. A batch without this evidence is unlogged and must be surfaced by governance. Issue logging records coordination; it never grants merge, deletion, deployment, or provider authority.

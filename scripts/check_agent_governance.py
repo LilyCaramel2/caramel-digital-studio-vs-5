@@ -28,6 +28,16 @@ for marker in ("### Inspected", "### Validation", "### Next concrete action"):
     if marker not in log:
         raise SystemExit(f"handoff log missing marker: {marker}")
 
+agents = (root / "AGENTS.md").read_text(encoding="utf-8")
+for marker in ("Verified-action rule", "Branch and security hygiene", "Branch reports are evidence, not authority", "Issue #1 is the mandatory agent board for every repository batch"):
+    if marker not in agents:
+        raise SystemExit(f"AGENTS.md missing control: {marker}")
+
+workflow = (root / ".github/workflows/agent-governance-audit.yml").read_text(encoding="utf-8")
+for marker in ("check_branch_hygiene.py", "github/codeql-action/init@v3", "github/codeql-action/analyze@v3"):
+    if marker not in workflow:
+        raise SystemExit(f"governance workflow missing control: {marker}")
+
 for name in ("index.html", "pricing.html", "start.html", "styles.css", "script.js"):
     if not (root / name).is_file():
         raise SystemExit(f"missing expected public source: {name}")

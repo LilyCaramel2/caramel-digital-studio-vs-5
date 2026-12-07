@@ -14,6 +14,12 @@
 
 **Verified-action rule:** Never claim a commit, push, Issue comment, deployment, validator, or audit completed until the result is independently checked. Capture the returned Issue-comment URL or reread the Issue, confirm `HEAD == origin/main` after pushes, and preserve validator or audit output. Treat failed or unclear commands as unverified.
 
+**Branch and security hygiene:** The scheduled/manual governance workflow checks unmerged branches older than 14 days without an open pull request and runs CodeQL for JavaScript/TypeScript. It reports stale branches and never deletes them automatically. Each preview branch needs an owner, purpose, and next action before it is left for review.
+
+Branch reports are evidence, not permission. The report must show the latest commit URL, date, message, ahead/behind counts, changed files, and open pull requests so Lily can recognise the work. Only Lily decides whether a branch is merged, closed, deleted, deployed, or retained.
+
+Issue #1 is the mandatory agent board for every repository batch. Before editing, post one `agent_start` comment with `agent`, `repository`, `branch`, `purpose`, `authorised_scope`, `inspected`, `current_commit`, `planned_files`, and `excluded`. After validation, post one `agent_end` comment with `changed_files`, `checks`, `external_actions`, `verification`, `remaining`, `next_action`, and the final commit or unverified state. Branch batches additionally record `open_pr`. The governance job checks that the current main commit is represented in a structured end record. This records coordination; it does not grant merge, deletion, deployment, or provider authority.
+
 ## Where important work lives
 
 Repository Markdown files are the durable handovers for future agents. Use clear dated names for substantial decisions, checklists, simulations, payment instructions, and next-agent tasks. Keep the working source in the repository and record each meaningful batch in Issue #1.
