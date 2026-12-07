@@ -110,3 +110,7 @@ Use GitHub Issues as the coordination board. Write one concise start and end rec
 Before merge or publication, confirm that the intended layer remains intact, locked decisions remain preserved, new copy follows the audience rules, links and forms work, accessibility checks pass or have recorded findings, credentials remain protected, and owner approval is recorded.
 
 Always leave the completed handover and coordination update, including for review builds and partial implementation batches.
+
+## Review-only PR comment pattern
+
+When drafting a review-only PR comment, state the changed-file scope, checklist status, unresolved blockers, exact provider/deployment evidence, direct access result, owner decision required, and what the action does not authorise. Use `deployment complete; preview access unverified/auth-gated` for a login redirect, 404, or untested preview. Label the text `DRAFT` unless it has actually been posted and reread.

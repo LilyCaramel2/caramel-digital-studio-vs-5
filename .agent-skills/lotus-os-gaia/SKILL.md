@@ -49,3 +49,7 @@ Separate stable knowledge, project data, credentials, agent instructions, user c
 ## Handover
 
 Start a handover at task start. Record repository, branch, source, owner intent, audience, decisions, files, checks, security notes, open questions, deployment state, issue references, and next action. Update it throughout the work. Always leave the completed handover, including partial and interrupted work.
+
+## Review-only status comment pattern
+
+For an owner-review status comment, state scope, evidence, unresolved decisions, external access result, and the authority boundary. Distinguish process success from outcome access; use `deployment complete; preview access unverified/auth-gated` when a provider reports success but direct access redirects, returns 404, or remains untested. Mark drafts clearly and reread posted comments.

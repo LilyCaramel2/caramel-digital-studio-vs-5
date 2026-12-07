@@ -127,3 +127,7 @@ Before delivery:
 ### CI and preview evidence
 
 Report GitHub Action job conclusions separately from Node runtime deprecation annotations. A successful Vercel check confirms deployment processing, not anonymous page access. Record the exact integration-posted preview URL and test its direct response; classify a login redirect, 404, or untested route as preview access unverified.
+
+## Review-only PR comment pattern
+
+For a CDS review comment, summarise the documentation or source scope, current SEO/release state, unresolved owner decisions, CI result, Vercel deployment status, and direct preview access. Say `deployment complete; preview access unverified/auth-gated` when access redirects to login, returns 404, or has not been tested. Drafts remain unposted until owner approval.

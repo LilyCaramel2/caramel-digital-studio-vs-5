@@ -769,3 +769,29 @@ Validate all four skills and repository governance, review the exact diff, commi
 ### Final verification for the skill-update batch
 
 The automatic governance workflow for commit `90937d1c9d20aeacd525b9da37c436adf6541ff8` passed at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/actions/runs/47776872765. CodeQL v4 and structural skill/governance validation passed; the branch-hygiene job was skipped by the workflow condition for this push event. The working tree and `origin/main` were synchronized before this log-only update.
+
+## 2026-12-07 — PR #3 comment draft and reusable review-comment evidence pattern
+
+### Inspected
+
+Reviewed Issue #1 start record `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476521848`, PR #3 metadata/checks, the documentation-only SEO schedule on `caramel/seo-migration-schedule-2026-12-04`, the exact Vercel bot URL, the latest handoff entries, the skill index, and all four repository-hosted skills.
+
+### Confirmed state
+
+PR #3 remains open against `main` with one changed Markdown file and all seven required checks successful; two checks are skipped. The SEO schedule contains the gate evidence contract, PR review-only gate, preview-result gate, rollback/revert gate, and blank page-completion record. Version 3 identity/market/language/currency/contact decisions and Version 5 identity/local-area/pricing/payment/legal/provider decisions remain unresolved, so the schedule is review material rather than release-ready. Vercel reports deployment completion, but direct unauthenticated access to `https://caramel-digital-studio-vs-5-git-c-a39b1b-lily-caramels-projects.vercel.app` redirects to Vercel login; the correct wording is `deployment complete; preview access unverified/auth-gated`, not public preview access.
+
+### Changed
+
+Added a concise, reusable review-only PR comment pattern to all four existing skills: `.agent-skills/agentic-studio-build/SKILL.md`, `.agent-skills/caramel-digital-studio/SKILL.md`, `.agent-skills/cds-proof-before-proposal/SKILL.md`, and `.agent-skills/lotus-os-gaia/SKILL.md`. The pattern requires exact scope, evidence, unresolved owner decisions, provider status, direct access result, authority boundary, and clear `DRAFT` labeling until a comment is posted and reread.
+
+### Drafted but not posted
+
+Prepared a PR #3 comment for Lily’s review. No comment was posted to PR #3 because the request was to draft it. No external PR action was taken.
+
+### Validation and exclusions
+
+Official skill validators, the repository governance checker, `git diff --check`, exact diff review, commit, push, and clean-tree verification remain pending at this log entry. No PR merge, PR comment posting, deployment, branch closure/deletion, public-site change, workflow action-version change, Vite workflow, Supabase/provider activation, presentation, PDF, or screenshot pack was performed.
+
+### Next concrete action
+
+Run the four skill validators and repository governance checks, inspect the exact diff, commit and push the documentation-only skill/handoff update with the required attribution, verify `HEAD == origin/main` and a clean tree, then add the final `agent_end` record to Issue #1. Lily decides whether to post the draft, merge PR #3, or otherwise dispose of its preview branch.

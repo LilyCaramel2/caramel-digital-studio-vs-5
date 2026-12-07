@@ -365,3 +365,7 @@ Pause before:
 ### Preview verification rule
 
 Treat a green deployment or preview-integration check as provider evidence only. Verify the exact URL posted by the integration with a direct request or authenticated browser check. Record `accessible`, `auth-gated`, `404`, or `unverified`; never describe a deployment as a usable preview when access has not been tested.
+
+## Review-only PR comment pattern
+
+When a proof or preview is under review, state the exact file scope, approval gate, deployment evidence, direct access result, and remaining owner decision. Separate a provider’s successful deployment from a usable preview. Use `preview access unverified/auth-gated` for login redirects, 404 responses, or untested access, and label a comment `DRAFT` until posted and reread.
