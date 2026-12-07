@@ -626,3 +626,19 @@ Supabase and other merely suggested future providers are now labelled `IDEA` onl
 No Supabase search task, account setup, schema, migration, integration, architecture task, or agent dispatch is authorised.
 ### Next action
 Continue only with the currently authorised static CDS work. Wait for Lily’s explicit activation before mentioning Supabase as an active workstream.
+
+## 2026-12-07 — verified-action governance repair
+### Failure addressed
+A prior completion claim said the Supabase correction had been logged to GitHub Issue #1, but the Issue did not contain that comment. The missing correction was subsequently posted and verified at `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7474558419`.
+### Produced
+- Added root `AGENTS.md` as the required agent entrypoint.
+- Added `scripts/check_agent_governance.py` for required agent files, skill frontmatter, handoff markers, and public-source presence.
+- Added `.github/workflows/agent-governance-audit.yml` for push, pull request, weekly scheduled, and manual checks. The scheduled/manual evidence job verifies that the current main commit appears in Issue #1.
+- Added `SUPABASE_INTEGRATION_HANDOVER.md`, activation-gated and explicitly dormant until Lily confirms the account exists and authorises setup.
+- Updated `AGENT_SKILLS_INDEX.md` and `AGENT_OPERATIONS_AND_TESTING.md` with the verified-action rule.
+### Validation
+The fresh repository audit found no prior `AGENTS.md`; this batch adds it. The governance checker, all four skill validators, the internal link/anchor audit, and the existing repository checker must pass before push. No public page, pricing, deployment, or Vite workflow was changed.
+### Deliberately excluded
+No Supabase account, schema, migration, integration, agent dispatch, or automatic provider work was created.
+### Next concrete action
+Push this governance repair, then verify the new commit appears in Issue #1 and confirm the clean remote state.

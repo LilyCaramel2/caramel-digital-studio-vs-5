@@ -1,0 +1,48 @@
+name: Agent governance audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  structure:
+    name: Validate agent files and handoff structure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Check repository governance
+        run: python3 scripts/check_agent_governance.py
+
+  issue-evidence:
+    name: Verify current main commit is logged
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Confirm Issue #1 contains the current commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha="$(git rev-parse --short HEAD)"
+          gh api --paginate \
+            -H 'Accept: application/vnd.github+json' \
+            "/repos/${{ github.repository }}/issues/1/comments" \
+            --jq '.[].body' > /tmp/issue-1-comments.txt
+          grep -F "$sha" /tmp/issue-1-comments.txt || {
+            echo "Issue #1 has no verified comment containing current main commit $sha"
+            exit 1
+          }

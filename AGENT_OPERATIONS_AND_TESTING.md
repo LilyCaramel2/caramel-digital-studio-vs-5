@@ -6,11 +6,13 @@
 
 **Coordination board:** [GitHub Issue #1](https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1).
 
-**Repository skill index:** `AGENT_SKILLS_INDEX.md`. Read the smallest applicable skill from `.agent-skills/` directly in the repository. These Markdown files are the agent-readable source of truth; do not assume a local `.skill` package is available.
+**Agent entrypoint:** `AGENTS.md`. Read it first, then use `AGENT_SKILLS_INDEX.md` to load the smallest applicable skill from `.agent-skills/` directly in the repository. These Markdown files are the agent-readable source of truth; do not assume a local `.skill` package is available.
 
 **Skill filing rule:** Every agent must inspect the existing `.agent-skills/` hierarchy before and during the task. Reuse an applicable skill instead of duplicating it. If a related skill is missing or a reusable workflow is developed, add or update the correctly filed Markdown `SKILL.md`, run the official validator, and record its path and purpose in `AGENT_HANDOFF_LOG.md` and the relevant GitHub Issue. Do not leave skills only in a local runtime, loose prompts, unnamed files, or unlogged copies.
 
 **Future-provider boundary:** A suggested Supabase or other provider is an `IDEA`, not an active task. Do not search the repository for hidden setup, dispatch provider agents, create schemas, or write integration plans until Lily explicitly confirms the account exists and authorises that work.
+
+**Verified-action rule:** Never claim a commit, push, Issue comment, deployment, validator, or audit completed until the result is independently checked. Capture the returned Issue-comment URL or reread the Issue, confirm `HEAD == origin/main` after pushes, and preserve validator or audit output. Treat failed or unclear commands as unverified.
 
 ## Where important work lives
 

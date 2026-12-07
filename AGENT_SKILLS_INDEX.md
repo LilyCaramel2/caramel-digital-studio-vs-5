@@ -1,6 +1,6 @@
 # Agent skills index
 
-This repository contains the readable Markdown skill files agents should use for CDS V5 work. These are repository instructions, not `.skill` archives. Read the relevant `SKILL.md` directly from this tree before editing.
+This repository contains the readable Markdown skill files agents should use for CDS V5 work. Start with the root `AGENTS.md`, then read the relevant `SKILL.md` directly from this tree. These are repository instructions, not `.skill` archives.
 
 ## Load order for every new batch
 
