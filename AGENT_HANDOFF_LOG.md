@@ -725,3 +725,10 @@ No PR merge, branch closure, branch deletion, deployment, public-site edit, Vite
 ### Next action
 
 Validate the intended main changes and repository skill, commit and push the maintenance update, then independently verify `HEAD == origin/main`. Push the schedule clarification to the existing preview branch, open one review-only PR, inspect its exact base/head/files/open state and any Vercel preview status, and record the final evidence in Issue #1. Lily retains sole authority to merge, deploy, close, or delete.
+
+
+## 2026-12-07 — final governance workflow verification
+
+The exact rerun after the verified Issue #1 `agent_end` record passed all four jobs at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/actions/runs/47775330075: structural agent-file validation, current-main Issue #1 evidence, stale/preview branch hygiene, and CodeQL JavaScript/TypeScript analysis using CodeQL Action v4. The earlier run `47775128185` failed only because it ran before the final `agent_end` comment existed; it is not treated as a code or security failure.
+
+The run emitted the existing GitHub Actions Node.js 20 deprecation warning for actions currently forced onto Node.js 24. No CodeQL v4 failure or new security finding was reported. The review-only PR remains open at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/pull/3 with the Vercel preview status verified at `https://caramel-digital-studio-vs-5-5nutoYYa1tx3uc241vp9m7eet6dw.vercel.app`. Lily retains the decision to merge, retain, close, or delete the preview branch.
