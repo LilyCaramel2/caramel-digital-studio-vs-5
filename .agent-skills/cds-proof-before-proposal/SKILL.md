@@ -362,3 +362,6 @@ Pause before:
 - [ ] Client inputs stated.
 - [ ] Approval and payment gate stated.
 - [ ] Stage 1 production files remain unchanged.
+### Preview verification rule
+
+Treat a green deployment or preview-integration check as provider evidence only. Verify the exact URL posted by the integration with a direct request or authenticated browser check. Record `accessible`, `auth-gated`, `404`, or `unverified`; never describe a deployment as a usable preview when access has not been tested.

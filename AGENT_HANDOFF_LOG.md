@@ -737,3 +737,30 @@ The run emitted the existing GitHub Actions Node.js 20 deprecation warning for a
 ## 2026-12-07 — Vercel preview access correction
 
 The GitHub Vercel deployment status is `success` for deployment `8341716229`, with canonical deployment URL `https://caramel-digital-studio-vs-5-7ebid82bc-lily-caramels-projects.vercel.app`. A direct unauthenticated request redirects to Vercel login, so this session verifies deployment completion but does not verify an anonymously accessible public preview page. The earlier guessed `vercel.app` alias returned HTTP 404 and is not a valid preview claim. Record the preview as `deployment completed; public preview access unverified/auth-gated` until Lily or an authenticated browser verifies it.
+
+
+## 2026-12-07 — Action runtime warning, PR #3, CodeQL v4, and skill evidence review
+
+### Inspected
+
+Reviewed the local workflow source, PR #3 metadata and checks, the Vercel bot comment, the current SEO checklist on `caramel/seo-migration-schedule-2026-12-04`, all four repository-hosted skills, and CodeQL v4 results from run `47775854645`.
+
+### Findings
+
+The Node.js 20 message is a GitHub Actions runtime deprecation annotation affecting `actions/checkout@v4` and `actions/setup-python@v5`, which GitHub is currently forcing onto Node 24. It did not fail a job or alter the CodeQL result. `setup-python@v5` also emitted Node’s `punycode` deprecation warning. CodeQL v4 completed successfully, with no reported CodeQL error or security finding in the inspected run. No action-major-version upgrade was authorised in this batch.
+
+PR #3 remains open with one documentation-only changed file, all PR checks successful, and no review decision recorded. The SEO checklist now has a clear phase-evidence contract and PR/preview/rollback gates, but its page-completion matrix is blank and Phase 0 identity, market, pricing, legal, and provider decisions remain unresolved, so it is not release-ready.
+
+The Vercel bot posted the exact preview URL `https://caramel-digital-studio-vs-5-git-c-a39b1b-lily-caramels-projects.vercel.app`; a direct request redirected to Vercel login. Record this as `deployment complete; preview access auth-gated`, not as an anonymously accessible preview.
+
+### Changed
+
+Updated all four existing repository skills, without creating a duplicate: `.agent-skills/agentic-studio-build/SKILL.md`, `.agent-skills/caramel-digital-studio/SKILL.md`, `.agent-skills/cds-proof-before-proposal/SKILL.md`, and `.agent-skills/lotus-os-gaia/SKILL.md`. Each now separates job conclusions from runtime warnings and provider deployment status from direct preview accessibility. This batch changed no public site or workflow action version.
+
+### Deliberately excluded
+
+No PR merge, deployment, branch closure/deletion, public-site edit, Vite workflow, Supabase/provider activation, presentation, PDF, or screenshot pack was created.
+
+### Next action
+
+Validate all four skills and repository governance, review the exact diff, commit and push the skill/handoff documentation, independently verify `HEAD == origin/main`, and record the final result in Issue #1. Lily reviews PR #3 and resolves the remaining SEO identity and release decisions.

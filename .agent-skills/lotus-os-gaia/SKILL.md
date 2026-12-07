@@ -15,6 +15,8 @@ Build intelligent systems that extend human capability and give people more time
 
 Begin every workflow with owner intention. Keep important outcomes visible. Make significant decisions reviewable. Keep validation in the workflow. Present agent reasoning and outputs clearly enough for review.
 
+Separate process status from outcome evidence. A successful automation or provider status proves that the process completed, not that the resulting page, endpoint, or account is accessible. Record runtime warnings separately from failures and label direct access as `accessible`, `auth-gated`, `404`, or `unverified` before calling an external result ready.
+
 Agents serve as supportive infrastructure. They preserve the owner’s freedom to create and keep purpose with the owner.
 
 ## Communication

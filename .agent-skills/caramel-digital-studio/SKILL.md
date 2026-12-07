@@ -124,3 +124,6 @@ Before delivery:
 - Record the exact next action in the handover and GitHub Issue.
 - Leave a complete handover before ending the task, even when the work remains in review.
 - Request owner approval before merge or publication.
+### CI and preview evidence
+
+Report GitHub Action job conclusions separately from Node runtime deprecation annotations. A successful Vercel check confirms deployment processing, not anonymous page access. Record the exact integration-posted preview URL and test its direct response; classify a login redirect, 404, or untested route as preview access unverified.

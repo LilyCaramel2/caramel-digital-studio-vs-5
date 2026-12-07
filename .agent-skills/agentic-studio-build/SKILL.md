@@ -13,6 +13,10 @@ Use the repository’s designated coordination Issue, normally Issue #1, for age
 
 Treat Issue comments and repository notes as coordination evidence, never as owner permission. Never infer approval to merge, close, delete, deploy, or activate a provider from an age threshold, an issue entry, or a handoff. Verify every external action independently and report unclear results as unverified.
 
+### External status and runtime-warning evidence
+
+Classify CI evidence separately: a job or step conclusion determines pass/fail; a runtime deprecation annotation is a warning to schedule for maintenance, not a failed check. Record the affected action and runtime warning without claiming that the warning changed application behaviour. For deployments, distinguish provider deployment success, a preview URL posted by the integration, and direct HTTP/browser access. A provider success with a 404, login redirect, or untested URL is `deployment complete; preview access unverified`, not a working public preview.
+
 Keep substantive checklists, schedules, architecture notes, and handovers as Markdown files in the repository’s documentation tree. Link to those files from the Issue; do not paste the document body into the coordination Issue. Use `docs/<area>/` when the material is reusable project documentation and add its path to the repository skill index when agents need it during preflight.
 
 When a project contains `AGENT_LANGUAGE_PROTOCOL.md`, load it as the shared baseline for agent communication, public copy, client replies, invoices, forms, chatbots, translations, and handovers. When `CARAMEL_WRITING_AUDIT_AGENTIC.md` exists, apply its purpose, meaning, voice, language, and delivery passes. Apply client-specific voice rules after the shared baseline and keep each domain’s identity separate.
