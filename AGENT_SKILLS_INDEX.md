@@ -26,7 +26,7 @@ This repository contains the readable Markdown skill files agents should use for
 
 ### Current review references
 
-- `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md` — SEO migration and content schedule currently on preview branch `caramel/seo-migration-schedule-2026-12-04`; review the branch before merge or adoption. Issue #1 should link to this document and record agent activity, not contain the document body.
+- [`docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md`](https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/blob/caramel/seo-migration-schedule-2026-12-04/docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md) — SEO migration and content schedule currently on preview branch `caramel/seo-migration-schedule-2026-12-04`; review the branch before merge or adoption. Issue #1 should link to this document and record agent activity, not contain the document body.
 
 ## Related-skill filing rule
 

@@ -34,7 +34,7 @@ for marker in ("Verified-action rule", "Branch and security hygiene", "Branch re
         raise SystemExit(f"AGENTS.md missing control: {marker}")
 
 workflow = (root / ".github/workflows/agent-governance-audit.yml").read_text(encoding="utf-8")
-for marker in ("check_branch_hygiene.py", "github/codeql-action/init@v3", "github/codeql-action/analyze@v3"):
+for marker in ("check_branch_hygiene.py", "github/codeql-action/init@v4", "github/codeql-action/analyze@v4"):
     if marker not in workflow:
         raise SystemExit(f"governance workflow missing control: {marker}")
 

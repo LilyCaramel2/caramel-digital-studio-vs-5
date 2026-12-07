@@ -702,3 +702,26 @@ Issue #1 contains the verified start record, branch evidence, and structured end
 ### Next concrete action
 
 Lily reviews the linked SEO schedule branch document and decides whether to retain it, open a review PR, or leave it for later. Agents must not infer that decision from branch age or workflow status.
+
+
+## 2026-12-07 — SEO release-gate review and CodeQL v4 maintenance
+
+### Inspected
+
+Reviewed Issue #1 authorization and scope-update comments, the existing preview branch `caramel/seo-migration-schedule-2026-12-04` at `be9a6a9d75207dd5dfba52eb457f6b654c9e56df`, and the complete `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md`. The branch is documentation-only and remains one commit ahead and three commits behind `main`; no branch closure or deletion is authorised.
+
+### Findings
+
+The schedule has clear phases and exit evidence, but its release gates did not explicitly require a named owner decision, a `PASS`/`BLOCKED`/`DEFERRED` state, an evidence path, an Issue #1 link, an explicit review-only PR state, a recorded Vercel preview result, or rollback/revert instructions. The existing `.agent-skills/agentic-studio-build/SKILL.md` already covers the required issue-first governance, evidence, owner-decision, and documentation-placement rules, so no duplicate skill or unnecessary skill rewrite was created.
+
+### Changed
+
+Updated `.github/workflows/agent-governance-audit.yml` from CodeQL Action `@v3` to `@v4` for both initialization and analysis. Updated `scripts/check_agent_governance.py` to require the v4 markers. Updated `AGENT_SKILLS_INDEX.md` to link directly to the SEO schedule on its preview branch. Updated the preview branch schedule with the concise gate evidence contract and the additional PR review, preview-result, and rollback/revert checks. No public website source changed.
+
+### Deliberately excluded
+
+No PR merge, branch closure, branch deletion, deployment, public-site edit, Vite workflow, Supabase activation, or Gaia/Lotus/client work was performed. A Vercel preview URL remains unverified until the PR exists and GitHub/Vercel status is inspected.
+
+### Next action
+
+Validate the intended main changes and repository skill, commit and push the maintenance update, then independently verify `HEAD == origin/main`. Push the schedule clarification to the existing preview branch, open one review-only PR, inspect its exact base/head/files/open state and any Vercel preview status, and record the final evidence in Issue #1. Lily retains sole authority to merge, deploy, close, or delete.
