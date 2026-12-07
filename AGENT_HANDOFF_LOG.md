@@ -801,3 +801,80 @@ Run the four skill validators and repository governance checks, inspect the exac
 All four official skill validators passed, `scripts/check_agent_governance.py` passed, `git diff --check` passed, and the exact diff contained only the four reusable skill sections and this handoff entry. Documentation commit `b70f17c5123d39266fbd8224054dc242f1e461a6` was pushed and independently verified with `HEAD == origin/main` and a clean working tree. The final Issue #1 record was posted and reread at `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476540005`.
 
 The PR #3 comment remains a draft and was not posted. No merge, deployment, branch closure/deletion, public-site change, workflow action-version change, Vite workflow, Supabase/provider activation, presentation, PDF, or screenshot pack occurred.
+
+## 2026-12-07 — official PR #3 owner-review draft and SEO decision inventory
+
+### Inspected
+
+Reviewed Issue #1 start record `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476573880`, PR #3 metadata, all PR checks, the Vercel bot status, the complete SEO migration checklist on `caramel/seo-migration-schedule-2026-12-04`, the skill index, and all four repository skills.
+
+### Confirmed state
+
+PR #3 is OPEN against `main`, has one documentation-only changed file, and has 7 successful checks, 2 skipped checks, and 0 pending checks. Vercel reports a ready deployment and provides `https://caramel-digital-studio-vs-5-git-c-a39b1b-lily-caramels-projects.vercel.app`; direct unauthenticated access redirects to Vercel login. Use `deployment complete; preview access unverified/auth-gated`. Do not describe this as an anonymously accessible public preview.
+
+### Owner-decision inventory
+
+The checklist’s unresolved Version 3 owner decisions are:
+
+- Public identity, address context, and production origin.
+- Approved market scope: UK, US, Europe, global, or separately approved markets.
+- Language, spelling, currency, and tax-display approach for each market.
+- Public contact route and the approved high-level Wise/Lloyds wording.
+- Whether and how to replace the current South African public identity.
+- Public pricing model: GBP, USD, EUR, enquiry-led ranges, or separate market routes.
+- Which Fish Hoek/Cape Town references belong to Version 5 and must be removed or rewritten in Version 3.
+- Privacy and cookie wording for the confirmed identity and provider set.
+- Quote-generator dataset and treatment of date-sensitive launch content.
+- Summer Launch page disposition: archive, redirect, or rewrite.
+- Payment details to retain at high level and keep private.
+- Separate approval of the Version 3 market profile and root `AGENTS.md` governance update.
+
+The checklist’s unresolved Version 5 owner decisions are:
+
+- South African business identity, public origin, and approved local-area list.
+- Approved ZAR pricing and current public payment-choice language.
+- Owners for legal, privacy, pricing, payment, and location approvals.
+- Private Web3Forms provider action: rotate, revoke, or restrict the exposed key.
+- Provider activity, quota, and submission review for suspicious activity.
+- Remediation route: restricted static submission key, direct-email transition, or approved server-side relay.
+- Approval of the focused Version 5 security branch and permission to apply the remediation script after private provider review.
+- Final approved Version 5 pricing and payment copy during the security change.
+- Local context and local service-area proof allowed by the approved market profile and owner evidence.
+- South African business-language decisions for Capabilities, Work, and Start.
+- Public payment wording and the private approved channel for payment instructions.
+- Privacy and cookie wording against the actual form and contact providers.
+- Whether future connected-system language is sufficiently labelled as planned.
+
+### Remaining evidence and implementation gates
+
+These are still open after owner decisions: both repository baselines; route metadata and page matrices; provider-key and privacy-reference inventory with values withheld; responsive and accessibility evidence; pair-audit and shared-phrase triage; Version 5 provider testing and remediation record; approved copy/source register; local-claim source list; route-by-route title, description, locale, canonical, social, sitemap, structured-data, form, consent, link, and accessibility evidence; rollback instructions; and explicit `PASS`, `BLOCKED`, or `DEFERRED` records with evidence path, Issue comment, decision owner, and next action.
+
+### Official PR #3 review comment draft — not posted
+
+> **Owner review required — PR #3 remains review-only**
+>
+> This PR changes one documentation file only: `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md`. It does not change public-site source or authorise merge, deployment, provider activation, publication, branch closure, or branch deletion.
+>
+> The checklist now defines a gate evidence contract. For each gate, Lily must record the named owner decision, repository evidence path or URL, relevant Issue comment, exactly one status (`PASS`, `BLOCKED`, or `DEFERRED`), blocker, and next action. Repository notes, automated checks, and branch age do not substitute for Lily’s approval.
+>
+> **Version 3 decisions still required:** public identity/origin/address context; approved market scope; language, spelling, currency and tax display; contact route and high-level Wise/Lloyds wording; public pricing model; separation of Fish Hoek/Cape Town references; privacy/cookie wording; quote-generator and dated Summer Launch treatment; private payment detail boundary; and approval of the market profile and root `AGENTS.md` governance change.
+>
+> **Version 5 decisions still required:** South African identity/origin/local-area list; ZAR pricing and public payment wording; legal/privacy/pricing/payment/location owners; Web3Forms key and provider review; remediation route; security-branch and script approval; final pricing/payment freeze; approved local context and proof; South African wording for Capabilities, Work and Start; privacy/cookie wording against actual providers; and confirmation that future connected-system language remains labelled as planned.
+>
+> The page-completion matrix and route-level SEO, accessibility, privacy, payment, provider, local-claim, responsive, rollback, and source evidence remain incomplete. The checklist is therefore review material, not release-ready.
+>
+> Current checks are green: 7 successful, 2 skipped, 0 pending. Vercel reports deployment completion and posted `https://caramel-digital-studio-vs-5-git-c-a39b1b-lily-caramels-projects.vercel.app`, but direct unauthenticated access redirects to Vercel login. The correct status is **deployment complete; preview access unverified/auth-gated**. This is not an anonymously accessible public preview.
+>
+> **Owner decision:** Lily chooses the status and evidence for each gate, then separately decides whether to post this comment, merge PR #3, retain the branch, close it, or delete it. No repository record or automated check grants that authority.
+
+### Skill and validation result
+
+No new skill was created because the existing four repository skills already contain the reusable owner-decision, review-only PR, provider-status, and auth-gated preview rules. All four official skill validators passed. `scripts/check_agent_governance.py` passed. `git diff --check` passed. `HEAD` equals `origin/main` at `329b7f4fd3849cc4f82c6813b535402ee2f29c05` and the working tree was clean before this handoff-log update.
+
+### Deliberately excluded
+
+The PR #3 comment was drafted but not posted. No PR merge, deployment, public-site change, branch closure/deletion, provider activation, Vite workflow, presentation, PDF, screenshot pack, or duplicate skill was created.
+
+### Next concrete action
+
+Lily reviews the draft and chooses the owner decision status and evidence for each Version 3 and Version 5 gate. No further PR or branch action is authorised until that decision.
