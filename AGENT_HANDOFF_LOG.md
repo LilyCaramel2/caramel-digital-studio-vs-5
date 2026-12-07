@@ -878,3 +878,50 @@ The PR #3 comment was drafted but not posted. No PR merge, deployment, public-si
 ### Next concrete action
 
 Lily reviews the draft and chooses the owner decision status and evidence for each Version 3 and Version 5 gate. No further PR or branch action is authorised until that decision.
+
+## 2026-12-07 — pricing page completeness correction preflight
+
+### Remote and repository state
+
+`origin/main` and local `HEAD` were aligned at `3f808dc7f5a6f70541c68c08650b947d06f65dee` before this batch. The working tree was clean. Issue #1 is the coordination board and Issue #2 is the pricing decision reference.
+
+### Inspected
+
+Read the current `pricing.html`, the CDS skill, copy-editing guidance, AGENTS.md, the current handoff tail, Issue #1, and Issue #2. The pricing page currently under-describes the standard build by using phrases such as `basic SEO`, `SEO foundations`, and `technical SEO foundations`, and it leads with exclusions around forms, maps, security, branding, image work, and the pre-payment demo.
+
+### Authorised scope
+
+Revise the existing pricing-page copy and package inclusions to reflect Lily’s stated standard: complete on-page and off-page SEO, proper contact forms, Google Map embeds, proper security, brand direction, image creation/treatment, and a substantial HTML demo before deposit. Preserve the existing prices, visual system, payment structure, page layout, and unrelated provider/configuration work.
+
+### Deliberately excluded
+
+No pricing changes, new provider integration, payment change, deployment, framework migration, public release, or unrelated page rewrite is authorised in this correction batch.
+
+### Owner correction during pricing revision
+
+Lily clarified that the website tiers must not create artificial customer limits. The Compact Site is **three to five pages**, and the R5,200 Starter Presence is **five to seven pages**. The pricing page must avoid restrictive `up to` wording for these tiers and present the generous scope as part of the standard offer.
+
+## 2026-12-07 — pricing page completeness and generous scope correction completed
+
+### Changed
+
+Updated `pricing.html` to present the complete standard website build rather than an upsell ladder. The page now states full on-page and off-page SEO, proper enquiry forms, Google Maps, security hardening, brand direction, image creation or treatment, and a proper HTML visual demo before the deposit. Removed the old `basic SEO metadata`, `SEO foundations`, and `technical SEO foundations` wording.
+
+Corrected the owner-approved website ranges:
+
+- Compact Site: three to five core pages.
+- Starter Presence: five to seven pages.
+
+Removed restrictive `up to three` and `up to five` wording from those website tiers. Existing prices, visual system, payment structure, care-plan prices, and unrelated provider configuration were preserved.
+
+### Validation
+
+Pricing copy assertions and Python HTML parsing passed. The pricing page has 23 local/relative references and all resolved successfully. `scripts/check_agent_governance.py` passed. `git diff --check` passed. Exact pricing and handoff diff reviewed.
+
+### External actions and exclusions
+
+Issue #1 received the owner page-range update at `https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7476699293`. No deployment, public release, provider change, payment change, framework migration, merge, branch action, or unrelated page rewrite was performed. Commit and push remain pending at this entry.
+
+### Next concrete action
+
+Commit and push `pricing.html` and the handoff record, verify `HEAD == origin/main` and a clean tree, then record the final Issue #1 completion comment. Lily reviews the pricing page before any publication or deployment decision.
