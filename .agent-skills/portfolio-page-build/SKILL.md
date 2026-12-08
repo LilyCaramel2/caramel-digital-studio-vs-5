@@ -5,7 +5,7 @@ description: Build and review static portfolio pages with evidence-led project c
 
 # Portfolio Page Build
 
-Use this skill for the current static portfolio page and for future reusable portfolio workflows. Keep the present implementation in HTML, CSS, Tailwind CDN, and JavaScript. Treat a future Next.js version as a separate approved phase.
+Use this skill for the current static portfolio page and for future reusable portfolio workflows. Keep the present implementation in HTML, CSS, Tailwind CDN, and JavaScript. Treat a future Next.js version as a separate approved phase. Keep South African portfolio evidence separate from the international-site portfolio; do not present local South African projects as UK client proof without a separate approved UK case study.
 
 ## Discovery gate
 
@@ -35,7 +35,7 @@ Use a small YAML, JSON, or Markdown record. Keep private client details, credent
 1. Inventory approved local assets before searching or generating anything.
 2. Prefer owner-supplied screenshots, approved logos, and original project visuals.
 3. Use a found image only with a recorded source URL, creator, licence, retrieval date, and permitted use.
-4. Use generated imagery only when the brief approves it and the asset record labels it as generated.
+4. Use generated imagery only when the brief approves it and the asset record labels it as generated. Never generate a fake screenshot of a real project.
 5. Copy approved assets into a repository `assets/portfolio/` folder with descriptive, stable filenames.
 6. Prepare responsive derivatives in WebP or AVIF where supported, with a useful fallback.
 7. Preserve aspect ratio, crop intentionally, and keep text inside screenshots readable.
@@ -43,7 +43,7 @@ Use a small YAML, JSON, or Markdown record. Keep private client details, credent
 9. Keep the first portfolio image eager or high priority only when it is part of the opening viewport.
 10. Review colour, contrast, compression, mobile cropping, focus order, reduced motion, and reduced transparency.
 
-Never invent project results, clients, reviews, awards, metrics, live URLs, or permissions. Use an honest project label such as `Interface study` or `Demo build` when that is the approved description.
+Never invent project results, clients, reviews, awards, metrics, live URLs, or permissions. Use an honest project label such as `Interface study` or `Demo build` when that is the approved description. If a live URL fails DNS or cannot be captured, show `Preview pending` and record the exact failure; do not replace it with generated project imagery.
 
 ## Portfolio card structure
 
@@ -54,7 +54,7 @@ Use the existing page language and visual patterns. Each card should present:
 - concise service label;
 - one specific outcome or purpose grounded in the project record;
 - technology or delivery stage where useful;
-- a clear action such as `View project`, `Read the case study`, or `Explore the interface`.
+- a clear, prominent action such as `View live site`, `Read the case study`, or `Explore the interface`; never make a tiny URL the only discoverable action.
 
 Keep copy affirmative, specific, and free of inflated agency language. Apply `AGENT_LANGUAGE_PROTOCOL.md` and `CARAMEL_WRITING_AUDIT_AGENTIC.md`.
 
@@ -72,7 +72,7 @@ Run the available offline checker. Also inspect:
 - reduced-motion and reduced-transparency preferences;
 - source cleanliness and absence of private metadata.
 
-Record findings in the handover. Leave image acquisition, generation, and publication as separate approval gates.
+Record findings in the handover. Record each screenshot URL, retrieval status, capture date, source type and permission status in a project evidence document. Leave image acquisition, generation, and publication as separate approval gates.
 
 ## Future migration boundary
 

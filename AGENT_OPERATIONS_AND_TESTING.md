@@ -20,6 +20,10 @@ Branch reports are evidence, not permission. The report must show the latest com
 
 Issue #1 is the mandatory agent board for every repository batch. Before editing, post one `agent_start` comment with `agent`, `repository`, `branch`, `purpose`, `authorised_scope`, `inspected`, `current_commit`, `planned_files`, and `excluded`. After validation, post one `agent_end` comment with `changed_files`, `checks`, `external_actions`, `verification`, `remaining`, `next_action`, and the final commit or unverified state. Branch batches additionally record `open_pr`. The governance job checks that the current main commit is represented in a structured end record. This records coordination; it does not grant merge, deletion, deployment, or provider authority.
 
+## Portfolio evidence boundary
+
+For the South African `work.html` portfolio, store factual captures in `assets/portfolio/` and record URLs, status, titles, visible evidence and permission status in `PORTFOLIO_VISUAL_EVIDENCE.md`. Keep `PORTFOLIO_CASE_STUDIES.md` separate from public HTML copy until each description is owner-approved. A DNS or access failure is a `Preview pending` state, not permission to fabricate a screenshot. Do not reuse South African local-business projects as UK portfolio proof; UK case studies require separate approved UK builds.
+
 ## Where important work lives
 
 Repository Markdown files are the durable handovers for future agents. Use clear dated names for substantial decisions, checklists, simulations, payment instructions, and next-agent tasks. Keep the working source in the repository and record each meaningful batch in Issue #1.

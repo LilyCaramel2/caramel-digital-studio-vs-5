@@ -19,6 +19,7 @@ This repository contains the readable Markdown skill files agents should use for
 ### Caramel Digital Studio
 
 - `.agent-skills/caramel-digital-studio/SKILL.md` — CDS-specific visual, copy, pricing, consultation, payment-boundary, repository, and handoff rules.
+- `.agent-skills/portfolio-page-build/SKILL.md` — evidence-led portfolio screenshots, project records, case-study copy, prominent live-site actions, responsive QA, and honest unavailable-preview handling.
 
 ### Gaia and Lotus OS
 
