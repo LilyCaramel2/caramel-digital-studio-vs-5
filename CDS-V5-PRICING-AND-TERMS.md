@@ -28,14 +28,15 @@ These prices are launch prices, not a promise that the same prices remain perman
 
 The US prices are a separate commercial ladder. They are not a live exchange-rate conversion. They account for international communication, payment fees, support, and delivery expectations.
 
-## Standard South African retainers
+## South African guided monthly website plans
 
-| Retainer | Price | Included direction |
-|---|---:|---|
-| Essential Care | **R450/month** | Basic updates, maintenance, and small agreed changes |
-| Managed Care | **R900/month** | Ongoing content changes, technical checks, and support within the agreed monthly allowance |
-| Care + SEO Growth | **R1,500/month** | Managed care plus defined SEO, Google Business, and reporting work |
-| SEO Authority | **R2,500/month** | Larger monthly SEO/content operation with agreed outputs and reporting |
+| Plan | Monthly price | Once-off setup | Initial term | Included direction |
+|---|---:|---:|---|---|
+| Essential Care | **R499/month** | **R1,500** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
+| Growth Care | **R699/month** | **R2,500** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
+| Pro Care | **R999/month** | **R4,500** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
+
+The monthly allowance is defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
 
 ## Standard US retainers
 
@@ -46,44 +47,33 @@ The US prices are a separate commercial ladder. They are not a live exchange-rat
 | Care + SEO Growth | **$175/month** | Care plus defined SEO and visibility work |
 | SEO Authority | **$295/month** | Larger monthly SEO, content, and reporting support |
 
-## Empowerment monthly website plans
+## Empowerment access pathway
 
-These plans are for African founders, sole traders, community businesses, and small local enterprises that need a professional web presence but cannot comfortably pay the full build price upfront. They are **access plans**, not unlimited service plans and not charity pricing. The client receives a defined site, hosting support, and a predictable monthly payment.
+Empowerment is the access pathway for African founders, sole traders, community businesses and small local enterprises. It is delivered through the Care Plans above, with a defined monthly allowance and a six-month initial term.
 
-| Plan | Price | Minimum term | Suitable for |
-|---|---:|---:|---|
-| Empowerment One-Page | **R399/month** | 12 months | One landing page for a service, product, professional, or small business |
-| Empowerment Presence | **R699/month** | 12 months | Up to three pages with contact, services, about, or gallery content |
-| Empowerment Business | **R999/month** | 12 months | Up to five pages, stronger local visibility, and a managed enquiry path |
+### Included across the Care Plans
 
-### Included in all Empowerment plans
-
-- Responsive website hosted on the agreed hosting platform
-- SSL where supported by the hosting platform
+- Responsive website on the agreed hosting platform
+- SSL and deployment oversight where supported
 - One agreed domain connection
-- Basic page metadata and social sharing image setup
-- Supplied logo, photographs, and final client-approved text
-- One small monthly content update within the plan allowance
-- Basic support through the agreed communication channel
-- Website ownership and handover terms stated clearly in the agreement
+- Basic page metadata and social-sharing image setup
+- Supplied logo, photographs and final client-approved text
+- Plan-specific updates and checks within the stated allowance
+- Support through the agreed communication channel
 
 ### Not automatically included
 
 - Domain registration or renewal fees
-- Premium hosting upgrades
-- Paid email accounts
-- Paid plugins, API fees, stock images, fonts, or third-party services
-- Ecommerce, bookings, payments, memberships, databases, CRM, AI agents, dashboards, or custom integrations
-- New page design, a full redesign, extensive copywriting, photo editing, video production, or social-media management
-- Unlimited edits, unlimited storage, or unlimited support
+- Premium hosting upgrades or paid email accounts
+- Paid plugins, APIs, stock images, fonts or third-party services
+- E-commerce, bookings, payments, memberships, databases, CRM, AI agents, dashboards or custom integrations
+- New page design, full redesigns, extensive copywriting, photo editing, video production or social-media management
+- Unused monthly allowances or unlimited support
 
-### Empowerment ownership rule
+### Empowerment handover rule
 
-The simplest customer-friendly structure is:
+The selected Care Plan provides the agreed website route and monthly support. After the six-month initial term is complete and all invoices are paid, the client may continue monthly care or request a separately agreed handover. The written agreement defines the treatment of source code, design assets, domain registration, hosting, paid licences, third-party services and outstanding invoices.
 
-> The website is built and maintained under the monthly plan. After the 12-month minimum term is complete and all invoices are paid, the client may continue monthly care, request a paid handover, or move to a standard once-off ownership arrangement. Third-party accounts, domain fees, hosting subscriptions, and licensed assets remain subject to their own provider terms.
-
-Do not use the phrase “you own everything” until the contract defines the treatment of source code, design assets, domain registration, hosting, paid licences, and outstanding invoices.
 
 ## Payment and project conditions wording
 
@@ -115,9 +105,9 @@ Do not use the phrase “you own everything” until the contract defines the tr
 
 > Monthly care covers only the updates and checks listed in the selected plan. It does not include unlimited edits, unlimited support, major redesigns, new pages, new integrations, or third-party subscription costs. Unused monthly allowances do not roll over unless agreed in writing.
 
-### Empowerment plans
+### Guided monthly Care Plans
 
-> Empowerment plans use a defined monthly scope and a 12-month minimum term. The monthly payment covers the agreed website access and support described on the plan. It does not include unlimited content, ecommerce, custom software, paid third-party services, or unlimited revisions. Handover, cancellation, late payment, domain ownership, hosting, and licensed assets are governed by the written agreement.
+> Guided monthly Care Plans use a defined monthly scope and a six-month initial term, then continue month-to-month with 30 days’ notice. The setup fee and monthly payment cover the agreed website access and support described on the selected plan. They do not include unlimited content, e-commerce, custom software, paid third-party services or unlimited revisions. Handover, cancellation, late payment, domain ownership, hosting and licensed assets are governed by the written agreement.
 
 ### Cancellation and non-payment
 
@@ -232,31 +222,19 @@ Replace the links and final scope text after the prices are approved.
 
     <div class="mt-20 grid gap-5 lg:grid-cols-[1.1fr_1.9fr]">
       <div>
-        <p class="font-mono text-xs uppercase tracking-[0.28em] text-[#A9E59A]">monthly / keep it moving</p>
+        <p class="font-mono text-xs uppercase tracking-[0.28em] text-[#A9E59A]">guided monthly websites</p>
         <h3 class="mt-5 text-3xl font-light tracking-[-0.03em] text-white sm:text-4xl">Care that stays defined.</h3>
-        <p class="mt-5 max-w-md text-sm leading-7 text-white/65">Monthly plans cover an agreed allowance of care, visibility, or SEO work. They are not unlimited edits or unlimited support.</p>
+        <p class="mt-5 max-w-md text-sm leading-7 text-white/65">Each plan combines a once-off setup contribution with a defined monthly allowance for care, content and practical website support.</p>
       </div>
-      <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">R450<span class="text-sm text-white/45">/mo</span></p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Managed Care</p><p class="mt-4 text-2xl text-[#F3B6C7]">R900<span class="text-sm text-white/45">/mo</span></p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Care + SEO Growth</p><p class="mt-4 text-2xl text-[#A9E59A]">R1,500<span class="text-sm text-white/45">/mo</span></p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">SEO Authority</p><p class="mt-4 text-2xl text-[#FCE78B]">R2,500<span class="text-sm text-white/45">/mo</span></p></div>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">R499<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R1,500 setup</p></div>
+        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">R699<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R2,500 setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">R999<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R4,500 setup</p></div>
       </div>
     </div>
 
-    <div class="mt-20 rounded-3xl border border-[#A9E59A]/35 bg-[#A9E59A]/[0.06] p-7 sm:p-10">
-      <div class="grid gap-8 lg:grid-cols-[1fr_1.7fr] lg:items-end">
-        <div>
-          <p class="font-mono text-xs uppercase tracking-[0.28em] text-[#A9E59A]">access / empowerment</p>
-          <h3 class="mt-5 text-3xl font-light tracking-[-0.03em] text-white sm:text-4xl">A professional website without the large upfront cost.</h3>
-        </div>
-        <div class="grid gap-4 sm:grid-cols-3">
-          <div class="rounded-2xl border border-white/15 bg-[#0B1424]/45 p-5"><p class="text-sm text-white/70">One-Page</p><p class="mt-3 text-2xl text-[#FCE78B]">R399<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">12-month minimum</p></div>
-          <div class="rounded-2xl border border-white/15 bg-[#0B1424]/45 p-5"><p class="text-sm text-white/70">Presence</p><p class="mt-3 text-2xl text-[#F3B6C7]">R699<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">up to three pages</p></div>
-          <div class="rounded-2xl border border-white/15 bg-[#0B1424]/45 p-5"><p class="text-sm text-white/70">Business</p><p class="mt-3 text-2xl text-[#A9E59A]">R999<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">up to five pages</p></div>
-        </div>
-      </div>
-      <p class="mt-8 max-w-3xl text-sm leading-7 text-white/65">Hosting support and SSL are included where supported. Domain fees, paid email, premium services, new pages, ecommerce, custom software, and unlimited edits are separate. A written agreement defines the 12-month term, ownership, handover, and third-party costs.</p>
+    <div class="mt-12 rounded-2xl border border-[#A9E59A]/25 bg-[#A9E59A]/[0.05] p-7 text-sm leading-7 text-white/65">
+      <strong class="text-[#A9E59A]">Guided monthly terms:</strong> Six-month initial term, then month-to-month with 30 days’ notice. The selected plan defines the monthly allowance. New pages, major redesigns, custom applications, paid services and work above the allowance are quoted separately.
     </div>
 
     <div class="mt-12 border-t border-white/15 pt-8 text-sm leading-7 text-white/55">
@@ -268,4 +246,4 @@ Replace the links and final scope text after the prices are approved.
 
 ## Final implementation note
 
-Before publishing this component, replace the prices and package descriptions only after confirming the effective date, whether the Empowerment plans include a domain or only domain connection, the hosting provider, the exact monthly update allowance, and the legal treatment of handover after the 12-month term.
+This component reflects the approved South African guided monthly plans. Before use in a client proposal, confirm the selected scope, hosting route, ownership treatment, third-party costs, monthly allowance and handover terms in writing.

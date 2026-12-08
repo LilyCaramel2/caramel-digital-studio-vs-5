@@ -957,3 +957,32 @@ The sandbox reset removed the prior untracked future-batch checker, the Git meta
 ### Next action
 
 Review and approve the portfolio project list and image sources, then create the first static portfolio image batch. Keep model downloads, runtime setup, and Next.js migration in separate approved batches.
+
+
+## 2026-12-08 — proposal pricing consistency repair
+
+### Agent and coordination
+
+Manus, current sandbox session. Mandatory coordination board: GitHub Issue #1. The `agent_start` comment was recorded at https://github.com/LilyCaramel2/caramel-digital-studio-vs-5/issues/1#issuecomment-7507810480.
+
+### Remote and live state
+
+A fresh read-only clone was checked at commit `91e5057aecc4a4c7457e5ede6ce5b1a11f0a6687` on `main`. The public pricing URL `https://www.carameldigitalstudio.com/pricing.html` returned HTTP 200 through the existing Cloudflare/Vercel path and its returned HTML contained Essential Care R499, Growth Care R699 and Pro Care R999, with the approved setup fees and six-month initial term.
+
+### Exact inconsistency found
+
+The remote public `pricing.html` was already aligned with the approved Care Plans. `CDS-V5-PRICING-AND-TERMS.md` still contained the retired South African R450/R900/R1,500/R2,500 retainer ladder, the R399/R699/R999 12-month Empowerment ladder, a 12-month ownership paragraph, and an embedded HTML component using the retired monthly values.
+
+### Authorized change
+
+Updated only `CDS-V5-PRICING-AND-TERMS.md`. The proposal now uses Essential Care R499/month plus R1,500 setup, Growth Care R699/month plus R2,500 setup, and Pro Care R999/month plus R4,500 setup. It states a six-month initial term followed by month-to-month continuation with 30 days’ notice, bounded allowances, separate treatment of third-party costs and separately quoted work, and the approved Care Plan handover wording. The embedded proposal component was updated to the same source of truth.
+
+No public HTML, CSS, JavaScript, 05A form, international-site file, payment integration, provider configuration or Facebook advertising file was changed.
+
+### Checks
+
+Proposal source-of-truth checks passed. Retired South African monthly labels, prices and 12-month minimum wording were absent from the repaired proposal. The US retainer section remained intentionally unchanged. `git diff --check` passed.
+
+### Deployment state
+
+This entry is prepared for the proposal-only commit and push to `main`. Final commit, upstream alignment and public verification must be recorded after the external action.
