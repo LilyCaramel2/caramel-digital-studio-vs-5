@@ -985,4 +985,4 @@ Proposal source-of-truth checks passed. Retired South African monthly labels, pr
 
 ### Deployment state
 
-This entry is prepared for the proposal-only commit and push to `main`. Final commit, upstream alignment and public verification must be recorded after the external action.
+The proposal-only commit `2291b102cd1a51b218840529593e3d5c3b8d53e1` was pushed to `main`. Local `HEAD` and `origin/main` both resolve to that commit. No public deployment was initiated by this batch; the public pricing HTML was rechecked separately and remained unchanged.
