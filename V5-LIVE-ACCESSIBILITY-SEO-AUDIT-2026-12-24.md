@@ -3,7 +3,7 @@
 **Audit date:** 24 December 2026  
 **Repository:** `LilyCaramel2/caramel-digital-studio-vs-5`  
 **Audited commit:** `64bfda29880ec827af6eb913ac0938d0174af1b7`  
-**Live host:** `https://www.carameldigitalstudio.com/`  
+**Live host:** `https://www.carameldigitalstudio.cc/`
 **Audit type:** Source inspection plus live HTTP/header verification. No source repairs were made in this batch.
 
 ## Executive Summary

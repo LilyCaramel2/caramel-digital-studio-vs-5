@@ -102,16 +102,16 @@ for marker in ("V3", "UK-facing and international", "#0B1424", "GBP-led", "USD-l
 
 # Current SEO source controls and route parity.
 routes = {
-    "index.html": "https://www.carameldigitalstudio.com/",
-    "capabilities.html": "https://www.carameldigitalstudio.com/capabilities.html",
-    "pricing.html": "https://www.carameldigitalstudio.com/pricing.html",
-    "us.html": "https://www.carameldigitalstudio.com/us.html",
-    "eu.html": "https://www.carameldigitalstudio.com/eu.html",
-    "start.html": "https://www.carameldigitalstudio.com/start.html",
-    "work.html": "https://www.carameldigitalstudio.com/work.html",
-    "payment.html": "https://www.carameldigitalstudio.com/payment.html",
-    "privacy.html": "https://www.carameldigitalstudio.com/privacy.html",
-    "cookies.html": "https://www.carameldigitalstudio.com/cookies.html",
+    "index.html": "https://www.carameldigitalstudio.cc/",
+    "capabilities.html": "https://www.carameldigitalstudio.cc/capabilities.html",
+    "pricing.html": "https://www.carameldigitalstudio.cc/pricing.html",
+    "us.html": "https://www.carameldigitalstudio.cc/us.html",
+    "eu.html": "https://www.carameldigitalstudio.cc/eu.html",
+    "start.html": "https://www.carameldigitalstudio.cc/start.html",
+    "work.html": "https://www.carameldigitalstudio.cc/work.html",
+    "payment.html": "https://www.carameldigitalstudio.cc/payment.html",
+    "privacy.html": "https://www.carameldigitalstudio.cc/privacy.html",
+    "cookies.html": "https://www.carameldigitalstudio.cc/cookies.html",
 }
 titles = set()
 descriptions = set()

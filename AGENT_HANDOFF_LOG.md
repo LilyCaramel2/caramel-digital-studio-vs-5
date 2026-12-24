@@ -1316,3 +1316,30 @@ Pending final run: governance checker, repository checker, HTML/H1/canonical/int
 ### Next concrete action
 
 Run the complete validation set, review the exact diff, commit and push only this payment batch, verify local `HEAD == origin/main`, then add the Issue #1 `agent_end` comment with the exact commit and completion URL. Cloudflare direct operations remain unavailable until the connector is connected and Lily authorises them.
+
+
+## 2026-12-24 — V5 production domain correction
+
+### Inspected
+
+Reviewed the live V5 source and commit `2198264d43827d3346603ac66cb9b353874dc116` after Lily identified that the production domain is `www.carameldigitalstudio.cc`, not the South African `.com` host used in the prior batch.
+
+### Owner correction
+
+The `.com` host was an incorrect domain substitution and must not be used for V5 canonical URLs, sitemap entries, Open Graph URLs/images, Cloudflare instructions, governance expectations or live verification. Email addresses were left unchanged because the domain correction did not separately confirm the mailbox domain.
+
+### Changed
+
+Replaced project-specific `www.carameldigitalstudio.com` references with `www.carameldigitalstudio.cc` across the ten public HTML routes, `sitemap.xml`, `robots.txt`, governance route expectations, Cloudflare instructions and the current live-audit host reference. Updated the Cloudflare domain line to `carameldigitalstudio.cc`. Historical handoff records were not rewritten.
+
+### Deliberately excluded
+
+No payment content, Wise/Google Pay behavior, private credentials, DNS records, Vercel settings, email addresses, unrelated South African `.com` projects or historical handoff evidence was changed.
+
+### Validation status
+
+Pending final run: governance checker, repository checker, ten-route canonical/OG/sitemap/robots validation, old-host scan excluding historical evidence, `git diff --check`, local preview and live `www.carameldigitalstudio.cc` verification.
+
+### Next concrete action
+
+Commit and push the domain correction, verify `HEAD == origin/main`, test the `.cc` host and security headers live, then add the Issue #1 `agent_end` record. The previous `.com` payment-route completion record remains superseded by this correction.

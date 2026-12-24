@@ -4,7 +4,7 @@ Use this as the controlled instruction set for Cloudflare AI or a Cloudflare ope
 
 ## Operating boundary
 
-- Domain: `carameldigitalstudio.com`.
+- Domain: `carameldigitalstudio.cc`.
 - Public origin: Vercel. Preserve the existing Vercel deployment and custom-domain routing.
 - Cloudflare is the DNS and edge layer; Vercel remains the deployment layer.
 - Do not change nameservers, delete records, activate a new product, change billing, or alter the production zone without Lily’s direct instruction.
@@ -70,11 +70,11 @@ Required behaviours to preserve:
 Run and record:
 
 ```text
-curl -I https://www.carameldigitalstudio.com/
-curl -I https://www.carameldigitalstudio.com/eu.html
-curl -I https://www.carameldigitalstudio.com/privacy.html
-curl -I https://www.carameldigitalstudio.com/sitemap.xml
-curl -I https://www.carameldigitalstudio.com/robots.txt
+curl -I https://www.carameldigitalstudio.cc/
+curl -I https://www.carameldigitalstudio.cc/eu.html
+curl -I https://www.carameldigitalstudio.cc/privacy.html
+curl -I https://www.carameldigitalstudio.cc/sitemap.xml
+curl -I https://www.carameldigitalstudio.cc/robots.txt
 ```
 
 Then verify: HTTP status, final URL, CSP, HSTS, frame protection, content type, cache-control, Vercel delivery evidence, sitemap declaration, canonical URLs and form-provider availability. Record the exact changed records/rules, timestamp, operator, rollback action and Issue #1 comment. If any result is unclear, leave the change unapplied and ask Lily.
