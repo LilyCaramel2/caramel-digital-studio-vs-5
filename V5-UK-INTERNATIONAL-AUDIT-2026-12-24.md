@@ -25,7 +25,7 @@ The verified once-off website package ladder is:
 
 The homepage also surfaces **$135** for Landing Page and **$495** for Starter Presence. The public pricing route contains the complete five-tier ladder. These are launch prices, not a claim that they are permanent or universally correct for every scope.
 
-The current published care, AI, add-on and related non-package pricing states are now **“Quoted by approved currency route”** where an exact owner-approved amount is not present. That is a quote state, not a GBP/EUR price. No exact GBP or EUR amounts were invented or published in this batch.
+The V5 guided care plans now publish the existing USD monthly reference ladder: **Essential Care $45/month, Growth Care $175/month, and Pro Care $295/month**. Setup remains separately quoted because no approved setup ladder was present. AI, add-on and other non-package items remain quote-confirmed where exact owner-approved amounts are not present. No exact GBP or EUR amounts were invented or published.
 
 ## USD/GBP/EUR architecture
 
@@ -58,7 +58,7 @@ The main risk is not that the ladder looks irrational; it is that the lower tier
 
 The $135 tier is a strong proof-of-value or focused landing-page entry point, but it should not silently absorb a full brand exercise, extensive copywriting, custom integrations or open-ended revisions. The $295 and $495 tiers create a sensible bridge for clients who need more than one page. The $895 and $1,850 levels are more credible anchors for custom visual systems, migrations, information architecture and connected capability. This is a reasonableness assessment of the structure, not market proof. Validation would require enquiry conversion, close rate, delivery time, margin, scope variance and willingness-to-pay evidence.
 
-The next pricing decision is specifically the owner-approved GBP/EUR ladder. The safest options are either to keep GBP/EUR quote-confirmed until Lily sets exact prices, or to approve rounded values after deciding whether international prices should preserve exchange parity or use deliberate commercial rounding. The indicative table above should not be published without that decision.
+The GBP/EUR customer path is now Wise-led: USD remains the public reference price, and the live GBP/EUR amount is calculated in Wise when the quote is issued, with a stated validity period and payment-fee treatment. The indicative table above remains internal evidence only and is not used as the customer quote.
 
 ## Public route and SEO source audit
 

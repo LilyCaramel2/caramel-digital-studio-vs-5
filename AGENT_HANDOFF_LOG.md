@@ -1145,3 +1145,21 @@ The audit batch remains pushed to `origin/main`. Issue #1 contains the agent sta
 ### Next concrete action
 
 Run the governance checker, repository checker, diff check and SHA verification after this restoration commit. Lily’s remaining decision is whether to approve exact GBP/EUR values or keep quote-confirmed international pricing.
+
+## 2026-12-24 — V5 care-plan USD ladder and Wise quote path
+
+### Inspected
+
+Reviewed Issue #2 pricing comments and confirmed its R499/R699/R999 ladder belongs to the earlier local-market context and was not imported into V5. Reviewed the V5 pricing page, terms reference, audit report and currency evidence.
+
+### Changed
+
+Published the existing V5 international USD retainer ladder: Essential Care **$45/month**, Growth Care **$175/month**, and Pro Care **$295/month**. Setup is explicitly quoted separately because no approved V5 setup ladder was present. Added the Wise-at-quote-date path for GBP/EUR payments, with quote validity and payment-fee treatment handled in the written quote. Updated the homepage, public pricing route, reusable pricing component, pricing terms and audit report.
+
+### Excluded
+
+No V3/local-market R pricing, invented setup fees, invented GBP/EUR values, new governance work, provider work or deployment work.
+
+### Validation and next action
+
+Governance, HTML/H1/internal-link checks and `git diff --check` passed before commit. Commit and push this bounded V5 pricing correction, then verify `HEAD == origin/main` and rerun the repository checker clean.

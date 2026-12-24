@@ -32,11 +32,11 @@ The US prices are a separate commercial ladder. They are not a live exchange-rat
 
 | Plan | Monthly price | Once-off setup | Initial term | Included direction |
 |---|---:|---:|---|---|
-| Essential Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
-| Growth Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
-| Pro Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
+| Essential Care | **$45/month** | **Quoted separately** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
+| Growth Care | **$175/month** | **Quoted separately** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
+| Pro Care | **$295/month** | **Quoted separately** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
 
-The monthly allowance is defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
+USD is the reference currency for the monthly ladder. For GBP or EUR, the live payment amount is calculated through Wise when the quote is issued. The setup scope and fee are defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
 
 ## Standard US retainers
 
@@ -112,6 +112,10 @@ The selected Care Plan provides the agreed website route and monthly support. Af
 ### Cancellation and non-payment
 
 > If an invoice remains unpaid, work and support may pause until the account is brought up to date. Cancellation, suspension, handover, refunds, and access to hosted services are handled according to the written agreement and applicable law. Caramel Digital Studio will not remove a client’s domain or public website without following the agreed process.
+
+### Wise currency quotation
+
+> USD is the reference price. Where the client pays in GBP or EUR, Caramel Digital Studio confirms the live Wise amount at quote date, states the quote validity period and identifies any payment fee treatment. The website does not promise a permanent exchange-rate equivalent.
 
 ### Results and SEO
 
@@ -227,9 +231,9 @@ Replace the links and final scope text after the prices are approved.
         <p class="mt-5 max-w-md text-sm leading-7 text-white/65">Each plan combines a once-off setup contribution with a defined monthly allowance for care, content and practical website support.</p>
       </div>
       <div class="grid gap-4 sm:grid-cols-3">
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
-        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">$45<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Setup quoted separately</p></div>
+        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">$175<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Setup quoted separately</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">$295<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Setup quoted separately</p></div>
       </div>
     </div>
 
