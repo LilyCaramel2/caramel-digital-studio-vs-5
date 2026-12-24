@@ -1221,3 +1221,29 @@ No V3/local pricing, Vite workflow, Supabase/provider activation, analytics, adv
 ### Next concrete action
 
 Review the final diff, commit and push this bounded batch, verify `HEAD == origin/main`, then add the verified Issue #1 `agent_end` comment. After release, review the rendered EUR/privacy/cookie pages on the public host. If non-essential tracking or widgets are introduced, run a fresh consent/provider review before release.
+
+## 2026-12-24 — Live accessibility, SEO and header audit
+
+### Inspected
+
+Audited the committed nine-route V5 source at `64bfda29880ec827af6eb913ac0938d0174af1b7`, including `eu.html`, `privacy.html`, `cookies.html`, all existing public routes, `styles.css`, `script.js`, `sitemap.xml` and `robots.txt`. Checked live HTTP responses and headers for every public route, sitemap and robots file at `https://www.carameldigitalstudio.com/`. Confirmed GitHub Issue #1 contains the matching batch start record before this report.
+
+### Changed
+
+Added `V5-LIVE-ACCESSIBILITY-SEO-AUDIT-2026-12-24.md` to the repository. The report records HTTP 200 deployment evidence, Cloudflare/Vercel headers, SEO metadata and sitemap findings, accessibility source findings, privacy/cookie route findings, evidence limits and concrete priorities. No source repair was made in this audit batch.
+
+### Findings
+
+All nine public routes, `sitemap.xml` and `robots.txt` returned HTTP 200. Live headers show Cloudflare in front of Vercel, HSTS, `X-Content-Type-Options`, `Referrer-Policy` and `Permissions-Policy`. The main follow-up findings are no skip link, incomplete mobile-menu focus management, inconsistent navigation landmark naming/current-route semantics, no observed CSP or explicit frame policy, and no browser-level Lighthouse/axe/Core Web Vitals evidence in this environment.
+
+### Deliberately excluded
+
+No accessibility source repair, CSP deployment change, analytics/GSC activation, cookie banner, legal certification, payment action, provider activation, deployment setting change or external account change.
+
+### Validation
+
+Live status/header requests completed for 11 URLs. Source accessibility/SEO inventory completed for nine HTML routes. Sitemap, robots, metadata, H1, image-alt, internal-link and privacy/cookie checks were reviewed. Audit Markdown structure and required sections passed local checks. Lighthouse and axe were not installed, so no automated score or WCAG conformance claim is made.
+
+### Next concrete action
+
+Commit and push this report, verify `HEAD == origin/main`, then add the Issue #1 `agent_end` record. The next implementation batch should address the P1 accessibility pattern and CSP/frame-policy review before any new feature work.
