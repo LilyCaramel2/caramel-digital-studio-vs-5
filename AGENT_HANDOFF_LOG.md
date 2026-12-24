@@ -1199,3 +1199,25 @@ Issue #1 received the batch `agent_start` record before commit. No deployment, p
 ### Next concrete action
 
 The GBP-led UK route and distinct USD-led US route are ready for the next authorized visual/live-route review. No further implementation work is required for this batch.
+
+## 2026-12-24 — EUR route, privacy and cookie layer
+
+### Inspected
+
+Reviewed the verified V5 baseline at `51ec5c0cd755a8bbd8c35a5a463afef512ae816b`, `script.js`, `start.html`, all public footer structures, `robots.txt`, `sitemap.xml`, the governance checker, operating rules, pricing terms, the current UK/international audit and the handoff-log tail. Confirmed the real external surface is Web3Forms form submission, Tailwind CDN, Google Fonts, and no intentional analytics, advertising or behavioural tracking script.
+
+### Changed
+
+Added `eu.html` as an EUR-led English route. EUR remains a Wise-confirmed quote at quote date with written validity and payment-fee treatment; no permanent exchange-rate ladder was invented. Added `privacy.html` and `cookies.html` with current provider, form, retention, external-request and no-non-essential-tracking disclosures. Added privacy/cookie links to every public footer and an explicit Web3Forms/privacy/cookie disclosure beside the enquiry form. Updated `sitemap.xml`, route governance, `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, `CDS-V5-PRICING-AND-TERMS.md` and the audit addendum.
+
+### Deliberately excluded
+
+No V3/local pricing, Vite workflow, Supabase/provider activation, analytics, advertising, payment action, deployment, branch deletion, legal-certification claim, or cookie banner was added. The two robots-disallowed utility pages remain out of the sitemap.
+
+### Validation
+
+`python3 scripts/check_agent_governance.py` passed. `python3 scripts/check_caramel_repo.py --json` correctly reported only the expected pre-commit uncommitted-working-tree state. The namespace-correct HTML/H1/internal-link/sitemap/robots/privacy-cookie check passed for nine public routes. Local HTTP preview returned 200 for all nine routes plus `sitemap.xml` and `robots.txt`. `git diff --check` passed.
+
+### Next concrete action
+
+Review the final diff, commit and push this bounded batch, verify `HEAD == origin/main`, then add the verified Issue #1 `agent_end` comment. After release, review the rendered EUR/privacy/cookie pages on the public host. If non-essential tracking or widgets are introduced, run a fresh consent/provider review before release.

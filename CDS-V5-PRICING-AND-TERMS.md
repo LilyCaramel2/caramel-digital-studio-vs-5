@@ -243,3 +243,11 @@ Replace the links and final scope text after the prices are approved.
 ## Final implementation note
 
 This component reflects the approved international guided monthly plans. Before use in a client proposal, confirm the selected scope, hosting route, ownership treatment, third-party costs, monthly allowance and handover terms in writing.
+
+## EUR route and current payment boundary — 24 December 2026
+
+`eu.html` is the EUR-led public enquiry route. EUR is deliberately **Wise-confirmed at quote date**, not a permanent exchange-rate conversion or an invented public ladder. The written quote states the EUR amount, quote validity and payment-fee treatment before the deposit is requested. The published GBP and USD ladders remain the commercial reference routes.
+
+## Privacy and cookies — 24 December 2026
+
+Public enquiries link to `privacy.html` and `cookies.html`. The current static build does not intentionally run analytics, advertising or behavioural tracking and does not set non-essential cookies, so no cookie banner is active. The enquiry form discloses Web3Forms, and the privacy notice discloses the Tailwind CDN and Google Fonts requests. This is an implementation record, not a claim that every jurisdiction-specific compliance obligation has been independently legally certified. Any future analytics, advertising, chat, payment widget or other non-essential tracking requires a fresh provider and consent review before release.

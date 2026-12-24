@@ -113,3 +113,17 @@ The correction updates `AGENTS.md`, `AGENT_SKILLS_INDEX.md`, `AGENT_OPERATIONS_A
 3. Run the full static, HTML, link and governance checks after the diff is accepted.
 4. Append the final commit and Issue #1 `agent_end` result to the handoff record, then commit and push the authorised bounded correction.
 5. Run a separate live SEO/performance evidence batch only when the relevant route access and datasets are available; do not infer search outcomes from source inspection alone.
+
+## EUR and compliance implementation addendum — 24 December 2026
+
+The public route set now includes `eu.html`, an EUR-led English route. It intentionally keeps EUR as a Wise-confirmed quote at quote date; no permanent exchange-rate figures were invented. The GBP and USD public ladders remain unchanged.
+
+The public route set also includes `privacy.html` and `cookies.html`. The static build currently has no intentional analytics, advertising or behavioural tracking and no non-essential cookie, so no cookie banner is active. The enquiry form identifies Web3Forms before submission. Tailwind CDN, Google Fonts and Web3Forms are disclosed as external providers or requests. This is a source implementation record, not a blanket legal-compliance certification.
+
+The sitemap now contains nine public routes: the root, capabilities, work, GBP pricing, USD pricing, EUR route, start, privacy and cookies. Robots continues to allow public pages, disallow the two utility pages, and declare the sitemap. The governance checker now validates route metadata, sitemap/robots alignment, footer notice links, form/provider disclosure, truthful cookie state and EUR quote wording.
+
+### Next concrete tasks
+
+1. Review the rendered EUR, privacy and cookie routes on the deployed host.
+2. If analytics, payment widgets, chat, embeds or other non-essential tracking are added, run a fresh provider inventory and consent review before release.
+3. Keep the EUR quote process owner-controlled in Wise; do not add static EUR ladder figures unless Lily explicitly approves them as commercial reference prices.

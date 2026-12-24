@@ -74,7 +74,7 @@ public_text = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore
 for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru", "+27", "wa.me/277", ".co.za"):
     if marker.lower() in public_text.lower():
         raise SystemExit(f"V5 public source contains prohibited V3/local marker: {marker}")
-locale_routes = {"index.html": "en-GB", "capabilities.html": "en-GB", "pricing.html": "en-GB", "us.html": "en-US", "start.html": "en-GB", "work.html": "en-GB"}
+locale_routes = {"index.html": "en-GB", "capabilities.html": "en-GB", "pricing.html": "en-GB", "us.html": "en-US", "eu.html": "en-GB", "start.html": "en-GB", "work.html": "en-GB", "privacy.html": "en-GB", "cookies.html": "en-GB"}
 for name, locale in locale_routes.items():
     if f'lang="{locale}"' not in (root / name).read_text(encoding="utf-8"):
         raise SystemExit(f"V5 route missing {locale} locale: {name}")
@@ -103,8 +103,11 @@ routes = {
     "capabilities.html": "https://www.carameldigitalstudio.com/capabilities.html",
     "pricing.html": "https://www.carameldigitalstudio.com/pricing.html",
     "us.html": "https://www.carameldigitalstudio.com/us.html",
+    "eu.html": "https://www.carameldigitalstudio.com/eu.html",
     "start.html": "https://www.carameldigitalstudio.com/start.html",
     "work.html": "https://www.carameldigitalstudio.com/work.html",
+    "privacy.html": "https://www.carameldigitalstudio.com/privacy.html",
+    "cookies.html": "https://www.carameldigitalstudio.com/cookies.html",
 }
 titles = set()
 descriptions = set()
@@ -138,6 +141,29 @@ if not (root / "robots.txt").is_file():
 for canonical in routes.values():
     if canonical not in sitemap:
         raise SystemExit(f"sitemap missing V5 route: {canonical}")
+
+# Compliance source controls: every public page exposes both notices, and the
+# enquiry form identifies the external processor before submission.
+for name in routes:
+    text = (root / name).read_text(encoding="utf-8", errors="ignore")
+    if 'href="privacy.html"' not in text or 'href="cookies.html"' not in text:
+        raise SystemExit(f"compliance control failed: {name} missing privacy/cookie links")
+start = (root / "start.html").read_text(encoding="utf-8", errors="ignore")
+for marker in ("Web3Forms", "privacy.html", "cookies.html", "data-form-status"):
+    if marker not in start:
+        raise SystemExit(f"compliance control failed: start.html missing {marker}")
+for name in ("privacy.html", "cookies.html"):
+    text = (root / name).read_text(encoding="utf-8", errors="ignore")
+    if "Last reviewed: 24 December 2026" not in text:
+        raise SystemExit(f"compliance control failed: {name} missing review date")
+cookie_text = (root / "cookies.html").read_text(encoding="utf-8", errors="ignore")
+for marker in ("does not intentionally set non-essential analytics", "no cookie-consent banner"):
+    if marker not in cookie_text:
+        raise SystemExit(f"cookie control failed: missing truthful current-state marker {marker}")
+eu = (root / "eu.html").read_text(encoding="utf-8", errors="ignore")
+for marker in ("EUR-led", "Wise-confirmed", "Request a EUR quote"):
+    if marker not in eu:
+        raise SystemExit(f"EUR route control failed: missing {marker}")
 
 # Public package ladders must match their deliberate regional routes.
 pricing = (root / "pricing.html").read_text(encoding="utf-8", errors="ignore")
