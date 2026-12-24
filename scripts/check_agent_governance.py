@@ -83,12 +83,66 @@ if "#0B1424" not in css_text or "#030508" in css_text:
 for token in ("#F3B6C7", "#FCE78B", "#A9E59A"):
     if token not in css_text and token not in public_text:
         raise SystemExit(f"V5 approved brand token missing: {token}")
-active_rules = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in ("AGENTS.md", "AGENT_OPERATIONS_AND_TESTING.md", "AGENT_LANGUAGE_PROTOCOL.md", ".agent-skills/caramel-digital-studio/SKILL.md", ".agent-skills/portfolio-page-build/SKILL.md", "docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md"))
+retired_seo = root / "docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md"
+if retired_seo.exists():
+    raise SystemExit("retired V3/V5 SEO checklist still exists; use current AGENTS.md SEO controls")
+if "V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md" in (root / "AGENT_SKILLS_INDEX.md").read_text(encoding="utf-8"):
+    raise SystemExit("skills index still links to retired SEO checklist")
+active_rules = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in ("AGENTS.md", "AGENT_OPERATIONS_AND_TESTING.md", "AGENT_LANGUAGE_PROTOCOL.md", ".agent-skills/caramel-digital-studio/SKILL.md", ".agent-skills/portfolio-page-build/SKILL.md"))
 for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru"):
     if marker.lower() in active_rules.lower():
         raise SystemExit(f"active V5 guidance contains prohibited V3/local marker: {marker}")
-for marker in ("V3", "UK-facing and international", "#0B1424", "USD, GBP, and EUR"):
+for marker in ("V3", "UK-facing and international", "#0B1424", "USD, GBP, and EUR", "## Current SEO controls", "unresolved placeholder"):
     if marker not in active_rules:
         raise SystemExit(f"active V5 guidance missing separation/brand control: {marker}")
+
+# Current SEO source controls and route parity.
+routes = {
+    "index.html": "https://www.carameldigitalstudio.com/",
+    "capabilities.html": "https://www.carameldigitalstudio.com/capabilities.html",
+    "pricing.html": "https://www.carameldigitalstudio.com/pricing.html",
+    "start.html": "https://www.carameldigitalstudio.com/start.html",
+    "work.html": "https://www.carameldigitalstudio.com/work.html",
+}
+titles = set()
+descriptions = set()
+for name, canonical in routes.items():
+    text = (root / name).read_text(encoding="utf-8", errors="ignore")
+    if text.count("<h1") != 1:
+        raise SystemExit(f"SEO control failed: {name} must contain exactly one H1")
+    title = re.search(r"<title>(.*?)</title>", text, re.I | re.S)
+    description = re.search(r'<meta\s+name="description"\s+content="([^"]+)"', text, re.I)
+    if not title or not description:
+        raise SystemExit(f"SEO control failed: {name} missing title or meta description")
+    titles.add(title.group(1).strip())
+    descriptions.add(description.group(1).strip())
+    for required_meta in (
+        f'<link rel="canonical" href="{canonical}">',
+        '<meta property="og:type"',
+        '<meta property="og:url"',
+        '<meta property="og:title"',
+        '<meta property="og:description"',
+        '<meta property="og:image"',
+    ):
+        if required_meta not in text:
+            raise SystemExit(f"SEO control failed: {name} missing {required_meta}")
+    if "USD / GBP / EUR · scoped" in text or "USD / GBP / EUR · owner-approved route" in text or "TIEUSD" in text:
+        raise SystemExit(f"public pricing placeholder or malformed currency label remains in {name}")
+if len(titles) != len(routes) or len(descriptions) != len(routes):
+    raise SystemExit("SEO control failed: route titles and descriptions must be unique")
+sitemap = (root / "sitemap.xml").read_text(encoding="utf-8", errors="ignore")
+if not (root / "robots.txt").is_file():
+    raise SystemExit("SEO control failed: robots.txt is missing")
+for canonical in routes.values():
+    if canonical not in sitemap:
+        raise SystemExit(f"sitemap missing V5 route: {canonical}")
+
+# Public package ladder must match the verified USD reference.
+pricing = (root / "pricing.html").read_text(encoding="utf-8", errors="ignore")
+reference = (root / "CDS-V5-PRICING-AND-TERMS.md").read_text(encoding="utf-8", errors="ignore")
+expected_prices = ("$135", "$295", "$495", "$895", "$1,850")
+for price in expected_prices:
+    if pricing.count(price) < 1 or reference.count(price) < 1:
+        raise SystemExit(f"USD pricing ladder mismatch or missing value: {price}")
 
 print(f"agent governance passed: {len(skills)} skills, {len(required)} required agent files; V5 identity and brand lock passed")

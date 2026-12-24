@@ -2,15 +2,15 @@
 
 **Draft status:** Pricing reference for review
 **Currency:** Approved international pricing in USD, GBP, and EUR, with Wise/Lloyds routes handled through the owner-approved payment process.
-**Scope:** Launch packages, recurring care, US equivalents, and Africa-focused monthly website access
+**Scope:** International launch packages, recurring care, US equivalents, and owner-approved payment routes
 
 ## International launch website packages
 
 | Package | Price | Core scope |
 |---|---:|---|
-| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, basic SEO metadata, one consolidated revision round |
-| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, basic SEO |
-| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, local-search foundations, enquiry route, two revision rounds |
+| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, full agreed on-page/off-page SEO foundation, one consolidated revision round |
+| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, full agreed on-page/off-page SEO foundation |
+| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, search foundations, enquiry route, two revision rounds |
 | Growth Brand Site | **$895 once-off** | Custom visual system, service/portfolio structure, stronger conversion flow, technical SEO foundations |
 | Authority Site | **$1,850 once-off** | Larger rebuild or migration, deeper information architecture, multiple content pathways, advanced foundation |
 
@@ -20,9 +20,9 @@ These prices are launch prices, not a promise that the same prices remain perman
 
 | Package | Price | Core scope |
 |---|---:|---|
-| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, basic SEO metadata, one consolidated revision round |
-| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, basic SEO |
-| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, local-search foundations, enquiry route, two revision rounds |
+| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, full agreed on-page/off-page SEO foundation, one consolidated revision round |
+| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, full agreed on-page/off-page SEO foundation |
+| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, search foundations, enquiry route, two revision rounds |
 | Growth Brand Site | **$895 once-off** | Custom visual system, service/portfolio structure, stronger conversion flow, technical SEO foundations |
 | Authority Site | **$1,850 once-off** | Larger rebuild or migration, deeper information architecture, multiple content pathways, advanced foundation |
 
@@ -32,9 +32,9 @@ The US prices are a separate commercial ladder. They are not a live exchange-rat
 
 | Plan | Monthly price | Once-off setup | Initial term | Included direction |
 |---|---:|---:|---|---|
-| Essential Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
-| Growth Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
-| Pro Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
+| Essential Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
+| Growth Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
+| Pro Care | **Quoted by approved currency route** | **Quoted by approved currency route** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
 
 The monthly allowance is defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
 
@@ -227,9 +227,9 @@ Replace the links and final scope text after the prices are approved.
         <p class="mt-5 max-w-md text-sm leading-7 text-white/65">Each plan combines a once-off setup contribution with a defined monthly allowance for care, content and practical website support.</p>
       </div>
       <div class="grid gap-4 sm:grid-cols-3">
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
-        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
+        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">Quoted by approved currency route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">Quoted by approved currency route setup</p></div>
       </div>
     </div>
 

@@ -1093,3 +1093,37 @@ This V5 repository is the UK-facing and international site. V3 is the separate l
 ### Next concrete action
 
 Review the exact diff, run the static repository checker after committing, push the owner-authorised V5 repair, verify `HEAD == origin/main`, and log the final commit and Issue #1 result. Do not change the approved international pricing values without the owner’s source decision.
+
+
+## 2026-12-24 — V5 pricing, current SEO controls and governance blind-spot repair
+
+### Inspected
+
+Reviewed the verified V5 baseline at `5475b6d5f59833f3262d3d11dfdfb2e9b2eb79cc`, the five active public route sources, `robots.txt`, `sitemap.xml`, `AGENTS.md`, `AGENT_SKILLS_INDEX.md`, `AGENT_OPERATIONS_AND_TESTING.md`, `scripts/check_agent_governance.py`, `CDS-V5-PRICING-AND-TERMS.md`, the current pricing examples, and the complete append-only handoff history. Live route evidence available from the prior verified check was also reviewed: root HTTP 403 through a Cloudflare challenge; capabilities, pricing, start and work HTTP 200; robots and sitemap HTTP 200.
+
+### Owner correction and exact pricing state
+
+The owner requested exact visibility of the published prices, no invented GBP/EUR conversions, removal of the obsolete SEO checklist, and current SEO controls. The verified public once-off USD ladder remains `$135`, `$295`, `$495`, `$895`, and `$1,850`. No exact GBP/EUR owner-approved price list was found. Public unresolved currency placeholders were replaced with an explicit approved-route quote state; no GBP/EUR values were invented or published.
+
+### Changed files
+
+- Added `V5-UK-INTERNATIONAL-AUDIT-2026-12-24.md` with exact public prices, indicative-only currency calculations, pricing assessment, live/source SEO limits, governance audit, and ordered next actions.
+- Added `CDS-V5-PRICING-RATE-EVIDENCE-2026-12-24.md` with ECB and Bank of England URLs, dates, formulas and the non-approval boundary.
+- Added current SEO controls and unresolved-currency policy to `AGENTS.md` and `AGENT_OPERATIONS_AND_TESTING.md`.
+- Removed the retired checklist link and preview-branch reference from `AGENT_SKILLS_INDEX.md`.
+- Corrected stale V5 pricing-reference scope language and package SEO wording in `CDS-V5-PRICING-AND-TERMS.md`.
+- Added Open Graph image metadata to all five public routes and replaced misleading public currency placeholders and malformed `TIEUSD` labels with quote-confirmed language.
+- Removed `docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md` as explicitly requested; historical references remain only as append-only evidence.
+- Strengthened `scripts/check_agent_governance.py` to enforce current SEO controls, route metadata, sitemap/robots parity, public placeholder rejection, exact USD ladder consistency, and retired-checklist removal.
+
+### Deliberately excluded
+
+No GBP/EUR prices were approved or published. No V3 files were changed. No branch was deleted or closed. No Supabase or other provider work was started. No deployment, public account change, payment action, ranking claim, traffic claim, backlink conclusion, indexing conclusion, or Core Web Vitals claim was made.
+
+### Validation
+
+`python3 scripts/check_agent_governance.py` passed after the correction. `python3 scripts/check_caramel_repo.py --json` reported the expected pre-commit failure that the working tree has uncommitted changes; it also confirmed local `HEAD` and `origin/main` still both point to `5475b6d5f59833f3262d3d11dfdfb2e9b2eb79cc` before this batch is committed. Indicative calculations used ECB 23 December 2026 references: EUR 1 = USD 1.0678 and EUR 1 = GBP 0.83670, yielding approximately USD 1 = GBP 0.7836 and USD 1 = EUR 0.9365; these remain internal evidence only.
+
+### Next concrete action
+
+Review the exact diff and rendered public route labels, then run HTML/link/diff validation, commit only the authorised audit/SEO/governance files, push if authorised, verify `HEAD == origin/main`, and add the verified Issue #1 `agent_end` record. Lily’s remaining pricing decision is whether to approve exact GBP/EUR amounts or retain quote-confirmed international pricing.

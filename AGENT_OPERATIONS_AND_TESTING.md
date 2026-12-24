@@ -64,7 +64,11 @@ This is Lily’s solo studio, not a generic agency. For internal CDS, Gaia, Lotu
 
 The checker uses Python’s standard library and local Git commands. It checks tracked text files for the retired payment-provider reference, confirms required agent files exist, checks the current branch, checks the upstream branch, verifies local and remote commit alignment, and reports uncommitted changes.
 
-The checker does not send payments, contact clients, open Google Calendar, access Wise or Lloyds, or verify live Web3Forms delivery. Those require owner-controlled testing and belong in the booking-flow checklist.
+The checker does not send payments, contact clients, open Google Calendar, access Wise or Lloyds, or verify live Web3Forms delivery. Those require owner-controlled testing and belong in the booking-flow controls.
+
+## Current SEO control set
+
+For each of the five V5 routes, verify locale, unique title, meta description, one H1, canonical, Open Graph type/URL/title/description/image, sitemap parity, robots behaviour, internal links, CTA targets, form labels/status, image alt text, structured-data claims and external-link status. Confirm that public pricing has explicit amounts or a clearly stated quote/confirmation state; unresolved currency placeholders are a failure. Run the repository checker for source evidence and record live HTTP/content checks separately. Do not infer rankings, traffic, indexing, backlinks, penalties or Core Web Vitals without the relevant external dataset.
 
 ## Automated workflow
 

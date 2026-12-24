@@ -49,3 +49,11 @@ The V5 visual system is locked at build start: lapis-blue base `#0B1424`, approv
 The V5 commercial model is international. Preserve the approved USD, GBP, and EUR pricing architecture and Wise/Lloyds payment work. Never substitute V3/local-market currency, bank, phone, WhatsApp, or payment assumptions. Keep private receiving details outside public source control.
 
 Marine Canvas Florida is the sole named existing Vite exception. Do not introduce Vite into V5 or any other workflow.
+
+## Current SEO controls
+
+The active V5 route inventory is `index.html`, `capabilities.html`, `pricing.html`, `start.html`, and `work.html`. Each route must use `lang="en-GB"`, have one useful H1, a unique title and meta description, a self-referencing canonical URL, Open Graph type/URL/title/description/image metadata, and a matching sitemap entry. Navigation, CTA anchors, enquiry forms, status messages, privacy links, image alt text, structured-data claims, and external links must be checked in source and on the deployed route where access permits.
+
+V5 SEO must remain materially distinct from V3: no copied local-market wording, contact routes, currency, portfolio proof, metadata, or page intent. Do not claim rankings, indexing, traffic, backlinks, penalties, Core Web Vitals, or SEO outcomes without the relevant GSC, analytics, backlink, crawl, Lighthouse, or field data. A repository check proves source controls only; a live route check proves HTTP/content availability only.
+
+Public pricing must never display an unresolved placeholder such as `USD / GBP / EUR · scoped`. Exact owner-approved amounts may be published; where GBP/EUR amounts are not approved, show that they are quoted or confirmed separately and keep the exact USD ladder explicit. Indicative exchange-rate calculations belong in internal evidence only and must never be presented as approved CDS prices.
