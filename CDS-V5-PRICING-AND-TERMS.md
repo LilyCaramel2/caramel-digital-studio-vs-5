@@ -1,22 +1,23 @@
 # Caramel Digital Studio launch pricing
 
 **Draft status:** Pricing reference for review
-**Currency:** Approved international pricing in USD, GBP, and EUR, with Wise/Lloyds routes handled through the owner-approved payment process.
-**Scope:** International launch packages, recurring care, US equivalents, and owner-approved payment routes
+**Currency:** The public UK-facing route is GBP-led; the dedicated US route is USD-led. EUR and other currencies are confirmed through Wise at quote date, with Wise/Lloyds routes handled through the owner-approved payment process.
+**Scope:** One UK public GBP ladder, one US public USD ladder, recurring care, and owner-approved payment routes
 
-## International launch website packages
 
-| Package | Price | Core scope |
-|---|---:|---|
-| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, full agreed on-page/off-page SEO foundation, one consolidated revision round |
-| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, full agreed on-page/off-page SEO foundation |
-| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, search foundations, enquiry route, two revision rounds |
-| Growth Brand Site | **$895 once-off** | Custom visual system, service/portfolio structure, stronger conversion flow, technical SEO foundations |
-| Authority Site | **$1,850 once-off** | Larger rebuild or migration, deeper information architecture, multiple content pathways, advanced foundation |
+## UK public GBP reference ladder (`pricing.html`)
 
-These prices are launch prices, not a promise that the same prices remain permanent. The pricing page should show an effective date and should not describe an expired promotion as active.
+| Package | Public reference price |
+|---|---:|
+| Landing Page | **£105 once-off** |
+| Compact Site | **£230 once-off** |
+| Starter Presence | **£390 once-off** |
+| Growth Brand Site | **£700 once-off** |
+| Authority Site | **£1,450 once-off** |
 
-## US launch website packages
+The UK route leads with these clean commercial reference values so British clients do not have to mentally convert from dollars. They are approved public pricing decisions, not silent Wise conversions. Guided Care references on the UK route are **£35/month**, **£135/month**, and **£230/month**, with setup quoted separately.
+
+## US public USD reference ladder
 
 | Package | Price | Core scope |
 |---|---:|---|
@@ -28,7 +29,7 @@ These prices are launch prices, not a promise that the same prices remain perman
 
 The US prices are a separate commercial ladder. They are not a live exchange-rate conversion. They account for international communication, payment fees, support, and delivery expectations.
 
-## International guided monthly website plans
+## US guided monthly website plans
 
 | Plan | Monthly price | Once-off setup | Initial term | Included direction |
 |---|---:|---:|---|---|
@@ -36,16 +37,7 @@ The US prices are a separate commercial ladder. They are not a live exchange-rat
 | Growth Care | **$175/month** | **Quoted separately** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
 | Pro Care | **$295/month** | **Quoted separately** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
 
-USD is the reference currency for the monthly ladder. For GBP or EUR, the live payment amount is calculated through Wise when the quote is issued. The setup scope and fee are defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
-
-## Standard US retainers
-
-| Retainer | Price | Included direction |
-|---|---:|---|
-| Essential Care | **$45/month** | Basic updates and maintenance |
-| Managed Care | **$95/month** | Ongoing website changes and technical support |
-| Care + SEO Growth | **$175/month** | Care plus defined SEO and visibility work |
-| SEO Authority | **$295/month** | Larger monthly SEO, content, and reporting support |
+USD is the reference currency for the dedicated US monthly ladder. The UK route publishes its separate GBP reference ladder. For EUR or another payment currency, the live amount is calculated through Wise when the quote is issued. The setup scope and fee are defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
 
 ## Empowerment access pathway
 
@@ -115,7 +107,7 @@ The selected Care Plan provides the agreed website route and monthly support. Af
 
 ### Wise currency quotation
 
-> USD is the reference price. Where the client pays in GBP or EUR, Caramel Digital Studio confirms the live Wise amount at quote date, states the quote validity period and identifies any payment fee treatment. The website does not promise a permanent exchange-rate equivalent.
+> GBP is the public reference price on the UK route and USD is the public reference price on the US route. Where the client pays in EUR or another currency, Caramel Digital Studio confirms the live Wise amount at quote date, states the quote validity period and identifies any payment fee treatment. The website does not promise a permanent exchange-rate equivalent.
 
 ### Results and SEO
 

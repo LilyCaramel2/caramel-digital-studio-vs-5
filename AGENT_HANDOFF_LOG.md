@@ -1163,3 +1163,25 @@ No V3/local-market R pricing, invented setup fees, invented GBP/EUR values, new 
 ### Validation and next action
 
 Governance, HTML/H1/internal-link checks and `git diff --check` passed before commit. Commit and push this bounded V5 pricing correction, then verify `HEAD == origin/main` and rerun the repository checker clean.
+
+## 2026-12-24 — V5 GBP-led UK route and dedicated US USD route
+
+### Inspected
+
+Re-read the current V5 pricing page, homepage pricing teaser, pricing terms, UK/international audit, governance checker, sitemap, AGENTS.md, operations guide, and the latest handoff-log tail. Confirmed the previous implementation still had a five-route checker and a USD-first public pricing assumption.
+
+### Changed
+
+Made `pricing.html` the GBP-led UK/international route with public reference prices of £105, £230, £390, £700 and £1,450, plus £35/£135/£230 monthly Care references. Created `us.html` as a distinct USD-led US route with US-specific copy, `en-US` locale, canonical/OG metadata, the approved $135/$295/$495/$895/$1,850 website ladder and $45/$175/$295 monthly Care ladder. Added the visible route-choice and payment sequence, including Wise quote timing, quote validity and payment-fee treatment. Updated the homepage teaser, sitemap, governance checker, AGENTS.md, operations guide, pricing reference and audit friction record.
+
+### Excluded
+
+No V3/local-market pricing, South African route, Vite workflow, provider integration, Supabase work, branch deletion, deployment, payment action, or ranking/traffic/indexing/Core Web Vitals claim. No permanent EUR exchange-rate figures were published. The duplicate USD tables in the pricing reference were consolidated so the UK GBP and US USD ladders are each represented once.
+
+### Validation
+
+`python3 scripts/check_agent_governance.py` passed after updating its stale currency-architecture assertion. The six-route H1/canonical/internal-link check passed. `git diff --check` passed. `python3 scripts/check_caramel_repo.py --json` correctly reported only the expected pre-commit uncommitted-working-tree failure before this batch is committed.
+
+### Next concrete action
+
+Review the complete diff, add the verified Issue #1 batch-end coordination comment, commit and push the authorised implementation, verify `HEAD == origin/main`, then rerun governance, repository and route checks on the committed tree.

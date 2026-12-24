@@ -64,19 +64,20 @@ for marker in ("check_branch_hygiene.py", "github/codeql-action/init@v4", "githu
     if marker not in workflow:
         raise SystemExit(f"governance workflow missing control: {marker}")
 
-for name in ("index.html", "pricing.html", "start.html", "styles.css", "script.js"):
+for name in ("index.html", "pricing.html", "us.html", "start.html", "styles.css", "script.js"):
     if not (root / name).is_file():
         raise SystemExit(f"missing expected public source: {name}")
 
 # V5 identity and brand lock. Historical handoff evidence is intentionally excluded.
-public_names = ("index.html", "capabilities.html", "pricing.html", "start.html", "work.html", "styles.css", "script.js")
+public_names = ("index.html", "capabilities.html", "pricing.html", "us.html", "start.html", "work.html", "styles.css", "script.js")
 public_text = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in public_names)
 for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru", "+27", "wa.me/277", ".co.za"):
     if marker.lower() in public_text.lower():
         raise SystemExit(f"V5 public source contains prohibited V3/local marker: {marker}")
-for name in ("index.html", "capabilities.html", "pricing.html", "start.html", "work.html"):
-    if 'lang="en-GB"' not in (root / name).read_text(encoding="utf-8"):
-        raise SystemExit(f"V5 route missing en-GB locale: {name}")
+locale_routes = {"index.html": "en-GB", "capabilities.html": "en-GB", "pricing.html": "en-GB", "us.html": "en-US", "start.html": "en-GB", "work.html": "en-GB"}
+for name, locale in locale_routes.items():
+    if f'lang="{locale}"' not in (root / name).read_text(encoding="utf-8"):
+        raise SystemExit(f"V5 route missing {locale} locale: {name}")
 css_text = (root / "styles.css").read_text(encoding="utf-8")
 if "#0B1424" not in css_text or "#030508" in css_text:
     raise SystemExit("V5 lapis-blue token regression detected")
@@ -92,7 +93,7 @@ active_rules = "\n".join((root / name).read_text(encoding="utf-8", errors="ignor
 for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru"):
     if marker.lower() in active_rules.lower():
         raise SystemExit(f"active V5 guidance contains prohibited V3/local marker: {marker}")
-for marker in ("V3", "UK-facing and international", "#0B1424", "USD, GBP, and EUR", "## Current SEO controls", "unresolved placeholder"):
+for marker in ("V3", "UK-facing and international", "#0B1424", "GBP-led", "USD-led", "## Current SEO controls", "unresolved placeholder"):
     if marker not in active_rules:
         raise SystemExit(f"active V5 guidance missing separation/brand control: {marker}")
 
@@ -101,6 +102,7 @@ routes = {
     "index.html": "https://www.carameldigitalstudio.com/",
     "capabilities.html": "https://www.carameldigitalstudio.com/capabilities.html",
     "pricing.html": "https://www.carameldigitalstudio.com/pricing.html",
+    "us.html": "https://www.carameldigitalstudio.com/us.html",
     "start.html": "https://www.carameldigitalstudio.com/start.html",
     "work.html": "https://www.carameldigitalstudio.com/work.html",
 }
@@ -137,12 +139,21 @@ for canonical in routes.values():
     if canonical not in sitemap:
         raise SystemExit(f"sitemap missing V5 route: {canonical}")
 
-# Public package ladder must match the verified USD reference.
+# Public package ladders must match their deliberate regional routes.
 pricing = (root / "pricing.html").read_text(encoding="utf-8", errors="ignore")
+us_pricing = (root / "us.html").read_text(encoding="utf-8", errors="ignore")
 reference = (root / "CDS-V5-PRICING-AND-TERMS.md").read_text(encoding="utf-8", errors="ignore")
-expected_prices = ("$135", "$295", "$495", "$895", "$1,850")
-for price in expected_prices:
-    if pricing.count(price) < 1 or reference.count(price) < 1:
+for price in ("£105", "£230", "£390", "£700", "£1,450"):
+    if pricing.count(price) < 1:
+        raise SystemExit(f"GBP public pricing ladder mismatch or missing value: {price}")
+for price in ("$135", "$295", "$495", "$895", "$1,850"):
+    if us_pricing.count(price) < 1 or reference.count(price) < 1:
         raise SystemExit(f"USD pricing ladder mismatch or missing value: {price}")
+for price in ("£35", "£135", "£230"):
+    if pricing.count(price) < 1:
+        raise SystemExit(f"GBP care ladder mismatch or missing value: {price}")
+for price in ("$45", "$175", "$295"):
+    if us_pricing.count(price) < 1 or reference.count(price) < 1:
+        raise SystemExit(f"USD care ladder mismatch or missing value: {price}")
 
 print(f"agent governance passed: {len(skills)} skills, {len(required)} required agent files; V5 identity and brand lock passed")

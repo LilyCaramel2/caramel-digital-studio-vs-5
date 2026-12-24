@@ -68,7 +68,7 @@ The checker does not send payments, contact clients, open Google Calendar, acces
 
 ## Current SEO control set
 
-For each of the five V5 routes, verify locale, unique title, meta description, one H1, canonical, Open Graph type/URL/title/description/image, sitemap parity, robots behaviour, internal links, CTA targets, form labels/status, image alt text, structured-data claims and external-link status. Confirm that public pricing has explicit amounts or a clearly stated quote/confirmation state; unresolved currency placeholders are a failure. Run the repository checker for source evidence and record live HTTP/content checks separately. Do not infer rankings, traffic, indexing, backlinks, penalties or Core Web Vitals without the relevant external dataset.
+For each of the six V5 routes, verify locale (en-GB for the main five; en-US for the deliberate US route), unique title, meta description, one H1, canonical, Open Graph type/URL/title/description/image, sitemap parity, robots behaviour, internal links, CTA targets, form labels/status, image alt text, structured-data claims and external-link status. The main pricing route is GBP-led; `us.html` is USD-led. Confirm that public pricing has explicit amounts or a clearly stated quote/confirmation state; unresolved currency placeholders are a failure. Run the repository checker for source evidence and record live HTTP/content checks separately. Do not infer rankings, traffic, indexing, backlinks, penalties or Core Web Vitals without the relevant external dataset.
 
 ## Automated workflow
 
