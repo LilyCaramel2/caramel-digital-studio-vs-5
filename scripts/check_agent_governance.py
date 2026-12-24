@@ -55,7 +55,7 @@ if parent_log and len(lines) < len(parent_log.splitlines()):
     )
 
 agents = (root / "AGENTS.md").read_text(encoding="utf-8")
-for marker in ("Verified-action rule", "Append-only handoff integrity", "Branch and security hygiene", "Branch reports are evidence, not authority", "Issue #1 is the mandatory agent board for every repository batch"):
+for marker in ("Verified-action rule", "Append-only handoff integrity", "Branch and security hygiene", "Branch reports are evidence, not authority", "Issue #1 is the mandatory agent board for every repository batch", "Sole owner and approval model", "Do not invent stakeholder review"):
     if marker not in agents:
         raise SystemExit(f"AGENTS.md missing control: {marker}")
 
@@ -141,6 +141,26 @@ if not (root / "robots.txt").is_file():
 for canonical in routes.values():
     if canonical not in sitemap:
         raise SystemExit(f"sitemap missing V5 route: {canonical}")
+
+# Accessibility and deployment security source controls.
+for name in routes:
+    text = (root / name).read_text(encoding="utf-8", errors="ignore")
+    if 'class="skip-link"' not in text or 'id="main-content"' not in text:
+        raise SystemExit(f"accessibility control failed: {name} missing skip link/main target")
+    for nav in re.findall(r"<nav\b[^>]*>", text, flags=re.I):
+        if "aria-label=" not in nav:
+            raise SystemExit(f"accessibility control failed: {name} contains unnamed nav")
+script = (root / "script.js").read_text(encoding="utf-8", errors="ignore")
+for marker in ("button.focus()", "nav.querySelector('a')?.focus()", "aria-label"):
+    if marker not in script:
+        raise SystemExit(f"accessibility control failed: script.js missing {marker}")
+vercel = root / "vercel.json"
+if not vercel.is_file():
+    raise SystemExit("deployment security control failed: vercel.json missing")
+vercel_text = vercel.read_text(encoding="utf-8", errors="ignore")
+for marker in ("Content-Security-Policy", "frame-ancestors 'self'", "X-Frame-Options", "Cross-Origin-Opener-Policy"):
+    if marker not in vercel_text:
+        raise SystemExit(f"deployment security control failed: vercel.json missing {marker}")
 
 # Compliance source controls: every public page exposes both notices, and the
 # enquiry form identifies the external processor before submission.

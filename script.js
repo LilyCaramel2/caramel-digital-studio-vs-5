@@ -3,6 +3,7 @@ const initializeSite = () => {
     const button = document.createElement('button');
     const navId = nav.id || `primary-navigation-${index + 1}`;
     nav.id = navId;
+    if (!nav.getAttribute('aria-label')) nav.setAttribute('aria-label', 'Primary navigation');
     button.className = 'mobile-nav-toggle lg:hidden';
     button.type = 'button';
     button.setAttribute('aria-label', 'Open navigation');
@@ -12,10 +13,12 @@ const initializeSite = () => {
     nav.before(button);
 
     const closeNavigation = () => {
+      const wasOpen = button.getAttribute('aria-expanded') === 'true';
       button.setAttribute('aria-expanded', 'false');
       button.setAttribute('aria-label', 'Open navigation');
       button.textContent = '☰';
       nav.classList.remove('mobile-nav-open');
+      if (wasOpen) button.focus();
     };
 
     button.addEventListener('click', () => {
@@ -24,6 +27,7 @@ const initializeSite = () => {
       button.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
       button.textContent = isOpen ? '☰' : '×';
       nav.classList.toggle('mobile-nav-open', !isOpen);
+      if (!isOpen) nav.querySelector('a')?.focus();
     });
 
     nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeNavigation));

@@ -11,6 +11,23 @@ body {
   outline-offset: 4px;
 }
 
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  transform: translateY(-180%);
+  border: 1px solid #FCE78B;
+  border-radius: 0.5rem;
+  background: #0B1424;
+  color: #FFFFFF;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  transition: transform 0.2s ease;
+}
+.skip-link:focus-visible { transform: translateY(0); }
+main { scroll-margin-top: 6rem; }
+
 .glass {
   background: rgba(11, 20, 36, 0.6);
   backdrop-filter: blur(16px);

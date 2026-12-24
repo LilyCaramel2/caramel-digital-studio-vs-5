@@ -141,3 +141,11 @@ A browser-level pass is still needed for keyboard traversal, 200% zoom, mobile m
 ## Issue and repository record
 
 This audit was logged on GitHub Issue #1 with an `agent_start` record before the report was written. The completed report and validation result must be followed by the matching `agent_end` record after commit and push.
+
+## Repair batch follow-up — 24 December 2026
+
+The audited accessibility findings were implemented in the repository after the read-only audit. All nine public routes now include a visible-on-focus skip link targeting `#main-content`. Navigation landmarks now have explicit labels where navigation exists. The shared script now focuses the first mobile-menu link on open, returns focus to the toggle on close, and keeps the existing Escape close behaviour.
+
+A repository-side `vercel.json` was added with a CSP, `frame-ancestors 'self'`, `X-Frame-Options: SAMEORIGIN`, `Cross-Origin-Opener-Policy: same-origin`, the existing referrer policy, content-type protection and permissions policy. The CSP deliberately permits the current Tailwind CDN, Google Fonts, Web3Forms and HTTPS images. Because the current static pages contain inline Tailwind configuration, the policy retains `unsafe-inline` for scripts/styles; a future compiled/self-hosted CSS batch can harden that further. Live header verification after deployment is required before calling the policy active.
+
+No direct Cloudflare DNS or geo setting was changed. The controlled operator instructions are in `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md`. DNS geolocation is not a substitute for truthful international SEO content, and automatic currency redirects remain deliberately excluded.

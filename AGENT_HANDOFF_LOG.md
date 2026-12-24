@@ -1247,3 +1247,25 @@ Live status/header requests completed for 11 URLs. Source accessibility/SEO inve
 ### Next concrete action
 
 Commit and push this report, verify `HEAD == origin/main`, then add the Issue #1 `agent_end` record. The next implementation batch should address the P1 accessibility pattern and CSP/frame-policy review before any new feature work.
+
+## 2026-12-24 — Accessibility repair, CSP configuration and sole-owner governance
+
+### Inspected
+
+Reviewed the live accessibility/SEO audit, all nine public HTML routes, `styles.css`, `script.js`, current governance rules, deployment files and connector availability. Confirmed there is no Cloudflare connector in this session and Vercel account-console access is not authenticated.
+
+### Changed
+
+Added skip links and `#main-content` targets to all nine public routes. Added explicit navigation landmark labels. Updated `script.js` to focus the first mobile-navigation link on open and return focus to the toggle on close. Added shared skip-link/focus-offset CSS. Added `vercel.json` with the repository-side CSP and security headers. Added the sole-owner/approval model to `AGENTS.md` and the operations guide so agents do not invent stakeholders, slides, presentations or approval loops for Lily-owned work. Added `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md` covering safe DNS, TLS, geolocation, WAF, caching and header instructions without inventing records.
+
+### Deliberately excluded
+
+No direct Cloudflare DNS or geolocation changes, no Vercel account-console changes, no analytics or payment activation, no cookie banner, no client/stakeholder approval loop and no presentation or slide output.
+
+### Validation
+
+Accessibility/CSP source checks passed for all nine routes. Governance passed. The repository checker correctly reported only the expected uncommitted-working-tree state before commit. `git diff --check` passed. Post-deployment header verification remains required after the Vercel redeploy.
+
+### Next concrete action
+
+Commit and push the repair batch, verify `HEAD == origin/main`, then curl the live site to confirm CSP, frame protection and the other headers are active. Add the verified Issue #1 `agent_end` record. Connect Cloudflare only if Lily wants direct DNS/edge operations performed through the account.

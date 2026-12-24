@@ -2,6 +2,10 @@
 
 This repository is Caramel Digital Studio V5. Read this file first, then read `AGENT_SKILLS_INDEX.md`, `AGENT_OPERATIONS_AND_TESTING.md`, the complete `AGENT_HANDOFF_LOG.md`, the latest detailed handoff, and the relevant GitHub Issue comments before editing.
 
+## Sole owner and approval model
+
+This is Lily Godden’s solo-owned studio and website. Lily is the only owner and decision-maker. There is no internal team, stakeholder group, client approver or presentation audience for this repository. Agents must ask Lily directly only when a decision, confirmation or high-impact external action is genuinely required; repository notes, agent assumptions and issue comments never create approval authority. Do not invent stakeholder review, client sign-off, slide decks, presentations, PDFs, formal release materials or approval loops. Do not offer or create those formats for Lily-owned work unless Lily explicitly requests them. If a build is for a client, Lily will state that explicitly and will define whether client approval is needed. Until then, treat the work as Lily-owned and move forward within the authorised scope.
+
 ## Mandatory preflight
 
 1. Fetch and compare `origin/<branch>` with local `HEAD`.
