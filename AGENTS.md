@@ -14,6 +14,10 @@ This repository is Caramel Digital Studio V5. Read this file first, then read `A
 
 Never claim that a commit, push, Issue comment, deployment, validator, audit, or external action completed until the result is independently checked. For GitHub comments, capture the returned URL or re-read the Issue and confirm the comment body. For commits and pushes, confirm `HEAD == origin/main`. For validators and audits, preserve the command result. If a command fails or its result is unclear, report it as unverified and do not write completion language.
 
+## Append-only handoff integrity
+
+`AGENT_HANDOFF_LOG.md` is a durable append-only history. Before editing, check its title, operating rules, dated-entry structure, line count, and latest entries. Append new records; never replace the history with a short task summary. If the file is shorter, structurally incomplete, or the exact diff deletes historical content, stop and recover it from the last verified Git commit before continuing. The governance checker must validate this content, not only marker presence.
+
 ## Token and scope rules
 
 Use the smallest useful check. Do not create presentations, PDFs, screenshot packs, formal release summaries, or duplicate handovers for Lily-owned work unless explicitly requested. Do not expand an audit into implementation. Do not introduce Vite. Keep Gaia/Lotus, CDS, client/demo, and shared material separated.

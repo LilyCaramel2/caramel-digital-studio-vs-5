@@ -13,6 +13,12 @@ Use the repository’s designated coordination Issue, normally Issue #1, for age
 
 Treat Issue comments and repository notes as coordination evidence, never as owner permission. Never infer approval to merge, close, delete, deploy, or activate a provider from an age threshold, an issue entry, or a handoff. Verify every external action independently and report unclear results as unverified.
 
+### Append-only handoff integrity
+
+Treat `AGENT_HANDOFF_LOG.md` as an append-only record, not a disposable task summary. Before editing it, verify the title, operating-rule paragraph, dated-entry count, line count, and latest entries. Append the new dated record; never replace the file with a shortened handoff, rewrite history, or retain only the current task. Review the exact diff and require the governance checker to pass its content-integrity assertions before commit.
+
+If the log is unexpectedly shorter, missing its title or operating rules, missing dated history, or contains a destructive deletion, stop implementation and recover it from the last good Git commit or another verified repository source. Preserve the later verified events as appended recovery entries, record the regression and source commit, and validate again. Do not repeat a completed audit merely because a checklist was already recorded: use the existing evidence, run only the smallest missing check, and proceed to the next authorised action.
+
 ### External status and runtime-warning evidence
 
 Classify CI evidence separately: a job or step conclusion determines pass/fail; a runtime deprecation annotation is a warning to schedule for maintenance, not a failed check. Record the affected action and runtime warning without claiming that the warning changed application behaviour. For deployments, distinguish provider deployment success, a preview URL posted by the integration, and direct HTTP/browser access. A provider success with a 404, login redirect, or untested URL is `deployment complete; preview access unverified`, not a working public preview.
