@@ -2,7 +2,7 @@
 
 **Draft status:** Pricing reference for review
 **Currency:** The public UK-facing route is GBP-led; the dedicated US route is USD-led. EUR and other currencies are confirmed through Wise at quote date, with Wise/Lloyds routes handled through the owner-approved payment process.
-**Scope:** One UK public GBP ladder, one US public USD ladder, recurring care, and owner-approved payment routes
+**Scope:** One UK public GBP ladder, one US public USD ladder, recurring care, and the public Wise/Google Pay payment route at `payment.html`
 
 
 ## UK public GBP reference ladder (`pricing.html`)
@@ -100,6 +100,10 @@ The selected Care Plan provides the agreed website route and monthly support. Af
 ### Guided monthly Care Plans
 
 > Guided monthly Care Plans use a defined monthly scope and a six-month initial term, then continue month-to-month with 30 days’ notice. The setup fee and monthly payment cover the agreed website access and support described on the selected plan. They do not include unlimited content, e-commerce, custom software, paid third-party services or unlimited revisions. Handover, cancellation, late payment, domain ownership, hosting and licensed assets are governed by the written agreement.
+
+### Approved payment route
+
+> Caramel Digital Studio uses an owner-confirmed Wise route for deposits, balances and Care Plan payments. Google Pay may be available inside that Wise route where Wise presents it for the client’s country, currency and device. The public `payment.html` page does not collect payment credentials and does not create an automatic card subscription. Lily sends the current private Wise instructions after the quote is accepted and checks the payment reference privately before confirming the next step. Stripe, Stripe Link, PayPal and generic checkout-provider substitutions are not part of this V5 payment model.
 
 ### Cancellation and non-payment
 

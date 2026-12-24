@@ -63,13 +63,11 @@ For the current static build:
 - Use positive button copy such as `Book a conversation`, `Send consultation enquiry`, and `Start your next step`.
 - Keep Google Calendar booking URLs as a later provider connection after the owner creates the appointment schedules.
 - Keep the free project-fit conversation and paid consultation options clearly separated in the copy.
-- Use Google Pay or Wise manual payment confirmation for paid consultations. The owner checks receipt, then confirms the Calendar and Google Meet appointment.
+- Use the owner-confirmed Wise route for paid consultations. Google Pay may be selected inside Wise where the owner’s route presents it. The owner checks receipt, then confirms the Calendar and Google Meet appointment.
 - Use Option A for the public advisory schedule: one 60-minute R900 session per booking. Treat the R2,700 three-session pathway as three separately confirmed sessions.
-- Present a client-choice payment menu: Wise payment link or request, Wise account details, Wise email or Wisetag search, card or Google Pay through Wise where the owner’s account supports it, and other owner-approved methods.
-- Ask for the client’s country and preferred method. Send only the selected method’s private instructions.
-- Keep PayPal outside the current launch phase. Add it only after a separate owner-approved demand and account decision.
-- When a client chooses to open or use Wise through an onboarding route, use the owner-supplied Wise referral URL. Keep `[OWNER_WISE_REFERRAL_LINK]` as a placeholder until Melissa supplies the final link. Never invent a referral URL.
-- Read the approved repository payment, Wise, and Lloyds handovers before booking or payment work. Keep private identifiers outside source control. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` before Wise automation planning.
+- Present the owner-approved Wise route: payment link or request, account route, email or Wisetag search, QR, and Google Pay only where Wise presents it. Do not substitute Stripe, Stripe Link, PayPal, generic card checkout or another default provider.
+- Ask for the client’s country, currency and quote reference. Lily sends only the selected Wise route’s private instructions.
+- Never invent or publish a Wise referral URL. Read the approved repository Wise handovers before booking or payment work. Keep private identifiers outside source control. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` only before an explicitly authorised Wise automation phase.
 - Keep payment identifiers, account details, QR codes, access keys, and private links outside the repository and GitHub Issues.
 - Reuse the current access key during the approved integration pass. Keep the key out of handover drafts and skill examples.
 - Treat `PRICING_05A_WEB3FORMS_CONSULTATION_COMPONENT.html` as a review component. Replace its placeholder key with the existing project value only in the working site source after owner review.

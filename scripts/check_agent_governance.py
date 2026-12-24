@@ -69,12 +69,15 @@ for name in ("index.html", "pricing.html", "us.html", "start.html", "styles.css"
         raise SystemExit(f"missing expected public source: {name}")
 
 # V5 identity and brand lock. Historical handoff evidence is intentionally excluded.
-public_names = ("index.html", "capabilities.html", "pricing.html", "us.html", "start.html", "work.html", "styles.css", "script.js")
+public_names = ("index.html", "capabilities.html", "pricing.html", "us.html", "eu.html", "start.html", "work.html", "payment.html", "privacy.html", "cookies.html", "styles.css", "script.js")
 public_text = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in public_names)
 for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru", "+27", "wa.me/277", ".co.za"):
     if marker.lower() in public_text.lower():
         raise SystemExit(f"V5 public source contains prohibited V3/local marker: {marker}")
-locale_routes = {"index.html": "en-GB", "capabilities.html": "en-GB", "pricing.html": "en-GB", "us.html": "en-US", "eu.html": "en-GB", "start.html": "en-GB", "work.html": "en-GB", "privacy.html": "en-GB", "cookies.html": "en-GB"}
+for marker in ("str" + "ipe.com", "js." + "str" + "ipe", "checkout." + "str" + "ipe", "pay" + "pal.me", "[OWNER_WISE_REFERRAL_LINK]"):
+    if marker.lower() in public_text.lower():
+        raise SystemExit(f"payment safety control failed: public source contains prohibited payment implementation marker: {marker}")
+locale_routes = {"index.html": "en-GB", "capabilities.html": "en-GB", "pricing.html": "en-GB", "us.html": "en-US", "eu.html": "en-GB", "start.html": "en-GB", "work.html": "en-GB", "payment.html": "en-GB", "privacy.html": "en-GB", "cookies.html": "en-GB"}
 for name, locale in locale_routes.items():
     if f'lang="{locale}"' not in (root / name).read_text(encoding="utf-8"):
         raise SystemExit(f"V5 route missing {locale} locale: {name}")
@@ -106,6 +109,7 @@ routes = {
     "eu.html": "https://www.carameldigitalstudio.com/eu.html",
     "start.html": "https://www.carameldigitalstudio.com/start.html",
     "work.html": "https://www.carameldigitalstudio.com/work.html",
+    "payment.html": "https://www.carameldigitalstudio.com/payment.html",
     "privacy.html": "https://www.carameldigitalstudio.com/privacy.html",
     "cookies.html": "https://www.carameldigitalstudio.com/cookies.html",
 }
@@ -184,6 +188,12 @@ eu = (root / "eu.html").read_text(encoding="utf-8", errors="ignore")
 for marker in ("EUR-led", "Wise-confirmed", "Request a EUR quote"):
     if marker not in eu:
         raise SystemExit(f"EUR route control failed: missing {marker}")
+payment = (root / "payment.html").read_text(encoding="utf-8", errors="ignore")
+for marker in ("Wise", "Google Pay", "owner-confirmed", "automatic card subscription", "payment.html", "start.html"):
+    if marker not in payment:
+        raise SystemExit(f"payment route control failed: missing {marker}")
+if "data-enquiry-form" in payment or "access_key" in payment:
+    raise SystemExit("payment route control failed: payment.html must not collect payment credentials")
 
 # Public package ladders must match their deliberate regional routes.
 pricing = (root / "pricing.html").read_text(encoding="utf-8", errors="ignore")

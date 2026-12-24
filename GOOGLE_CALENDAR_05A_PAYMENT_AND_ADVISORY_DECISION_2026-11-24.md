@@ -4,7 +4,7 @@
 
 **Scope:** Caramel Digital Studio static 05A consultation flow.
 
-**Decision status:** Client-choice payment menu with owner-confirmed receipt. PayPal sits outside the current launch phase.
+**Decision status:** Owner-confirmed Wise route with Google Pay only where the owner’s Wise route presents it. Stripe, Stripe Link, PayPal and generic card checkout are excluded from V5.
 
 ## Recommended advisory structure
 
@@ -32,7 +32,7 @@ Option B would sell one R2,700 advisory block containing three 60-minute session
 
 Payment confirms the consultation booking.
 
-The agent asks for the client’s country and preferred payment method. The payment menu can include South African EFT to Capitec, Mukuru where suitable, Wise payment links or requests, Wise account details, Wise email or Wisetag search, card or Google Pay through Wise where enabled, and another owner-approved method. The client pays the listed South African rand amount and sends payment confirmation to the owner. The owner confirms receipt, schedules the Google Meet appointment, and sends the calendar confirmation.
+The agent asks for the client’s country, currency and quote reference. Lily sends the current private Wise payment instructions. If Wise presents Google Pay for that route, the client may select it inside Wise. The owner checks the payment reference, schedules the Google Meet appointment, and sends the calendar confirmation.
 
 The consultation price covers the agreed session duration and preparation stated on the consultation page. Additional work receives a separate written quote before work begins.
 
@@ -48,11 +48,8 @@ The owner confirms any refund, credit, or rescheduling outcome directly with the
 
 ## Provider boundary
 
-- Capitec EFT: offer South African EFT through the owner-approved private instructions.
-- Mukuru: offer where the owner has an approved receiving process for the client’s route.
-- Wise: offer payment links, requests, account details, email or Wisetag search, card or Google Pay where enabled, and other owner-approved Wise methods.
-- Wise onboarding: use `[OWNER_WISE_REFERRAL_LINK]` until the owner supplies the final referral URL.
-- PayPal: future discovery only, outside the current launch phase.
+- Wise: offer an owner-approved payment link, request, account route, email, Wisetag, QR or Google Pay where enabled inside Wise.
+- Wise onboarding: never publish or invent a referral URL; Lily supplies any approved private route.
 - Google Calendar: use for appointment availability, confirmations, reminders, and Google Meet links.
 - Web3Forms: use for consultation enquiries and preparation details.
 

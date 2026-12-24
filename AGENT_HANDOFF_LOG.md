@@ -1283,3 +1283,36 @@ No Cloudflare connector or direct DNS/geo change was used. Vercel account-consol
 ### Next concrete action
 
 If Lily wants direct DNS, WAF, geo or edge-rule changes, connect Cloudflare and inspect the zone before applying any proposed change. Otherwise the next build task is the remaining browser-level accessibility evidence pass, not another presentation or stakeholder document.
+
+
+## 2026-12-24 — Wise/Google Pay payment route and Cloudflare boundary
+
+### Inspected
+
+Reviewed the V5 payment/Care Plan references, `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md`, `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, `CDS-V5-PRICING-AND-TERMS.md`, the existing public routes, the repository CDS skill, sitemap/robots controls, and Issue #1. Confirmed the owner’s explicit payment direction is Wise plus Google Pay where available through the owner’s Wise route. No Cloudflare connector is available in this session.
+
+### Authorised scope
+
+Implement a practical public payment-request route for one-off deposits, balances and recurring Care Plans without exposing private Wise receiving details or claiming automated billing. Correct stale project payment references and update Cloudflare/DNS instructions to state the payment boundary. Add route, metadata, navigation, sitemap and governance coverage.
+
+### Changed
+
+- Added `payment.html` as a public quote-first payment page for owner-confirmed Wise instructions and Google Pay where Wise presents it.
+- Added one-off deposit/balance steps, GBP/USD Care Plan references, six-month initial term, month-to-month continuation and 30 days’ notice.
+- Explicitly stated that the static site has no automatic card subscription and does not collect payment credentials.
+- Updated `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, `CDS-V5-PRICING-AND-TERMS.md`, the repository CDS skill, payment launch guidance and the consultation decision note.
+- Updated `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md` to state that Cloudflare does not process payment, Wise is primary, Google Pay is conditional inside Wise, and Stripe/Stripe Link/PayPal/generic card checkout are excluded.
+- Added `payment.html` to `sitemap.xml`, the governance route inventory and public navigation/footer links.
+- Added governance checks for public payment implementation markers, payment-route content, no credential collection and sitemap/locale parity.
+
+### Deliberately excluded
+
+No Stripe, Stripe Link, PayPal, generic card checkout, payment widget, Wise credentials, Wise account details, referral URL, QR code, payment confirmation, automated recurring billing, Cloudflare DNS change, Cloudflare connector action, Vercel account-console change, payment execution, Supabase work, framework migration, slides or presentation.
+
+### Validation status before commit
+
+Pending final run: governance checker, repository checker, HTML/H1/canonical/internal-link checks, sitemap/robots parity, public no-provider-marker scan, `git diff --check`, local preview HTTP checks and live route/header checks after deployment propagation.
+
+### Next concrete action
+
+Run the complete validation set, review the exact diff, commit and push only this payment batch, verify local `HEAD == origin/main`, then add the Issue #1 `agent_end` comment with the exact commit and completion URL. Cloudflare direct operations remain unavailable until the connector is connected and Lily authorises them.

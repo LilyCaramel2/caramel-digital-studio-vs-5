@@ -51,12 +51,17 @@ def main() -> int:
     warnings: list[str] = []
     files = tracked_text_files()
 
-    # Build the retired provider name without placing the literal in this checker.
-    retired_provider = "Str" + "ipe"
+    # Reject integration markers, not the word in a policy statement explaining
+    # that the provider is excluded. This preserves the explicit owner boundary
+    # without making the checker impossible to document.
+    retired_provider_markers = (
+        "str" + "ipe.com", "js." + "str" + "ipe", "checkout." + "str" + "ipe",
+        "str" + "ipe.js", "pay" + "pal.me"
+    )
     matches = []
     for path in files:
         text = path.read_text(encoding="utf-8", errors="ignore")
-        if retired_provider.casefold() in text.casefold():
+        if any(marker.casefold() in text.casefold() for marker in retired_provider_markers):
             matches.append(str(path.relative_to(ROOT)))
     if matches:
         failures.append("Retired provider reference found in: " + ", ".join(matches))

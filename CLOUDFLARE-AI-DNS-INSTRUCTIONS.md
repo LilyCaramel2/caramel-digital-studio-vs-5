@@ -11,6 +11,14 @@ Use this as the controlled instruction set for Cloudflare AI or a Cloudflare ope
 - Do not create a Cloudflare Worker, redirect, page rule, Transform Rule, cache rule, email route or geo rule unless its exact effect is shown first.
 - Do not claim that DNS settings improve SEO rankings by themselves. Geolocation SEO must reflect real approved markets and truthful page content.
 
+## Payment boundary
+
+- Cloudflare DNS, proxying, WAF and edge rules do not process CDS payments and must not be used to create a payment flow.
+- `payment.html` is a public explanation and request path only. It does not expose Wise receiving details, a referral URL, payment credentials or a checkout token.
+- Wise is the primary approved CDS payment route for deposits, balances and Care Plans. Google Pay may be available only inside the owner’s current Wise route where Wise presents it for the client’s country, currency and device.
+- Stripe, Stripe Link, PayPal and generic automatic card-checkout substitutions are not approved or usable CDS payment routes. Do not add redirects, scripts, Workers, widgets or edge rules for them.
+- Do not claim automated recurring billing or automated payment confirmation. Care Plan payment instructions remain owner-confirmed until an explicitly authorised Wise integration exists.
+
 ## First inspect and report
 
 1. List current DNS records, proxy status, TTL, CAA records, DNSSEC status, SSL/TLS mode, redirect rules, cache rules, WAF rules, bot settings, rate limits, Workers, Access policies and custom response headers.
@@ -47,7 +55,7 @@ Required behaviours to preserve:
 
 - `Content-Security-Policy` must allow only the current required resources: self, Tailwind CDN, Google Fonts, Web3Forms and HTTPS images as defined in the repository policy.
 - Preserve `frame-ancestors 'self'`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Content-Type-Options: nosniff`, and the current restrictive `Permissions-Policy`.
-- Do not add analytics, advertising, chat, payment widgets or other non-essential tracking without a provider inventory, privacy update and consent review.
+- Do not add analytics, advertising, chat, payment widgets or other non-essential tracking without a provider inventory, privacy update and consent review. The current Wise/Google Pay route is owner-directed outside the public page; no payment widget is installed.
 - Do not add a Cloudflare challenge to public HTML routes without checking accessibility and search-crawler impact.
 
 ## Caching and delivery
