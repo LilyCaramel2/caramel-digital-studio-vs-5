@@ -1063,3 +1063,33 @@ The 988-line history from `b0c9608` has been restored. The later portfolio and p
 - `verification`: after the merge, local `HEAD` and `origin/main` both resolved to `1b430072e9e79c1daf4b022870d2099d87a2777d`; PR #3 state is `MERGED`; the working tree was clean before this final log append.
 - `remaining`: no repair work remains in this batch. PR #3 is documentation only and does not alter public pages, pricing, providers, or deployment configuration.
 - `next_action`: continue with the approved website build work using the restored append-only handoff protocol; do not reopen the completed SEO checklist audit unless a new owner decision or implementation change is requested.
+
+## 2026-12-24 — V5 UK/international identity and brand-lock repair
+
+### Inspected
+
+Reviewed verified `main` at `6b5acf6db8c5d0b731c902cc10037586092885a4`, the active public routes `index.html`, `capabilities.html`, `pricing.html`, `start.html`, and `work.html`, `styles.css`, the active CDS and portfolio skills, `AGENTS.md`, `AGENT_OPERATIONS_AND_TESTING.md`, `AGENT_LANGUAGE_PROTOCOL.md`, the active SEO checklist, and the repository history containing the approved international USD, Wise and Lloyds decisions.
+
+### Owner correction
+
+This V5 repository is the UK-facing and international site. V3 is the separate local-market workstream. The V5 site must retain the approved international pricing and payment architecture in USD, GBP, and EUR, including Wise and Lloyds work. No pricing or payment reset was authorised. The V5 lapis-blue visual system, typography, spacing, branding, page differentiation, and component rhythm are locked unless Lily directs a change.
+
+### Changed files
+
+- Restored `#0B1424` lapis-blue tokens, theme colours, glass surfaces and glow treatment across the active public routes.
+- Set the five public routes to `en-GB` and removed active V3/local-market project, address, phone, WhatsApp and portfolio framing.
+- Preserved the payment documents and international pricing work; removed stale V3/local wording from the active V5 pricing terms and SEO guidance without inventing new GBP/EUR values.
+- Updated `AGENTS.md`, active skills, language protocol and operations guidance to prohibit V3 copying, branding drift, palette changes, pricing substitution and market mixing.
+- Strengthened `scripts/check_agent_governance.py` to fail on V3/local markers, wrong locale, lapis-blue regression, missing brand tokens and missing V5 separation controls.
+
+### Excluded
+
+`AGENT_HANDOFF_LOG.md` historical entries were not rewritten or deleted. V3 historical references remain evidence only in the append-only record and separate V3 planning context. Payment/Wise/Lloyds source documents were not deleted.
+
+### Validation
+
+`python3 scripts/check_agent_governance.py` passed with V5 identity and brand-lock checks. Active V5 prohibited-marker scan passed. `git diff --check` passed. The existing repository checker correctly reported the expected uncommitted repair state before commit; it will be rerun after commit.
+
+### Next concrete action
+
+Review the exact diff, run the static repository checker after committing, push the owner-authorised V5 repair, verify `HEAD == origin/main`, and log the final commit and Issue #1 result. Do not change the approved international pricing values without the owner’s source decision.

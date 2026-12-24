@@ -11,7 +11,7 @@ Apply `AGENT_LANGUAGE_PROTOCOL.md` and `CARAMEL_WRITING_AUDIT_AGENTIC.md` to eve
 
 ## Current repository mode
 
-Treat `LilyCaramel2/caramel-digital-studio-vs-5` as a static HTML, CSS, Tailwind CDN, and JavaScript site until Melissa explicitly approves a framework migration.
+Treat `LilyCaramel2/caramel-digital-studio-vs-5` as a static HTML, CSS, Tailwind CDN, and JavaScript site until Lily explicitly approves a framework migration. This V5 repository is UK-facing and international, serving UK, US, European, and other approved international customers.
 
 Every Caramel site follows the same sequence: static HTML, CSS, Tailwind, and JavaScript first; review and owner approval next; a separate Next.js migration later. Keep Next.js, HubSpot, Supabase, Render, Linear, and chatbot systems out of the current static source until the later phase is approved.
 
@@ -45,7 +45,7 @@ Inspect `.agent-skills/` before and during the task. Reuse an applicable skill i
 
 ## Locked visual system
 
-Preserve the approved deep-black and midnight visual direction, white type, pink emphasis, pale spring yellow, soft grassy green, fine borders, restrained glass surfaces, editorial spacing, and existing CTA treatment. Preserve source typography, layout rhythm, responsive behaviour, and interaction patterns.
+Preserve the approved lapis-blue V5 visual direction: `#0B1424` base, lapis-tinted glass surfaces, white type, pink emphasis, pale spring yellow, soft grassy green, fine borders, restrained glass surfaces, editorial spacing, and existing CTA treatment. Preserve source typography, layout rhythm, responsive behaviour, and interaction patterns.
 
 Add new sections through existing classes and patterns. Keep additions native to the page.
 
@@ -65,12 +65,11 @@ For the current static build:
 - Keep the free project-fit conversation and paid consultation options clearly separated in the copy.
 - Use Google Pay or Wise manual payment confirmation for paid consultations. The owner checks receipt, then confirms the Calendar and Google Meet appointment.
 - Use Option A for the public advisory schedule: one 60-minute R900 session per booking. Treat the R2,700 three-session pathway as three separately confirmed sessions.
-- Present a client-choice payment menu: South African EFT to Capitec, Mukuru where suitable, Wise payment link or request, Wise account details, Wise email or Wisetag search, card or Google Pay through Wise where the owner’s account supports it, and other owner-approved methods.
-- Use the official bank spelling `Capitec`. Ask for the client’s country and preferred method. Send only the selected method’s private instructions.
+- Present a client-choice payment menu: Wise payment link or request, Wise account details, Wise email or Wisetag search, card or Google Pay through Wise where the owner’s account supports it, and other owner-approved methods.
+- Ask for the client’s country and preferred method. Send only the selected method’s private instructions.
 - Keep PayPal outside the current launch phase. Add it only after a separate owner-approved demand and account decision.
 - When a client chooses to open or use Wise through an onboarding route, use the owner-supplied Wise referral URL. Keep `[OWNER_WISE_REFERRAL_LINK]` as a placeholder until Melissa supplies the final link. Never invent a referral URL.
-- Read `GOOGLE_CALENDAR_05A_MANUAL_PAYMENT_TEMPLATES_2026-11-24.md` and `GOOGLE_CALENDAR_05A_BOOKING_FLOW_TEST_CHECKLIST_2026-11-24.md` before configuring or testing the booking flow.
-- Read `AGENT_OPERATIONS_AND_TESTING.md`, `PAYMENT_METHODS_LAUNCH_GUIDELINES_2026-11-24.md`, `CLIENT_PAYMENT_INSTRUCTIONS_CAPITEC_MUKURU_WISE.md`, and `GOOGLE_CALENDAR_05A_BOOKING_AGENT_SIMULATION_2026-11-24.md` before incoming-agent booking work. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` before Wise automation planning.
+- Read the approved repository payment, Wise, and Lloyds handovers before booking or payment work. Keep private identifiers outside source control. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` before Wise automation planning.
 - Keep payment identifiers, account details, QR codes, access keys, and private links outside the repository and GitHub Issues.
 - Reuse the current access key during the approved integration pass. Keep the key out of handover drafts and skill examples.
 - Treat `PRICING_05A_WEB3FORMS_CONSULTATION_COMPONENT.html` as a review component. Replace its placeholder key with the existing project value only in the working site source after owner review.
@@ -96,7 +95,7 @@ The primary account is `carameldigitalcontent@gmail.com`. Google Drive contains 
 
 Use affirmative, specific, plain language. Describe the service, deliverable, process, business value, and next step.
 
-Use UK English for UK and South African audiences. Use US English for US audiences. Choose the audience before writing.
+Use UK English for the UK-facing and international V5 site. Use US English for US audiences. Choose the audience before writing.
 
 Use commas, full stops, colons, and semicolons in place of long em dashes. Avoid generic AI language, vague agency language, inflated claims, competitor comparisons, and invented evidence.
 

@@ -1,18 +1,18 @@
 # Caramel Digital Studio launch pricing
 
 **Draft status:** Pricing reference for review
-**Currency:** South African rand unless marked USD
+**Currency:** Approved international pricing in USD, GBP, and EUR, with Wise/Lloyds routes handled through the owner-approved payment process.
 **Scope:** Launch packages, recurring care, US equivalents, and Africa-focused monthly website access
 
-## South African launch website packages
+## International launch website packages
 
 | Package | Price | Core scope |
 |---|---:|---|
-| Landing Page | **R1,750 once-off** | One focused responsive page, supplied logo/images, CTA, basic SEO metadata, one consolidated revision round |
-| Compact Site | **R3,500 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, basic SEO |
-| Starter Presence | **R5,200 once-off** | Up to five pages, stronger content structure, local-search foundations, enquiry route, two revision rounds |
-| Growth Brand Site | **R8,500 once-off** | Custom visual system, service/portfolio structure, stronger conversion flow, technical SEO foundations |
-| Authority Site | **R17,500 once-off** | Larger rebuild or migration, deeper information architecture, multiple content pathways, advanced foundation |
+| Landing Page | **$135 once-off** | One focused responsive page, supplied logo/images, CTA, basic SEO metadata, one consolidated revision round |
+| Compact Site | **$295 once-off** | Up to three core pages, shared navigation/footer, contact route, responsive styling, basic SEO |
+| Starter Presence | **$495 once-off** | Up to five pages, stronger content structure, local-search foundations, enquiry route, two revision rounds |
+| Growth Brand Site | **$895 once-off** | Custom visual system, service/portfolio structure, stronger conversion flow, technical SEO foundations |
+| Authority Site | **$1,850 once-off** | Larger rebuild or migration, deeper information architecture, multiple content pathways, advanced foundation |
 
 These prices are launch prices, not a promise that the same prices remain permanent. The pricing page should show an effective date and should not describe an expired promotion as active.
 
@@ -28,13 +28,13 @@ These prices are launch prices, not a promise that the same prices remain perman
 
 The US prices are a separate commercial ladder. They are not a live exchange-rate conversion. They account for international communication, payment fees, support, and delivery expectations.
 
-## South African guided monthly website plans
+## International guided monthly website plans
 
 | Plan | Monthly price | Once-off setup | Initial term | Included direction |
 |---|---:|---:|---|---|
-| Essential Care | **R499/month** | **R1,500** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
-| Growth Care | **R699/month** | **R2,500** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
-| Pro Care | **R999/month** | **R4,500** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
+| Essential Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Hosting and domain coordination, SSL and deployment oversight where supported, defined maintenance allowance |
+| Growth Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Everything in Essential Care, more regular content and website updates, performance and visibility housekeeping |
+| Pro Care | **USD / GBP / EUR · owner-approved route** | **USD / GBP / EUR · owner-approved route** | Six months, then month-to-month with 30 days’ notice | Everything in Growth Care, higher monthly update allowance, priority technical and visibility support, defined next-stage improvement work |
 
 The monthly allowance is defined in the written proposal. Domain, email, premium hosting, paid services, new pages, major redesigns, custom applications and work above the agreed allowance are quoted separately.
 
@@ -49,7 +49,7 @@ The monthly allowance is defined in the written proposal. Domain, email, premium
 
 ## Empowerment access pathway
 
-Empowerment is the access pathway for African founders, sole traders, community businesses and small local enterprises. It is delivered through the Care Plans above, with a defined monthly allowance and a six-month initial term.
+Empowerment is the defined access pathway for approved international customers with a structured monthly brief. It is delivered through the Care Plans above, with a defined monthly allowance and a six-month initial term.
 
 ### Included across the Care Plans
 
@@ -148,7 +148,7 @@ Replace the links and final scope text after the prices are approved.
         <p class="font-mono text-xs uppercase tracking-[0.22em] text-[#FCE78B]">01 / focused</p>
         <h3 class="mt-5 text-2xl font-light text-white">Landing Page</h3>
         <p class="mt-3 min-h-16 text-sm leading-6 text-white/65">One clear page for a service, offer, campaign, or professional presence.</p>
-        <p class="mt-8 text-4xl font-light text-[#FCE78B]">R1,750</p>
+        <p class="mt-8 text-4xl font-light text-[#FCE78B]">$135</p>
         <p class="mt-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/45">once-off / launch price</p>
         <ul class="mt-8 space-y-3 text-sm leading-6 text-white/75">
           <li>Responsive custom layout</li>
@@ -163,7 +163,7 @@ Replace the links and final scope text after the prices are approved.
         <p class="font-mono text-xs uppercase tracking-[0.22em] text-[#F3B6C7]">02 / compact</p>
         <h3 class="mt-5 text-2xl font-light text-white">Compact Site</h3>
         <p class="mt-3 min-h-16 text-sm leading-6 text-white/65">A small multi-page site for a business that needs more than one entry point.</p>
-        <p class="mt-8 text-4xl font-light text-[#F3B6C7]">R3,500</p>
+        <p class="mt-8 text-4xl font-light text-[#F3B6C7]">$295</p>
         <p class="mt-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/45">once-off / launch price</p>
         <ul class="mt-8 space-y-3 text-sm leading-6 text-white/75">
           <li>Up to three core pages</li>
@@ -178,7 +178,7 @@ Replace the links and final scope text after the prices are approved.
         <p class="font-mono text-xs uppercase tracking-[0.22em] text-[#A9E59A]">03 / presence</p>
         <h3 class="mt-5 text-2xl font-light text-white">Starter Presence</h3>
         <p class="mt-3 min-h-16 text-sm leading-6 text-white/65">A credible small-business site with space for services, trust, and enquiry.</p>
-        <p class="mt-8 text-4xl font-light text-[#A9E59A]">R5,200</p>
+        <p class="mt-8 text-4xl font-light text-[#A9E59A]">$495</p>
         <p class="mt-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/45">once-off / launch price</p>
         <ul class="mt-8 space-y-3 text-sm leading-6 text-white/75">
           <li>Up to five pages</li>
@@ -193,7 +193,7 @@ Replace the links and final scope text after the prices are approved.
         <p class="font-mono text-xs uppercase tracking-[0.22em] text-[#F3B6C7]">04 / growth</p>
         <h3 class="mt-5 text-2xl font-light text-white">Growth Brand Site</h3>
         <p class="mt-3 min-h-16 text-sm leading-6 text-white/65">A more strategic site with stronger content, conversion, and visual direction.</p>
-        <p class="mt-8 text-4xl font-light text-[#F3B6C7]">R8,500</p>
+        <p class="mt-8 text-4xl font-light text-[#F3B6C7]">$895</p>
         <p class="mt-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/45">once-off / launch price</p>
         <ul class="mt-8 space-y-3 text-sm leading-6 text-white/75">
           <li>Custom visual system</li>
@@ -208,7 +208,7 @@ Replace the links and final scope text after the prices are approved.
         <p class="font-mono text-xs uppercase tracking-[0.22em] text-[#FCE78B]">05 / authority</p>
         <h3 class="mt-5 text-2xl font-light text-white">Authority Site</h3>
         <p class="mt-3 min-h-16 text-sm leading-6 text-white/65">A substantial rebuild, migration, or digital foundation for a growing operation.</p>
-        <p class="mt-8 text-4xl font-light text-[#FCE78B]">R17,500</p>
+        <p class="mt-8 text-4xl font-light text-[#FCE78B]">$1,850</p>
         <p class="mt-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/45">once-off / launch price</p>
         <ul class="mt-8 space-y-3 text-sm leading-6 text-white/75">
           <li>Deeper information architecture</li>
@@ -227,9 +227,9 @@ Replace the links and final scope text after the prices are approved.
         <p class="mt-5 max-w-md text-sm leading-7 text-white/65">Each plan combines a once-off setup contribution with a defined monthly allowance for care, content and practical website support.</p>
       </div>
       <div class="grid gap-4 sm:grid-cols-3">
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">R499<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R1,500 setup</p></div>
-        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">R699<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R2,500 setup</p></div>
-        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">R999<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">R4,500 setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Essential Care</p><p class="mt-4 text-2xl text-[#FCE78B]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
+        <div class="rounded-2xl border border-[#F3B6C7]/45 bg-[#F3B6C7]/[0.06] p-5"><p class="text-sm text-white/70">Growth Care · recommended</p><p class="mt-4 text-2xl text-[#F3B6C7]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
+        <div class="rounded-2xl border border-white/15 bg-white/[0.04] p-5"><p class="text-sm text-white/65">Pro Care</p><p class="mt-4 text-2xl text-[#A9E59A]">USD / GBP / EUR · owner-approved route<span class="text-sm text-white/45">/mo</span></p><p class="mt-2 text-xs leading-5 text-white/50">USD / GBP / EUR · owner-approved route setup</p></div>
       </div>
     </div>
 
@@ -246,4 +246,4 @@ Replace the links and final scope text after the prices are approved.
 
 ## Final implementation note
 
-This component reflects the approved South African guided monthly plans. Before use in a client proposal, confirm the selected scope, hosting route, ownership treatment, third-party costs, monthly allowance and handover terms in writing.
+This component reflects the approved international guided monthly plans. Before use in a client proposal, confirm the selected scope, hosting route, ownership treatment, third-party costs, monthly allowance and handover terms in writing.

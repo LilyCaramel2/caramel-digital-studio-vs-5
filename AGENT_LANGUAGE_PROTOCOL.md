@@ -39,7 +39,7 @@ Use Markdown, YAML, JSON, and source files as the durable working record. Use pr
 
 Name the present service, scope, structure, capability, behaviour, opportunity, constraint, price, route, decision, or next action. Use short sentences, common words, concrete nouns, direct verbs, and calm professional language. Give each paragraph one job.
 
-Use UK English for UK and South African audiences. Use US English for US audiences. Record the audience and language variant before drafting. Use commas, full stops, colons, and semicolons. Use an em dash zero times in new copy, handovers, client messages, and agent outputs.
+Use UK English for the UK-facing and international V5 site. Use US English for US audiences. Record the audience and language variant before drafting. Use commas, full stops, colons, and semicolons. Use an em dash zero times in new copy, handovers, client messages, and agent outputs.
 
 ## Positive language and evidence
 

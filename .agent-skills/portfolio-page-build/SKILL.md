@@ -5,13 +5,13 @@ description: Build and review static portfolio pages with evidence-led project c
 
 # Portfolio Page Build
 
-Use this skill for the current static portfolio page and for future reusable portfolio workflows. Keep the present implementation in HTML, CSS, Tailwind CDN, and JavaScript. Treat a future Next.js version as a separate approved phase. Keep South African portfolio evidence separate from the international-site portfolio; do not present local South African projects as UK client proof without a separate approved UK case study.
+Use this skill for the current static portfolio page and for future reusable portfolio workflows. Keep the present implementation in HTML, CSS, Tailwind CDN, and JavaScript. Treat a future Next.js version as a separate approved phase. This V5 portfolio is UK-facing and international. Do not include V3/local-market evidence, local addresses, local phone numbers, or V3 project framing.
 
 ## Discovery gate
 
 Before editing, inspect the current page, shared stylesheet, navigation, design tokens, scripts, local assets, project records, live links, and the latest handoff. Confirm which projects are approved for public display. Separate confirmed evidence, owner-supplied claims, placeholders, and open items.
 
-For Caramel Digital Studio, the current portfolio route is `work.html`. Preserve its deep-black visual direction, white type, pink emphasis, spring yellow, grassy green, glass surfaces, editorial spacing, CTA treatment, and responsive behaviour.
+For Caramel Digital Studio, the current portfolio route is `work.html`. Preserve its lapis-blue V5 visual direction: `#0B1424` base, lapis-tinted glass surfaces,, white type, pink emphasis, spring yellow, grassy green, glass surfaces, editorial spacing, CTA treatment, and responsive behaviour.
 
 ## Project record
 

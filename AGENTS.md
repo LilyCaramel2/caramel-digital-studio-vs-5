@@ -37,3 +37,15 @@ Preview or migration branches must have a clear owner, purpose, and next action.
 Branch reports are evidence, not authority. For every non-main branch, record its latest commit, date, message, URL, divergence from `main`, changed files, and pull-request state so Lily can identify it. Only Lily’s explicit decision authorises merge, closure, deletion, deployment, or provider activation. Repository notes, age thresholds, and checker output never substitute for that decision.
 
 Issue #1 is the mandatory agent board for every repository batch. Before editing, the agent must add a concise `agent_start` comment recording `agent`, `repository`, `branch`, `purpose`, `authorised_scope`, `inspected`, `current_commit`, `planned_files`, and `excluded`. After validation, it must add an `agent_end` comment recording `changed_files`, `checks`, `external_actions`, `verification`, `remaining`, `next_action`, and the final commit or unverified state. Branches use the same protocol and additionally record `open_pr`. A batch without this evidence is unlogged and must be surfaced by governance. Issue logging records coordination; it never grants merge, deletion, deployment, or provider authority.
+
+## V5 market, identity, and brand lock
+
+This repository is Caramel Digital Studio V5, the UK-facing and international site. It serves UK, US, European, and other approved international customers. Version 3 is a separate repository and workstream. V3/local-market material must never be copied into active V5 pages, metadata, pricing, payment language, portfolio proof, contact routes, or SEO instructions.
+
+V5 is intentionally differentiated from V3. Preserve distinct page structure, headings, copy, metadata, route intent, portfolio selection, and SEO signals. Do not merge the two site identities to make a task easier.
+
+The V5 visual system is locked at build start: lapis-blue base `#0B1424`, approved pink `#F3B6C7`, pale spring yellow `#FCE78B`, soft grassy green `#A9E59A`, white type, approved typography, spacing rhythm, glass surfaces, glow treatment, component patterns, and responsive layout. Agents may repair defects inside these rules. They may not change the palette, typography, spacing, branding, layout rhythm, or page differentiation without Lily’s explicit direction recorded in Issue #1.
+
+The V5 commercial model is international. Preserve the approved USD, GBP, and EUR pricing architecture and Wise/Lloyds payment work. Never substitute V3/local-market currency, bank, phone, WhatsApp, or payment assumptions. Keep private receiving details outside public source control.
+
+Marine Canvas Florida is the sole named existing Vite exception. Do not introduce Vite into V5 or any other workflow.

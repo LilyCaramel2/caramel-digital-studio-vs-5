@@ -68,4 +68,27 @@ for name in ("index.html", "pricing.html", "start.html", "styles.css", "script.j
     if not (root / name).is_file():
         raise SystemExit(f"missing expected public source: {name}")
 
-print(f"agent governance passed: {len(skills)} skills, {len(required)} required agent files")
+# V5 identity and brand lock. Historical handoff evidence is intentionally excluded.
+public_names = ("index.html", "capabilities.html", "pricing.html", "start.html", "work.html", "styles.css", "script.js")
+public_text = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in public_names)
+for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru", "+27", "wa.me/277", ".co.za"):
+    if marker.lower() in public_text.lower():
+        raise SystemExit(f"V5 public source contains prohibited V3/local marker: {marker}")
+for name in ("index.html", "capabilities.html", "pricing.html", "start.html", "work.html"):
+    if 'lang="en-GB"' not in (root / name).read_text(encoding="utf-8"):
+        raise SystemExit(f"V5 route missing en-GB locale: {name}")
+css_text = (root / "styles.css").read_text(encoding="utf-8")
+if "#0B1424" not in css_text or "#030508" in css_text:
+    raise SystemExit("V5 lapis-blue token regression detected")
+for token in ("#F3B6C7", "#FCE78B", "#A9E59A"):
+    if token not in css_text and token not in public_text:
+        raise SystemExit(f"V5 approved brand token missing: {token}")
+active_rules = "\n".join((root / name).read_text(encoding="utf-8", errors="ignore") for name in ("AGENTS.md", "AGENT_OPERATIONS_AND_TESTING.md", "AGENT_LANGUAGE_PROTOCOL.md", ".agent-skills/caramel-digital-studio/SKILL.md", ".agent-skills/portfolio-page-build/SKILL.md", "docs/caramel/V3-V5-SEO-MIGRATION-CHECKLIST-AND-CONTENT-SCHEDULE.md"))
+for marker in ("South Africa", "South African", "Cape Town", "Fish Hoek", "en-ZA", "Capitec", "Mukuru"):
+    if marker.lower() in active_rules.lower():
+        raise SystemExit(f"active V5 guidance contains prohibited V3/local marker: {marker}")
+for marker in ("V3", "UK-facing and international", "#0B1424", "USD, GBP, and EUR"):
+    if marker not in active_rules:
+        raise SystemExit(f"active V5 guidance missing separation/brand control: {marker}")
+
+print(f"agent governance passed: {len(skills)} skills, {len(required)} required agent files; V5 identity and brand lock passed")

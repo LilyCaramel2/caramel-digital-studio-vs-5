@@ -20,8 +20,8 @@ At the end of every phase, record the named owner decision, the repository evide
 - [ ] Confirm whether Version 3 serves UK, US, Europe, global or several separately approved markets.
 - [ ] Confirm Version 3 language, spelling, currency and tax-display approach per market.
 - [ ] Confirm Version 3 public contact route and high-level Wise/Lloyds wording.
-- [ ] Confirm Version 5 South African business identity, public origin and approved local-area list.
-- [ ] Confirm Version 5 ZAR pricing and current payment-choice language.
+- [ ] Confirm Version 5 UK/international identity, public origin and approved international audience list.
+- [ ] Confirm Version 5 USD, GBP, and EUR pricing plus the approved Wise/Lloyds payment-choice language.
 - [ ] Confirm the owner for legal, privacy, pricing, payment and location approvals.
 - [ ] Record each decision in the correct repository handover and issue trail.
 - [ ] Keep the proposed root `AGENTS.md` files in draft status until the decisions above are recorded.
@@ -63,10 +63,10 @@ At the end of every phase, record the named owner decision, the repository evide
 
 **Target window: 8–12 December 2026**
 
-- [ ] Replace the current South African public identity only after Version 3 approval.
+- [ ] Replace the current V3/local-market public identity only after Version 3 approval.
 - [ ] Rewrite the homepage hero, services, founder context, contact route and payment explanation for the approved international audience.
 - [ ] Decide whether public prices use GBP, USD, EUR, enquiry-led ranges or separate market routes.
-- [ ] Rewrite all local Fish Hoek/Cape Town references that belong to Version 5.
+- [ ] Rewrite all V3/local-area references that have been copied into Version 5.
 - [ ] Rewrite privacy and cookie wording for the confirmed business identity and provider set.
 - [ ] Review the quote tool dataset and date-sensitive launch page.
 - [ ] Archive, redirect or rewrite the dated Summer Launch page according to owner decision.
@@ -75,14 +75,14 @@ At the end of every phase, record the named owner decision, the repository evide
 
 **Exit evidence:** approved copy deck, source register, updated content matrix, legal/privacy review and preview screenshots.
 
-## Phase 4 — Version 5 local differentiation pass
+## Phase 4 — Version 5 UK/international differentiation pass
 
 **Target window: 13–16 December 2026**
 
-- [ ] Preserve approved South African pricing and 05A guidance.
-- [ ] Add useful local context only where supported by the market profile and owner evidence.
-- [ ] Strengthen local service-area pages or sections through distinct audience needs and useful proof.
-- [ ] Review Capabilities, Work and Start pages for South African business language.
+- [ ] Preserve approved international pricing and 05A guidance. Never copy V3/local-market pricing or payment language into V5.
+- [ ] Add only approved UK, US, European, or international context supported by the V5 market profile and owner evidence.
+- [ ] Strengthen V5 pages through distinct international audience needs, useful proof, and copy that differs from V3.
+- [ ] Review Capabilities, Work and Start pages for V3/local-market contamination and remove it from V5.
 - [ ] Keep public payment wording high-level and route private instructions through approved channels.
 - [ ] Review the public privacy and cookie wording against the actual form and contact providers.
 - [ ] Keep future connected-system language clearly labelled as planned.
@@ -173,11 +173,11 @@ For each public route in each repository:
 | V3 | `summer-launch-special.html` | | | | | | |
 | V3 | `privacy-policy.html` | | | | | | |
 | V3 | `cookies.html` | | | | | | |
-| V5 | `index.html` | South Africa | | | | | |
-| V5 | `capabilities.html` | South Africa | | | | | |
-| V5 | `pricing.html` | South Africa | | | | | |
-| V5 | `start.html` | South Africa | | | | | |
-| V5 | `work.html` | South Africa | | | | | |
+| V5 | `index.html` | UK / US / international | | | | | |
+| V5 | `capabilities.html` | UK / US / international | | | | | |
+| V5 | `pricing.html` | UK / US / international | | | | | |
+| V5 | `start.html` | UK / US / international | | | | | |
+| V5 | `work.html` | UK / US / international | | | | | |
 
 ## Release rule
 

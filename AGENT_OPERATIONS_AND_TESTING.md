@@ -22,7 +22,7 @@ Issue #1 is the mandatory agent board for every repository batch. Before editing
 
 ## Portfolio evidence boundary
 
-For the South African `work.html` portfolio, store factual captures in `assets/portfolio/` and record URLs, status, titles, visible evidence and permission status in `PORTFOLIO_VISUAL_EVIDENCE.md`. Keep `PORTFOLIO_CASE_STUDIES.md` separate from public HTML copy until each description is owner-approved. A DNS or access failure is a `Preview pending` state, not permission to fabricate a screenshot. Do not reuse South African local-business projects as UK portfolio proof; UK case studies require separate approved UK builds.
+For the UK-facing and international `work.html` portfolio, store factual captures in `assets/portfolio/` and record URLs, status, titles, visible evidence and permission status in `PORTFOLIO_VISUAL_EVIDENCE.md`. Keep `PORTFOLIO_CASE_STUDIES.md` separate from public HTML copy until each description is owner-approved. A DNS or access failure is a `Preview pending` state, not permission to fabricate a screenshot. Do not reuse V3/local-market projects as UK or international proof; use approved demos, interface studies, or separate approved UK/international builds.
 
 ## Where important work lives
 
@@ -30,7 +30,7 @@ Repository Markdown files are the durable handovers for future agents. Use clear
 
 The agent handoff log is `AGENT_HANDOFF_LOG.md`. The reusable handoff structure is `AGENT_HANDOFF_TEMPLATE.md`. The deterministic checker is `scripts/check_caramel_repo.py`. The automated workflow is `.github/workflows/caramel-static-checks.yml`.
 
-Payment documentation is split by purpose. Read `PAYMENT_METHODS_LAUNCH_GUIDELINES_2026-11-24.md` for the approved launch menu, `CLIENT_PAYMENT_INSTRUCTIONS_CAPITEC_MUKURU_WISE.md` for client-facing instructions, `GOOGLE_CALENDAR_05A_MANUAL_PAYMENT_TEMPLATES_2026-11-24.md` for private confirmation templates, `GOOGLE_CALENDAR_05A_BOOKING_FLOW_TEST_CHECKLIST_2026-11-24.md` for test steps, and `GOOGLE_CALENDAR_05A_BOOKING_AGENT_SIMULATION_2026-11-24.md` for generated-output examples. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` before planning Wise automation.
+Payment documentation is split by purpose. Use the repository payment and Wise/Lloyds handovers for approved international routes. Keep all receiving identifiers, bank details, payment links and private instructions outside public source and GitHub Issues. Read `WISE_AUTOMATED_PAYMENT_CONFIRMATION_NEXT_AGENT_TASK_2026-11-24.md` only when Lily authorises Wise automation.
 
 ## Start of every agent batch
 
@@ -64,7 +64,7 @@ This is Lily’s solo studio, not a generic agency. For internal CDS, Gaia, Lotu
 
 The checker uses Python’s standard library and local Git commands. It checks tracked text files for the retired payment-provider reference, confirms required agent files exist, checks the current branch, checks the upstream branch, verifies local and remote commit alignment, and reports uncommitted changes.
 
-The checker does not send payments, contact clients, open Google Calendar, access Wise, access Capitec, access Mukuru, or verify live Web3Forms delivery. Those require owner-controlled testing and belong in the booking-flow checklist.
+The checker does not send payments, contact clients, open Google Calendar, access Wise or Lloyds, or verify live Web3Forms delivery. Those require owner-controlled testing and belong in the booking-flow checklist.
 
 ## Automated workflow
 
@@ -78,6 +78,6 @@ If a task ends early, record the partial result, current commit, changed files, 
 
 ## Payment safety boundary
 
-The client chooses a payment method from the owner-approved menu. The menu can include Capitec EFT, Mukuru where suitable, Wise methods, and other approved routes. Ask for country and preferred method, then send only the selected method’s private instructions. Keep PayPal outside the current launch phase.
+The client chooses a payment method from the owner-approved menu. The menu can include Wise, Lloyds, card, bank transfer, and other owner-approved international routes. Ask for country and preferred method, then send only the selected method’s private instructions. Keep PayPal outside the current launch phase.
 
-Use the official bank spelling `Capitec`. Wise options can include payment links, requests, account details, approved email or Wisetag search, QR, card, or Google Pay where enabled in the owner’s account. Use `[OWNER_WISE_REFERRAL_LINK]` until Melissa supplies the final referral URL. Keep payment details, receiving identifiers, referral URLs, access keys, and private records outside public source and Issue #1.
+Wise options can include payment links, requests, account details, approved email or Wisetag search, QR, card, or Google Pay where enabled in the owner’s account. Use `[OWNER_WISE_REFERRAL_LINK]` until Melissa supplies the final referral URL. Keep payment details, receiving identifiers, referral URLs, access keys, and private records outside public source and Issue #1.
