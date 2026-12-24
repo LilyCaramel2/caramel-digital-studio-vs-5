@@ -149,3 +149,9 @@ The audited accessibility findings were implemented in the repository after the 
 A repository-side `vercel.json` was added with a CSP, `frame-ancestors 'self'`, `X-Frame-Options: SAMEORIGIN`, `Cross-Origin-Opener-Policy: same-origin`, the existing referrer policy, content-type protection and permissions policy. The CSP deliberately permits the current Tailwind CDN, Google Fonts, Web3Forms and HTTPS images. Because the current static pages contain inline Tailwind configuration, the policy retains `unsafe-inline` for scripts/styles; a future compiled/self-hosted CSS batch can harden that further. Live header verification after deployment is required before calling the policy active.
 
 No direct Cloudflare DNS or geo setting was changed. The controlled operator instructions are in `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md`. DNS geolocation is not a substitute for truthful international SEO content, and automatic currency redirects remain deliberately excluded.
+
+## Production repair verification — 24 December 2026
+
+After commit `724d34571d7a7e140667729bc828ccf64e634b09` was pushed, the public deployment initially served the previous markup while Vercel propagated. A later live check confirmed the repair reached production. All nine public HTML routes now expose the skip-link/main-content markup and the following headers: `Content-Security-Policy`, `X-Frame-Options: SAMEORIGIN`, `Cross-Origin-Opener-Policy: same-origin`, `X-Content-Type-Options: nosniff`, the existing `Referrer-Policy`, and the existing `Permissions-Policy`.
+
+This verifies that the repository-side Vercel header configuration is active through the Cloudflare/Vercel delivery path. No direct Cloudflare DNS or geolocation setting was changed. The CSP intentionally retains `unsafe-inline` because the current static pages use inline Tailwind configuration; removing it requires a separate compiled/self-hosted asset migration and visual validation.

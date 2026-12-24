@@ -1269,3 +1269,17 @@ Accessibility/CSP source checks passed for all nine routes. Governance passed. T
 ### Next concrete action
 
 Commit and push the repair batch, verify `HEAD == origin/main`, then curl the live site to confirm CSP, frame protection and the other headers are active. Add the verified Issue #1 `agent_end` record. Connect Cloudflare only if Lily wants direct DNS/edge operations performed through the account.
+
+## 2026-12-24 — Production verification of accessibility and CSP repair
+
+### Validation
+
+The repair commit `724d34571d7a7e140667729bc828ccf64e634b09` reached production after normal propagation. Live checks confirmed the skip-link/main-content markers and the CSP, `X-Frame-Options: SAMEORIGIN`, `Cross-Origin-Opener-Policy: same-origin`, `X-Content-Type-Options: nosniff`, `Referrer-Policy` and `Permissions-Policy` on all nine public HTML routes. Governance passed, the repository checker passed with no failures, the working tree was clean and `HEAD == origin/main`.
+
+### External boundary
+
+No Cloudflare connector or direct DNS/geo change was used. Vercel account-console access was not required; the repository-side `vercel.json` was applied by the existing deployment path. The Cloudflare operator instructions are stored in `CLOUDFLARE-AI-DNS-INSTRUCTIONS.md`.
+
+### Next concrete action
+
+If Lily wants direct DNS, WAF, geo or edge-rule changes, connect Cloudflare and inspect the zone before applying any proposed change. Otherwise the next build task is the remaining browser-level accessibility evidence pass, not another presentation or stakeholder document.
