@@ -1,6 +1,6 @@
 # Agent operating entrypoint
 
-This repository is Caramel Digital Studio V5. Read this file first, then read `AGENT_SKILLS_INDEX.md`, `AGENT_OPERATIONS_AND_TESTING.md`, the complete `AGENT_HANDOFF_LOG.md`, the latest detailed handoff, and the relevant GitHub Issue comments before editing.
+This repository is Caramel Digital Studio V5. Read this file first, then read `AGENT_SKILLS_INDEX.md`, `AGENT_OPERATIONS_AND_TESTING.md`, the complete `AGENT_HANDOFF_LOG.md`, the latest detailed handoff, and the relevant GitHub Issue comments before editing. V5 is the South African CDS site; V3 is the international CDS site.
 
 ## Sole owner and approval model
 
@@ -50,19 +50,17 @@ Issue #1 is the mandatory agent board for every repository batch. Before editing
 
 ## V5 market, identity, and brand lock
 
-This repository is Caramel Digital Studio V5, the UK-facing and international site. It serves UK, US, European, and other approved international customers. Version 3 is a separate repository and workstream. V3/local-market material must never be copied into active V5 pages, metadata, pricing, payment language, portfolio proof, contact routes, or SEO instructions.
+This repository is Caramel Digital Studio V5, the South African CDS site. V3 is the separate international CDS site. Keep their public market language, pricing, payment routes, contact context, metadata and portfolio framing distinct. Lily may extend either site as the business develops; do not convert that flexibility into invented restrictions.
 
-V5 is intentionally differentiated from V3. Preserve distinct page structure, headings, copy, metadata, route intent, portfolio selection, and SEO signals. Do not merge the two site identities to make a task easier.
+V5 uses the South African/local commercial context and ZAR pricing. The public payment direction is Capitec via Google Pay and PayFast. The exact active route, availability and any additional payment method are owner-controlled and may evolve. Keep private account identifiers, checkout credentials, payment links and receiving details out of public source control.
 
-The V5 visual system is locked at build start: lapis-blue base `#0B1424`, approved pink `#F3B6C7`, pale spring yellow `#FCE78B`, soft grassy green `#A9E59A`, white type, approved typography, spacing rhythm, glass surfaces, glow treatment, component patterns, and responsive layout. Agents may repair defects inside these rules. They may not change the palette, typography, spacing, branding, layout rhythm, or page differentiation without Lily’s explicit direction recorded in Issue #1.
+The V5 visual system is locked at build start: lapis-blue base `#0B1424`, approved pink `#F3B6C7`, pale spring yellow `#FCE78B`, soft grassy green `#A9E59A`, white type, approved typography, spacing rhythm, glass surfaces, glow treatment, component patterns, and responsive layout. Agents may repair defects inside these rules. They may not change the palette, typography, spacing, branding or layout rhythm without Lily’s direction.
 
-The V5 commercial model is international. The main UK-facing route is GBP-led with public reference prices of £105, £230, £390, £700 and £1,450, plus £35/£135/£230 monthly care references. The dedicated `us.html` route is USD-led with the approved $135/$295/$495/$895/$1,850 website ladder and $45/$175/$295 monthly care ladder. The dedicated `eu.html` route is EUR-led for navigation and enquiry, but EUR remains a Wise-confirmed quote at quote date rather than an invented permanent conversion table. These are deliberate public commercial references, not automatic exchange-rate conversions. EUR quotes state validity and payment-fee treatment in writing. Never substitute V3/local-market currency, bank, phone, WhatsApp, or payment assumptions. Keep private receiving details outside public source control.
-
-Marine Canvas Florida is the sole named existing Vite exception. Do not introduce Vite into V5 or any other workflow.
+Marine Canvas Florida is the named existing Vite exception. Do not introduce Vite into V5 or any other workflow.
 
 ## Current SEO controls
 
-The active V5 route inventory is `index.html`, `capabilities.html`, `pricing.html`, `us.html`, `eu.html`, `start.html`, `work.html`, `payment.html`, `privacy.html`, and `cookies.html`. The main English routes use `lang="en-GB"`; the deliberate US exception `us.html` uses `lang="en-US"`. Every public route must have one useful H1, a unique title and meta description, a self-referencing canonical URL, Open Graph type/URL/title/description/image metadata, and a matching sitemap entry. Navigation, CTA anchors, enquiry forms, status messages, privacy/cookie links, image alt text, structured-data claims, and external links must be checked in source and on the deployed route where access permits. Utility pages disallowed by `robots.txt` stay out of the sitemap.
+The active V5 route inventory is `index.html`, `capabilities.html`, `pricing.html`, `us.html`, `eu.html`, `start.html`, `work.html`, `payment.html`, `privacy.html`, and `cookies.html`. V5 public copy is South African/local and should use the approved local language and ZAR commercial context. Additional currency or market routes may be added when Lily directs them. Every public route must have one useful H1, a unique title and meta description, a self-referencing canonical URL, Open Graph type/URL/title/description/image metadata, and a matching sitemap entry. Navigation, CTA anchors, enquiry forms, status messages, privacy/cookie links, image alt text, structured-data claims, and external links must be checked in source and on the deployed route where access permits. Utility pages disallowed by `robots.txt` stay out of the sitemap.
 
 V5 SEO must remain materially distinct from V3: no copied local-market wording, contact routes, currency, portfolio proof, metadata, or page intent. Do not claim rankings, indexing, traffic, backlinks, penalties, Core Web Vitals, or SEO outcomes without the relevant GSC, analytics, backlink, crawl, Lighthouse, or field data. A repository check proves source controls only; a live route check proves HTTP/content availability only.
 
@@ -72,6 +70,6 @@ Public pricing must never display an unresolved placeholder such as `USD / GBP /
 
 `privacy.html` and `cookies.html` are public, indexable notices. The current static build has no intentional analytics, advertising, behavioural tracking or consent-managed non-essential cookies, so it does not display a cookie banner. The enquiry form must identify Web3Forms before submission and link both notices. Tailwind CDN and Google Fonts are external requests and must remain disclosed. If analytics, advertising, chat, embeds, payment widgets or other non-essential tracking is added, pause release for a fresh provider inventory, lawful-basis/consent review and consent mechanism where required; do not leave the current no-banner statement unchanged.
 
-## Approved payment model
+## Current payment model
 
-Caramel Digital Studio does not use Stripe, Stripe Link or an automatic card checkout. The public `payment.html` route explains owner-confirmed Wise payment instructions for deposits, balances and Care Plans. Google Pay may be used only when it is presented inside the owner’s current Wise payment route for the client’s country, currency and device. Keep Wise links, account details, receiving identifiers, QR codes, access keys and private payment records out of public source control and GitHub Issues. A payment request is not confirmed until Lily checks the payment reference privately. Care Plans use a six-month initial term and then month-to-month with 30 days’ notice; this static route does not create an automatic card subscription.
+V5 currently uses the South African payment route: Capitec via Google Pay and PayFast. The payment presentation may be extended later with additional owner-approved methods. Do not publish private Capitec details, PayFast credentials, payment links, tokens or receiving identifiers. The public page should explain the available route without collecting payment credentials.
